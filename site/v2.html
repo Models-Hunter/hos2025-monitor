@@ -189,7 +189,7 @@ async function init(){
  try{
    const [sales,master]=await Promise.all([
      fetchJSON("dashboard.json"),
-     fetchJSON("unit_master.json")
+     fetchJSON("unit_master_v2.json")
    ]);
 
    const masterMap=new Map(
