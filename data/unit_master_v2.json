@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "data_status": "floor_specific_area_extracted",
+  "data_status": "floor_area_preserved_selection_layout_proxy_and_standard_plan_directions",
   "projects": [
     {
       "name": "啟陽苑",
@@ -124,15 +124,21 @@
                   "source_printed_page": 38
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "東北",
               "area_options_sqft": [
                 283
               ],
               "area_sqft": 283,
               "source_pages": [
                 40
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 26,
+              "direction_source_page": 26,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "06": {
               "area_ranges": [
@@ -145,15 +151,21 @@
                   "source_printed_page": 38
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "東南",
               "area_options_sqft": [
                 287
               ],
               "area_sqft": 287,
               "source_pages": [
                 40
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 26,
+              "direction_source_page": 26,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "09": {
               "area_ranges": [
@@ -166,15 +178,21 @@
                   "source_printed_page": 38
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "東南",
               "area_options_sqft": [
                 287
               ],
               "area_sqft": 287,
               "source_pages": [
                 40
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 26,
+              "direction_source_page": 26,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "07": {
               "area_ranges": [
@@ -187,15 +205,21 @@
                   "source_printed_page": 38
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "東南",
               "area_options_sqft": [
                 282
               ],
               "area_sqft": 282,
               "source_pages": [
                 40
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 26,
+              "direction_source_page": 26,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "08": {
               "area_ranges": [
@@ -208,15 +232,21 @@
                   "source_printed_page": 38
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "東南",
               "area_options_sqft": [
                 282
               ],
               "area_sqft": 282,
               "source_pages": [
                 40
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 26,
+              "direction_source_page": 26,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "10": {
               "area_ranges": [
@@ -271,15 +301,21 @@
                   "source_printed_page": 39
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "東南",
               "area_options_sqft": [
                 295
               ],
               "area_sqft": 295,
               "source_pages": [
                 41
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "13": {
               "area_ranges": [
@@ -292,15 +328,21 @@
                   "source_printed_page": 39
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "西北",
               "area_options_sqft": [
                 295
               ],
               "area_sqft": 295,
               "source_pages": [
                 41
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "14": {
               "area_ranges": [
@@ -611,15 +653,21 @@
                   "source_printed_page": 40
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "東北",
               "area_options_sqft": [
                 298
               ],
               "area_sqft": 298,
               "source_pages": [
                 42
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 34,
+              "direction_source_page": 34,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "07": {
               "area_ranges": [
@@ -632,15 +680,21 @@
                   "source_printed_page": 40
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "西南",
               "area_options_sqft": [
                 298
               ],
               "area_sqft": 298,
               "source_pages": [
                 42
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 34,
+              "direction_source_page": 34,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "08": {
               "area_ranges": [
@@ -716,15 +770,21 @@
                   "source_printed_page": 40
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "東南",
               "area_options_sqft": [
                 287
               ],
               "area_sqft": 287,
               "source_pages": [
                 42
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 34,
+              "direction_source_page": 34,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "15": {
               "area_ranges": [
@@ -737,15 +797,21 @@
                   "source_printed_page": 40
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "西北",
               "area_options_sqft": [
                 287
               ],
               "area_sqft": 287,
               "source_pages": [
                 42
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 34,
+              "direction_source_page": 34,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "26": {
               "area_ranges": [
@@ -758,15 +824,21 @@
                   "source_printed_page": 40
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "東南",
               "area_options_sqft": [
                 287
               ],
               "area_sqft": 287,
               "source_pages": [
                 42
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 36,
+              "direction_source_page": 36,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "17": {
               "area_ranges": [
@@ -821,15 +893,21 @@
                   "source_printed_page": 41
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "西南",
               "area_options_sqft": [
                 284
               ],
               "area_sqft": 284,
               "source_pages": [
                 43
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 34,
+              "direction_source_page": 34,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "21": {
               "area_ranges": [
@@ -842,15 +920,21 @@
                   "source_printed_page": 41
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "東北",
               "area_options_sqft": [
                 284
               ],
               "area_sqft": 284,
               "source_pages": [
                 43
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 34,
+              "direction_source_page": 34,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "19": {
               "area_ranges": [
@@ -863,15 +947,21 @@
                   "source_printed_page": 41
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "西南",
               "area_options_sqft": [
                 283
               ],
               "area_sqft": 283,
               "source_pages": [
                 43
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 34,
+              "direction_source_page": 34,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "20": {
               "area_ranges": [
@@ -884,15 +974,21 @@
                   "source_printed_page": 41
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "東北",
               "area_options_sqft": [
                 283
               ],
               "area_sqft": 283,
               "source_pages": [
                 43
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 34,
+              "direction_source_page": 34,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "23": {
               "area_ranges": [
@@ -947,15 +1043,21 @@
                   "source_printed_page": 41
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "東南",
               "area_options_sqft": [
                 281
               ],
               "area_sqft": 281,
               "source_pages": [
                 43
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 36,
+              "direction_source_page": 36,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "28": {
               "area_ranges": [
@@ -999,15 +1101,21 @@
                   "source_printed_page": 44
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "東",
               "area_options_sqft": [
                 392
               ],
               "area_sqft": 392,
               "source_pages": [
                 46
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 22,
+              "direction_source_page": 22,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "06": {
               "area_ranges": [
@@ -1020,15 +1128,21 @@
                   "source_printed_page": 44
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "西北",
               "area_options_sqft": [
                 392
               ],
               "area_sqft": 392,
               "source_pages": [
                 46
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 22,
+              "direction_source_page": 22,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "12": {
               "area_ranges": [
@@ -1041,15 +1155,21 @@
                   "source_printed_page": 44
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "東南",
               "area_options_sqft": [
                 392
               ],
               "area_sqft": 392,
               "source_pages": [
                 46
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 22,
+              "direction_source_page": 22,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "02": {
               "area_ranges": [
@@ -1062,15 +1182,21 @@
                   "source_printed_page": 44
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "東",
               "area_options_sqft": [
                 388
               ],
               "area_sqft": 388,
               "source_pages": [
                 46
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 22,
+              "direction_source_page": 22,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "07": {
               "area_ranges": [
@@ -1083,15 +1209,21 @@
                   "source_printed_page": 44
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "西北",
               "area_options_sqft": [
                 388
               ],
               "area_sqft": 388,
               "source_pages": [
                 46
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 22,
+              "direction_source_page": 22,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "08": {
               "area_ranges": [
@@ -1104,15 +1236,21 @@
                   "source_printed_page": 44
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "西北",
               "area_options_sqft": [
                 388
               ],
               "area_sqft": 388,
               "source_pages": [
                 46
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 22,
+              "direction_source_page": 22,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "11": {
               "area_ranges": [
@@ -1125,15 +1263,21 @@
                   "source_printed_page": 44
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "東南",
               "area_options_sqft": [
                 388
               ],
               "area_sqft": 388,
               "source_pages": [
                 46
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 22,
+              "direction_source_page": 22,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "03": {
               "area_ranges": [
@@ -1230,15 +1374,21 @@
                   "source_printed_page": 44
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "東南",
               "area_options_sqft": [
                 400
               ],
               "area_sqft": 400,
               "source_pages": [
                 46
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 22,
+              "direction_source_page": 22,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             }
           }
         },
@@ -1255,15 +1405,21 @@
                   "source_printed_page": 45
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "北",
               "area_options_sqft": [
                 396
               ],
               "area_sqft": 396,
               "source_pages": [
                 47
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "02": {
               "area_ranges": [
@@ -1276,15 +1432,21 @@
                   "source_printed_page": 45
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "北",
               "area_options_sqft": [
                 400
               ],
               "area_sqft": 400,
               "source_pages": [
                 47
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "11": {
               "area_ranges": [
@@ -1297,15 +1459,21 @@
                   "source_printed_page": 45
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "西",
               "area_options_sqft": [
                 400
               ],
               "area_sqft": 400,
               "source_pages": [
                 47
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 30,
+              "direction_source_page": 30,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "05": {
               "area_ranges": [
@@ -1360,15 +1528,21 @@
                   "source_printed_page": 45
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "東",
               "area_options_sqft": [
                 398
               ],
               "area_sqft": 398,
               "source_pages": [
                 47
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 30,
+              "direction_source_page": 30,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "13": {
               "area_ranges": [
@@ -1444,15 +1618,21 @@
                   "source_printed_page": 45
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "東",
               "area_options_sqft": [
                 392
               ],
               "area_sqft": 392,
               "source_pages": [
                 47
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "03": {
               "area_ranges": [
@@ -1465,15 +1645,21 @@
                   "source_printed_page": 46
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "南",
               "area_options_sqft": [
                 400
               ],
               "area_sqft": 400,
               "source_pages": [
                 48
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "04": {
               "area_ranges": [
@@ -1486,15 +1672,21 @@
                   "source_printed_page": 46
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "南",
               "area_options_sqft": [
                 396
               ],
               "area_sqft": 396,
               "source_pages": [
                 48
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "07": {
               "area_ranges": [
@@ -1515,8 +1707,8 @@
                   "source_printed_page": 46
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "東",
               "area_options_sqft": [
                 401,
                 406
@@ -1524,7 +1716,13 @@
               "area_sqft": null,
               "source_pages": [
                 48
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 30,
+              "direction_source_page": 30,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "08": {
               "area_ranges": [
@@ -1587,8 +1785,8 @@
                   "source_printed_page": 46
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "西",
               "area_options_sqft": [
                 396,
                 399
@@ -1596,7 +1794,13 @@
               "area_sqft": null,
               "source_pages": [
                 48
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 30,
+              "direction_source_page": 30,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             }
           }
         },
@@ -1634,15 +1838,21 @@
                   "source_printed_page": 47
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "東北",
               "area_options_sqft": [
                 400
               ],
               "area_sqft": 400,
               "source_pages": [
                 49
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 34,
+              "direction_source_page": 34,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "06": {
               "area_ranges": [
@@ -1655,15 +1865,21 @@
                   "source_printed_page": 47
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "北",
               "area_options_sqft": [
                 400
               ],
               "area_sqft": 400,
               "source_pages": [
                 49
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 34,
+              "direction_source_page": 34,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "07": {
               "area_ranges": [
@@ -1760,15 +1976,21 @@
                   "source_printed_page": 47
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "東",
               "area_options_sqft": [
                 396
               ],
               "area_sqft": 396,
               "source_pages": [
                 49
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 34,
+              "direction_source_page": 34,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "03": {
               "area_ranges": [
@@ -1781,15 +2003,21 @@
                   "source_printed_page": 47
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "西南",
               "area_options_sqft": [
                 400
               ],
               "area_sqft": 400,
               "source_pages": [
                 49
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 34,
+              "direction_source_page": 34,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "04": {
               "area_ranges": [
@@ -1823,15 +2051,21 @@
                   "source_printed_page": 47
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "南",
               "area_options_sqft": [
                 407
               ],
               "area_sqft": 407,
               "source_pages": [
                 49
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 34,
+              "direction_source_page": 34,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             }
           }
         },
@@ -1848,15 +2082,21 @@
                   "source_printed_page": 48
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "西北",
               "area_options_sqft": [
                 396
               ],
               "area_sqft": 396,
               "source_pages": [
                 50
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 40,
+              "direction_source_page": 40,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "04": {
               "area_ranges": [
@@ -1869,15 +2109,21 @@
                   "source_printed_page": 48
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "東南",
               "area_options_sqft": [
                 396
               ],
               "area_sqft": 396,
               "source_pages": [
                 50
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 40,
+              "direction_source_page": 40,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "02": {
               "area_ranges": [
@@ -1932,15 +2178,21 @@
                   "source_printed_page": 48
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "東",
               "area_options_sqft": [
                 394
               ],
               "area_sqft": 394,
               "source_pages": [
                 50
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 42,
+              "direction_source_page": 42,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "08": {
               "area_ranges": [
@@ -1953,15 +2205,21 @@
                   "source_printed_page": 48
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "西",
               "area_options_sqft": [
                 394
               ],
               "area_sqft": 394,
               "source_pages": [
                 50
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 42,
+              "direction_source_page": 42,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "09": {
               "area_ranges": [
@@ -1974,15 +2232,21 @@
                   "source_printed_page": 48
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "西",
               "area_options_sqft": [
                 390
               ],
               "area_sqft": 390,
               "source_pages": [
                 50
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 42,
+              "direction_source_page": 42,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "10": {
               "area_ranges": [
@@ -2016,15 +2280,21 @@
                   "source_printed_page": 48
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "東北",
               "area_options_sqft": [
                 404
               ],
               "area_sqft": 404,
               "source_pages": [
                 50
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 40,
+              "direction_source_page": 40,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "14": {
               "area_ranges": [
@@ -2037,15 +2307,21 @@
                   "source_printed_page": 48
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "東北",
               "area_options_sqft": [
                 395
               ],
               "area_sqft": 395,
               "source_pages": [
                 50
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 40,
+              "direction_source_page": 40,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "06": {
               "area_ranges": [
@@ -2066,8 +2342,8 @@
                   "source_printed_page": 49
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "東",
               "area_options_sqft": [
                 390,
                 394
@@ -2075,7 +2351,13 @@
               "area_sqft": null,
               "source_pages": [
                 51
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 42,
+              "direction_source_page": 42,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "07": {
               "area_ranges": [
@@ -2088,15 +2370,21 @@
                   "source_printed_page": 49
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "東",
               "area_options_sqft": [
                 404
               ],
               "area_sqft": 404,
               "source_pages": [
                 51
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 42,
+              "direction_source_page": 42,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "11": {
               "area_ranges": [
@@ -2139,15 +2427,21 @@
                   "source_printed_page": 49
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "西南",
               "area_options_sqft": [
                 404
               ],
               "area_sqft": 404,
               "source_pages": [
                 51
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 40,
+              "direction_source_page": 40,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             }
           }
         }
@@ -2443,15 +2737,21 @@
                   "source_printed_page": 34
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "北",
               "area_options_sqft": [
                 291
               ],
               "area_sqft": 291,
               "source_pages": [
                 36
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 22,
+              "direction_source_page": 22,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "10": {
               "area_ranges": [
@@ -2464,15 +2764,21 @@
                   "source_printed_page": 34
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "南",
               "area_options_sqft": [
                 291
               ],
               "area_sqft": 291,
               "source_pages": [
                 36
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 22,
+              "direction_source_page": 22,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "18": {
               "area_ranges": [
@@ -2485,15 +2791,21 @@
                   "source_printed_page": 34
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "東南",
               "area_options_sqft": [
                 291
               ],
               "area_sqft": 291,
               "source_pages": [
                 36
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 24,
+              "direction_source_page": 24,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "06": {
               "area_ranges": [
@@ -2506,15 +2818,21 @@
                   "source_printed_page": 34
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "北",
               "area_options_sqft": [
                 281
               ],
               "area_sqft": 281,
               "source_pages": [
                 36
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 22,
+              "direction_source_page": 22,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "09": {
               "area_ranges": [
@@ -2527,15 +2845,21 @@
                   "source_printed_page": 34
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "南",
               "area_options_sqft": [
                 281
               ],
               "area_sqft": 281,
               "source_pages": [
                 36
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 22,
+              "direction_source_page": 22,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "17": {
               "area_ranges": [
@@ -2548,15 +2872,21 @@
                   "source_printed_page": 34
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "東南",
               "area_options_sqft": [
                 281
               ],
               "area_sqft": 281,
               "source_pages": [
                 36
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 24,
+              "direction_source_page": 24,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "07": {
               "area_ranges": [
@@ -2569,15 +2899,21 @@
                   "source_printed_page": 34
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "北",
               "area_options_sqft": [
                 285
               ],
               "area_sqft": 285,
               "source_pages": [
                 36
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 22,
+              "direction_source_page": 22,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "08": {
               "area_ranges": [
@@ -2590,15 +2926,21 @@
                   "source_printed_page": 34
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "南",
               "area_options_sqft": [
                 285
               ],
               "area_sqft": 285,
               "source_pages": [
                 36
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 22,
+              "direction_source_page": 22,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "16": {
               "area_ranges": [
@@ -2632,15 +2974,21 @@
                   "source_printed_page": 35
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "西北",
               "area_options_sqft": [
                 293
               ],
               "area_sqft": 293,
               "source_pages": [
                 37
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 24,
+              "direction_source_page": 24,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "20": {
               "area_ranges": [
@@ -2653,15 +3001,21 @@
                   "source_printed_page": 35
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "西北",
               "area_options_sqft": [
                 296
               ],
               "area_sqft": 296,
               "source_pages": [
                 37
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 24,
+              "direction_source_page": 24,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "21": {
               "area_ranges": [
@@ -2804,15 +3158,21 @@
                   "source_printed_page": 36
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "東南",
               "area_options_sqft": [
                 292
               ],
               "area_sqft": 292,
               "source_pages": [
                 38
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 30,
+              "direction_source_page": 30,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "02": {
               "area_ranges": [
@@ -3119,15 +3479,21 @@
                   "source_printed_page": 36
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "東南",
               "area_options_sqft": [
                 287
               ],
               "area_sqft": 287,
               "source_pages": [
                 38
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 30,
+              "direction_source_page": 30,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "08": {
               "area_ranges": [
@@ -3140,15 +3506,21 @@
                   "source_printed_page": 36
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "東南",
               "area_options_sqft": [
                 291
               ],
               "area_sqft": 291,
               "source_pages": [
                 38
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 30,
+              "direction_source_page": 30,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "09": {
               "area_ranges": [
@@ -3161,15 +3533,21 @@
                   "source_printed_page": 36
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "西北",
               "area_options_sqft": [
                 291
               ],
               "area_sqft": 291,
               "source_pages": [
                 38
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 30,
+              "direction_source_page": 30,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "10": {
               "area_ranges": [
@@ -3182,15 +3560,21 @@
                   "source_printed_page": 36
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "西北",
               "area_options_sqft": [
                 291
               ],
               "area_sqft": 291,
               "source_pages": [
                 38
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 30,
+              "direction_source_page": 30,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "12": {
               "area_ranges": [
@@ -3329,15 +3713,21 @@
                   "source_printed_page": 37
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "西",
               "area_options_sqft": [
                 285
               ],
               "area_sqft": 285,
               "source_pages": [
                 39
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 32,
+              "direction_source_page": 32,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "18": {
               "area_ranges": [
@@ -3350,15 +3740,21 @@
                   "source_printed_page": 37
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "西",
               "area_options_sqft": [
                 281
               ],
               "area_sqft": 281,
               "source_pages": [
                 39
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 32,
+              "direction_source_page": 32,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "19": {
               "area_ranges": [
@@ -3476,15 +3872,21 @@
                   "source_printed_page": 37
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "北",
               "area_options_sqft": [
                 286
               ],
               "area_sqft": 286,
               "source_pages": [
                 39
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 32,
+              "direction_source_page": 32,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "30": {
               "area_ranges": [
@@ -3497,15 +3899,21 @@
                   "source_printed_page": 37
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "南",
               "area_options_sqft": [
                 286
               ],
               "area_sqft": 286,
               "source_pages": [
                 39
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 32,
+              "direction_source_page": 32,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             }
           }
         }
@@ -3528,15 +3936,21 @@
                   "source_printed_page": 30
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "北",
               "area_options_sqft": [
                 382
               ],
               "area_sqft": 382,
               "source_pages": [
                 32
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 24,
+              "direction_source_page": 24,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "04": {
               "area_ranges": [
@@ -3549,15 +3963,21 @@
                   "source_printed_page": 30
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "南",
               "area_options_sqft": [
                 382
               ],
               "area_sqft": 382,
               "source_pages": [
                 32
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 24,
+              "direction_source_page": 24,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "02": {
               "area_ranges": [
@@ -3612,15 +4032,21 @@
                   "source_printed_page": 30
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "東南",
               "area_options_sqft": [
                 287
               ],
               "area_sqft": 287,
               "source_pages": [
                 32
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 24,
+              "direction_source_page": 24,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "06": {
               "area_ranges": [
@@ -3633,15 +4059,21 @@
                   "source_printed_page": 30
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "東南",
               "area_options_sqft": [
                 287
               ],
               "area_sqft": 287,
               "source_pages": [
                 32
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 24,
+              "direction_source_page": 24,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "17": {
               "area_ranges": [
@@ -3654,15 +4086,21 @@
                   "source_printed_page": 30
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "西北",
               "area_options_sqft": [
                 287
               ],
               "area_sqft": 287,
               "source_pages": [
                 32
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 24,
+              "direction_source_page": 24,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "18": {
               "area_ranges": [
@@ -3675,15 +4113,21 @@
                   "source_printed_page": 30
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "西北",
               "area_options_sqft": [
                 287
               ],
               "area_sqft": 287,
               "source_pages": [
                 32
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 24,
+              "direction_source_page": 24,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "07": {
               "area_ranges": [
@@ -3780,15 +4224,21 @@
                   "source_printed_page": 30
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "西",
               "area_options_sqft": [
                 384
               ],
               "area_sqft": 384,
               "source_pages": [
                 32
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 24,
+              "direction_source_page": 24,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "19": {
               "area_ranges": [
@@ -3801,15 +4251,21 @@
                   "source_printed_page": 30
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "西",
               "area_options_sqft": [
                 384
               ],
               "area_sqft": 384,
               "source_pages": [
                 32
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 24,
+              "direction_source_page": 24,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "20": {
               "area_ranges": [
@@ -3822,15 +4278,21 @@
                   "source_printed_page": 30
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "西",
               "area_options_sqft": [
                 384
               ],
               "area_sqft": 384,
               "source_pages": [
                 32
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 24,
+              "direction_source_page": 24,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "21": {
               "area_ranges": [
@@ -3843,15 +4305,21 @@
                   "source_printed_page": 30
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "東",
               "area_options_sqft": [
                 384
               ],
               "area_sqft": 384,
               "source_pages": [
                 32
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 24,
+              "direction_source_page": 24,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "11": {
               "area_ranges": [
@@ -3864,15 +4332,21 @@
                   "source_printed_page": 30
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "南",
               "area_options_sqft": [
                 385
               ],
               "area_sqft": 385,
               "source_pages": [
                 32
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 24,
+              "direction_source_page": 24,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "16": {
               "area_ranges": [
@@ -3885,15 +4359,21 @@
                   "source_printed_page": 30
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "北",
               "area_options_sqft": [
                 385
               ],
               "area_sqft": 385,
               "source_pages": [
                 32
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 24,
+              "direction_source_page": 24,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "12": {
               "area_ranges": [
@@ -3906,15 +4386,21 @@
                   "source_printed_page": 31
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "南",
               "area_options_sqft": [
                 283
               ],
               "area_sqft": 283,
               "source_pages": [
                 33
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 24,
+              "direction_source_page": 24,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "15": {
               "area_ranges": [
@@ -3927,15 +4413,21 @@
                   "source_printed_page": 31
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "北",
               "area_options_sqft": [
                 283
               ],
               "area_sqft": 283,
               "source_pages": [
                 33
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 24,
+              "direction_source_page": 24,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "13": {
               "area_ranges": [
@@ -3948,15 +4440,21 @@
                   "source_printed_page": 31
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "南",
               "area_options_sqft": [
                 381
               ],
               "area_sqft": 381,
               "source_pages": [
                 33
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 24,
+              "direction_source_page": 24,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "14": {
               "area_ranges": [
@@ -3969,15 +4467,21 @@
                   "source_printed_page": 31
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "北",
               "area_options_sqft": [
                 381
               ],
               "area_sqft": 381,
               "source_pages": [
                 33
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 24,
+              "direction_source_page": 24,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             }
           }
         },
@@ -4015,15 +4519,21 @@
                   "source_printed_page": 32
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "西",
               "area_options_sqft": [
                 283
               ],
               "area_sqft": 283,
               "source_pages": [
                 34
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "05": {
               "area_ranges": [
@@ -4036,15 +4546,21 @@
                   "source_printed_page": 32
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "東",
               "area_options_sqft": [
                 283
               ],
               "area_sqft": 283,
               "source_pages": [
                 34
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "03": {
               "area_ranges": [
@@ -4057,15 +4573,21 @@
                   "source_printed_page": 32
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "西",
               "area_options_sqft": [
                 381
               ],
               "area_sqft": 381,
               "source_pages": [
                 34
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "04": {
               "area_ranges": [
@@ -4078,15 +4600,21 @@
                   "source_printed_page": 32
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "東",
               "area_options_sqft": [
                 381
               ],
               "area_sqft": 381,
               "source_pages": [
                 34
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "06": {
               "area_ranges": [
@@ -4099,15 +4627,21 @@
                   "source_printed_page": 32
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "東",
               "area_options_sqft": [
                 385
               ],
               "area_sqft": 385,
               "source_pages": [
                 34
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "18": {
               "area_ranges": [
@@ -4120,15 +4654,21 @@
                   "source_printed_page": 32
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "西",
               "area_options_sqft": [
                 385
               ],
               "area_sqft": 385,
               "source_pages": [
                 34
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "07": {
               "area_ranges": [
@@ -4141,15 +4681,21 @@
                   "source_printed_page": 32
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "東北",
               "area_options_sqft": [
                 287
               ],
               "area_sqft": 287,
               "source_pages": [
                 34
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "08": {
               "area_ranges": [
@@ -4162,15 +4708,21 @@
                   "source_printed_page": 32
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "東北",
               "area_options_sqft": [
                 287
               ],
               "area_sqft": 287,
               "source_pages": [
                 34
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "19": {
               "area_ranges": [
@@ -4183,15 +4735,21 @@
                   "source_printed_page": 32
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "西南",
               "area_options_sqft": [
                 287
               ],
               "area_sqft": 287,
               "source_pages": [
                 34
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "20": {
               "area_ranges": [
@@ -4204,15 +4762,21 @@
                   "source_printed_page": 32
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "西南",
               "area_options_sqft": [
                 287
               ],
               "area_sqft": 287,
               "source_pages": [
                 34
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "09": {
               "area_ranges": [
@@ -4267,15 +4831,21 @@
                   "source_printed_page": 33
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "東",
               "area_options_sqft": [
                 391
               ],
               "area_sqft": 391,
               "source_pages": [
                 35
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "13": {
               "area_ranges": [
@@ -4288,15 +4858,21 @@
                   "source_printed_page": 33
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "東",
               "area_options_sqft": [
                 391
               ],
               "area_sqft": 391,
               "source_pages": [
                 35
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "21": {
               "area_ranges": [
@@ -4309,15 +4885,21 @@
                   "source_printed_page": 33
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "南",
               "area_options_sqft": [
                 391
               ],
               "area_sqft": 391,
               "source_pages": [
                 35
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "22": {
               "area_ranges": [
@@ -4330,15 +4912,21 @@
                   "source_printed_page": 33
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "北",
               "area_options_sqft": [
                 391
               ],
               "area_sqft": 391,
               "source_pages": [
                 35
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "12": {
               "area_ranges": [
@@ -4351,15 +4939,21 @@
                   "source_printed_page": 33
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "東",
               "area_options_sqft": [
                 292
               ],
               "area_sqft": 292,
               "source_pages": [
                 35
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "14": {
               "area_ranges": [
@@ -4372,15 +4966,21 @@
                   "source_printed_page": 33
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "東",
               "area_options_sqft": [
                 401
               ],
               "area_sqft": 401,
               "source_pages": [
                 35
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "15": {
               "area_ranges": [
@@ -4414,15 +5014,21 @@
                   "source_printed_page": 33
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "西",
               "area_options_sqft": [
                 377
               ],
               "area_sqft": 377,
               "source_pages": [
                 35
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "17": {
               "area_ranges": [
@@ -4435,15 +5041,21 @@
                   "source_printed_page": 33
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "開放式",
+              "direction": "西",
               "area_options_sqft": [
                 285
               ],
               "area_sqft": 285,
               "source_pages": [
                 35
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             }
           }
         }
@@ -4466,15 +5078,21 @@
                   "source_printed_page": 72
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "東北",
               "area_options_sqft": [
                 384
               ],
               "area_sqft": 384,
               "source_pages": [
                 74
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "06": {
               "area_ranges": [
@@ -4487,15 +5105,21 @@
                   "source_printed_page": 72
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "西南",
               "area_options_sqft": [
                 384
               ],
               "area_sqft": 384,
               "source_pages": [
                 74
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "07": {
               "area_ranges": [
@@ -4508,15 +5132,21 @@
                   "source_printed_page": 72
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "西南",
               "area_options_sqft": [
                 384
               ],
               "area_sqft": 384,
               "source_pages": [
                 74
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "02": {
               "area_ranges": [
@@ -4529,15 +5159,21 @@
                   "source_printed_page": 72
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "東北",
               "area_options_sqft": [
                 381
               ],
               "area_sqft": 381,
               "source_pages": [
                 74
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "03": {
               "area_ranges": [
@@ -4642,8 +5278,8 @@
                   "source_printed_page": 73
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "西北",
               "area_options_sqft": [
                 392,
                 395
@@ -4652,7 +5288,13 @@
               "source_pages": [
                 74,
                 75
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "10": {
               "area_ranges": [
@@ -4673,8 +5315,8 @@
                   "source_printed_page": 73
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "西北",
               "area_options_sqft": [
                 386,
                 389
@@ -4683,7 +5325,13 @@
               "source_pages": [
                 74,
                 75
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "11": {
               "area_ranges": [
@@ -4726,15 +5374,21 @@
                   "source_printed_page": 73
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "東南",
               "area_options_sqft": [
                 391
               ],
               "area_sqft": 391,
               "source_pages": [
                 75
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 28,
+              "direction_source_page": 28,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             }
           }
         },
@@ -4751,15 +5405,21 @@
                   "source_printed_page": 74
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "東北",
               "area_options_sqft": [
                 385
               ],
               "area_sqft": 385,
               "source_pages": [
                 76
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 38,
+              "direction_source_page": 38,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "02": {
               "area_ranges": [
@@ -4814,15 +5474,21 @@
                   "source_printed_page": 74
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "東北",
               "area_options_sqft": [
                 376
               ],
               "area_sqft": 376,
               "source_pages": [
                 76
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 38,
+              "direction_source_page": 38,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "08": {
               "area_ranges": [
@@ -4835,15 +5501,21 @@
                   "source_printed_page": 74
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "西南",
               "area_options_sqft": [
                 376
               ],
               "area_sqft": 376,
               "source_pages": [
                 76
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 38,
+              "direction_source_page": 38,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "04": {
               "area_ranges": [
@@ -4919,15 +5591,21 @@
                   "source_printed_page": 74
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "西南",
               "area_options_sqft": [
                 391
               ],
               "area_sqft": 391,
               "source_pages": [
                 76
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 38,
+              "direction_source_page": 38,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "10": {
               "area_ranges": [
@@ -4940,15 +5618,21 @@
                   "source_printed_page": 74
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "西南",
               "area_options_sqft": [
                 386
               ],
               "area_sqft": 386,
               "source_pages": [
                 76
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 38,
+              "direction_source_page": 38,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "11": {
               "area_ranges": [
@@ -5020,8 +5704,8 @@
                   "source_printed_page": 75
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "西北",
               "area_options_sqft": [
                 386,
                 390
@@ -5029,7 +5713,13 @@
               "area_sqft": null,
               "source_pages": [
                 77
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 36,
+              "direction_source_page": 36,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "14": {
               "area_ranges": [
@@ -5050,8 +5740,8 @@
                   "source_printed_page": 75
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "西北",
               "area_options_sqft": [
                 386,
                 390
@@ -5059,7 +5749,13 @@
               "area_sqft": null,
               "source_pages": [
                 77
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 36,
+              "direction_source_page": 36,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "15": {
               "area_ranges": [
@@ -5080,8 +5776,8 @@
                   "source_printed_page": 75
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "西北",
               "area_options_sqft": [
                 386,
                 390
@@ -5089,7 +5785,13 @@
               "area_sqft": null,
               "source_pages": [
                 77
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 36,
+              "direction_source_page": 36,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "16": {
               "area_ranges": [
@@ -5102,15 +5804,21 @@
                   "source_printed_page": 75
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "東南",
               "area_options_sqft": [
                 390
               ],
               "area_sqft": 390,
               "source_pages": [
                 77
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 36,
+              "direction_source_page": 36,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "17": {
               "area_ranges": [
@@ -5123,15 +5831,21 @@
                   "source_printed_page": 75
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "東南",
               "area_options_sqft": [
                 391
               ],
               "area_sqft": 391,
               "source_pages": [
                 77
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 36,
+              "direction_source_page": 36,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             }
           }
         },
@@ -5148,15 +5862,21 @@
                   "source_printed_page": 76
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "東北",
               "area_options_sqft": [
                 386
               ],
               "area_sqft": 386,
               "source_pages": [
                 78
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 50,
+              "direction_source_page": 50,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "12": {
               "area_ranges": [
@@ -5169,15 +5889,21 @@
                   "source_printed_page": 76
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "西南",
               "area_options_sqft": [
                 386
               ],
               "area_sqft": 386,
               "source_pages": [
                 78
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 50,
+              "direction_source_page": 50,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "02": {
               "area_ranges": [
@@ -5232,15 +5958,21 @@
                   "source_printed_page": 76
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "東北",
               "area_options_sqft": [
                 376
               ],
               "area_sqft": 376,
               "source_pages": [
                 78
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 50,
+              "direction_source_page": 50,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "10": {
               "area_ranges": [
@@ -5253,15 +5985,21 @@
                   "source_printed_page": 76
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "西南",
               "area_options_sqft": [
                 376
               ],
               "area_sqft": 376,
               "source_pages": [
                 78
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 50,
+              "direction_source_page": 50,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "04": {
               "area_ranges": [
@@ -5274,15 +6012,21 @@
                   "source_printed_page": 76
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "東北",
               "area_options_sqft": [
                 388
               ],
               "area_sqft": 388,
               "source_pages": [
                 78
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 50,
+              "direction_source_page": 50,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "05": {
               "area_ranges": [
@@ -5337,15 +6081,21 @@
                   "source_printed_page": 76
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "西南",
               "area_options_sqft": [
                 389
               ],
               "area_sqft": 389,
               "source_pages": [
                 78
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 50,
+              "direction_source_page": 50,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "08": {
               "area_ranges": [
@@ -5358,15 +6108,21 @@
                   "source_printed_page": 77
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "西南",
               "area_options_sqft": [
                 391
               ],
               "area_sqft": 391,
               "source_pages": [
                 79
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 50,
+              "direction_source_page": 50,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "09": {
               "area_ranges": [
@@ -5379,15 +6135,21 @@
                   "source_printed_page": 77
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "西南",
               "area_options_sqft": [
                 391
               ],
               "area_sqft": 391,
               "source_pages": [
                 79
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 50,
+              "direction_source_page": 50,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "13": {
               "area_ranges": [
@@ -5400,15 +6162,21 @@
                   "source_printed_page": 77
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "東南",
               "area_options_sqft": [
                 391
               ],
               "area_sqft": 391,
               "source_pages": [
                 79
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 48,
+              "direction_source_page": 48,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "14": {
               "area_ranges": [
@@ -5421,15 +6189,21 @@
                   "source_printed_page": 77
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "東南",
               "area_options_sqft": [
                 390
               ],
               "area_sqft": 390,
               "source_pages": [
                 79
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 48,
+              "direction_source_page": 48,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "15": {
               "area_ranges": [
@@ -5450,8 +6224,8 @@
                   "source_printed_page": 77
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "西北",
               "area_options_sqft": [
                 386,
                 390
@@ -5459,7 +6233,13 @@
               "area_sqft": null,
               "source_pages": [
                 79
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 48,
+              "direction_source_page": 48,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "16": {
               "area_ranges": [
@@ -5480,8 +6260,8 @@
                   "source_printed_page": 77
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "西北",
               "area_options_sqft": [
                 386,
                 390
@@ -5489,7 +6269,13 @@
               "area_sqft": null,
               "source_pages": [
                 79
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 48,
+              "direction_source_page": 48,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "17": {
               "area_ranges": [
@@ -5510,8 +6296,8 @@
                   "source_printed_page": 77
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "西北",
               "area_options_sqft": [
                 386,
                 390
@@ -5519,7 +6305,13 @@
               "area_sqft": null,
               "source_pages": [
                 79
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 48,
+              "direction_source_page": 48,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "18": {
               "area_ranges": [
@@ -5629,15 +6421,21 @@
                   "source_printed_page": 79
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "西南",
               "area_options_sqft": [
                 381
               ],
               "area_sqft": 381,
               "source_pages": [
                 81
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 64,
+              "direction_source_page": 64,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "04": {
               "area_ranges": [
@@ -5650,15 +6448,21 @@
                   "source_printed_page": 79
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "西南",
               "area_options_sqft": [
                 395
               ],
               "area_sqft": 395,
               "source_pages": [
                 81
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 64,
+              "direction_source_page": 64,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "05": {
               "area_ranges": [
@@ -5671,15 +6475,21 @@
                   "source_printed_page": 79
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "西南",
               "area_options_sqft": [
                 395
               ],
               "area_sqft": 395,
               "source_pages": [
                 81
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 64,
+              "direction_source_page": 64,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "06": {
               "area_ranges": [
@@ -5793,8 +6603,8 @@
                   "source_printed_page": 80
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "東北",
               "area_options_sqft": [
                 389,
                 392
@@ -5803,7 +6613,13 @@
               "source_pages": [
                 81,
                 82
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 64,
+              "direction_source_page": 64,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "10": {
               "area_ranges": [
@@ -5824,8 +6640,8 @@
                   "source_printed_page": 80
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房細廳（面積推算）",
+              "direction": "東北",
               "area_options_sqft": [
                 378,
                 381
@@ -5833,7 +6649,13 @@
               "area_sqft": null,
               "source_pages": [
                 82
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 64,
+              "direction_source_page": 64,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "11": {
               "area_ranges": [
@@ -5992,15 +6814,21 @@
                   "source_printed_page": 81
                 }
               ],
-              "layout": null,
-              "direction": null,
+              "layout": "一房大廳（面積推算）",
+              "direction": "東南",
               "area_options_sqft": [
                 391
               ],
               "area_sqft": 391,
               "source_pages": [
                 83
-              ]
+              ],
+              "layout_basis": "實用面積及用戶指定的剩餘戶型範圍；一房為改裝參考，大細廳為各苑相對實用面積分組，不代表實測客飯廳面積。以最低樓層面積組別固定分類。",
+              "official_layout": "客／飯廳（未見獨立睡房間隔）",
+              "view": null,
+              "layout_source_page": 66,
+              "direction_source_page": 66,
+              "direction_basis": "標準樓層平面圖主要客飯廳窗戶及指北針目測，八方近似值；未核對每個特殊樓層或遮擋。"
             },
             "17": {
               "area_ranges": [
@@ -6048,5 +6876,16 @@
         }
       }
     }
-  ]
+  ],
+  "selection_notes": {
+    "scope": "依用戶提供剩餘戶型：啟陽、匯熙開放式；影輝開放式及一房；朗風、裕豐一房。實際可售須以 dashboard.json 配對。",
+    "layout_cutoffs_sqft": {
+      "影輝苑": 390,
+      "朗風苑": 394,
+      "裕豐苑": 389
+    },
+    "layout_warning": "大細廳為各苑面積代理分組（以最低面積值），非官方房數或實測客飯廳大小。",
+    "direction_warning": "標準樓層圖近似方向；特殊樓層、景觀、遮擋未逐一核實。",
+    "excluded": "不刪除已售或非目標戶型的面積紀錄。"
+  }
 }
