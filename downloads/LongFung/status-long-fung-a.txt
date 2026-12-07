@@ -34,15 +34,15 @@
 2302 2303 2304 2305 2306 2307 2308 2310 2311 2312
 22/F
 2201 2202 2203 2204 2205 2206 2207 2208 2209 2210 2211 2212
-最後更新日期  Last Modified Date  :  2026-12-07 13:14
+最後更新日期  Last Modified Date  :  2026-12-07 19:41
 朗風苑 A座 LONG FUNG COURT BLOCK A
 朗風街18號   |   18 Long Fung Street
 居屋 2025 HOS 2025  
 剩餘單位數目(A座)
-No. of remaining flat(s) (BLOCK A) 182
+No. of remaining flat(s) (BLOCK A) 184
 以下申請類別*的尚餘配額/可選單位數目 (包括A座、B座、C座及D座)
 Quota / flat(s) available for following application categories* (for BLOCK A, BLOCK B, BLOCK C & BLOCK D)
-其他家庭申請者 Other Family Applicants 258
+其他家庭申請者 Other Family Applicants 262
 1 2 3 4 5 6 7 8 9 10 11 12
 已售單位
 Flats Sold
@@ -102,15 +102,15 @@ Flats Available
 501 502 503 504 505 506 507 508 509 510 511 512
 4/F
 401 402 403 404 405 406 407 408 409 410 412
-最後更新日期  Last Modified Date  :  2026-12-07 13:14
+最後更新日期  Last Modified Date  :  2026-12-07 19:41
 朗風苑 A座 LONG FUNG COURT BLOCK A
 朗風街18號   |   18 Long Fung Street
 居屋 2025 HOS 2025  
 剩餘單位數目(A座)
-No. of remaining flat(s) (BLOCK A) 182
+No. of remaining flat(s) (BLOCK A) 184
 以下申請類別*的尚餘配額/可選單位數目 (包括A座、B座、C座及D座)
 Quota / flat(s) available for following application categories* (for BLOCK A, BLOCK B, BLOCK C & BLOCK D)
-其他家庭申請者 Other Family Applicants 258
+其他家庭申請者 Other Family Applicants 262
 1 2 3 4 5 6 7 8 9 10 11 12
 已售單位
 Flats Sold
@@ -138,15 +138,15 @@ Flats Available
 301 302 303 304 305 306 307 308 310 311 312
 2/F
 201 202 203 204 205 206 207 208 209 210 211 212
-最後更新日期  Last Modified Date  :  2026-12-07 13:14
+最後更新日期  Last Modified Date  :  2026-12-07 19:41
 朗風苑 A座 LONG FUNG COURT BLOCK A
 朗風街18號   |   18 Long Fung Street
 居屋 2025 HOS 2025  
 剩餘單位數目(A座)
-No. of remaining flat(s) (BLOCK A) 182
+No. of remaining flat(s) (BLOCK A) 184
 以下申請類別*的尚餘配額/可選單位數目 (包括A座、B座、C座及D座)
 Quota / flat(s) available for following application categories* (for BLOCK A, BLOCK B, BLOCK C & BLOCK D)
-其他家庭申請者 Other Family Applicants 258
+其他家庭申請者 Other Family Applicants 262
 1 2 3 4 5 6 7 8 9 10 11 12
 已售單位
 Flats Sold
