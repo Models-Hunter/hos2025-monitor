@@ -1,0 +1,6052 @@
+{
+  "schema_version": 2,
+  "data_status": "floor_specific_area_extracted",
+  "projects": [
+    {
+      "name": "啟陽苑",
+      "id": "KaiYeung",
+      "blocks": {
+        "A": {
+          "units": {
+            "01": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 482,
+                  "area_sqm": 44.8,
+                  "source_pdf_page": 40,
+                  "source_printed_page": 38
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                482
+              ],
+              "area_sqft": 482,
+              "source_pages": [
+                40
+              ]
+            },
+            "02": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 468,
+                  "area_sqm": 43.5,
+                  "source_pdf_page": 40,
+                  "source_printed_page": 38
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                468
+              ],
+              "area_sqft": 468,
+              "source_pages": [
+                40
+              ]
+            },
+            "03": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 488,
+                  "area_sqm": 45.3,
+                  "source_pdf_page": 40,
+                  "source_printed_page": 38
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                488
+              ],
+              "area_sqft": 488,
+              "source_pages": [
+                40
+              ]
+            },
+            "04": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 381,
+                  "area_sqm": 35.4,
+                  "source_pdf_page": 40,
+                  "source_printed_page": 38
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                381
+              ],
+              "area_sqft": 381,
+              "source_pages": [
+                40
+              ]
+            },
+            "17": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 381,
+                  "area_sqm": 35.4,
+                  "source_pdf_page": 40,
+                  "source_printed_page": 38
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                381
+              ],
+              "area_sqft": 381,
+              "source_pages": [
+                40
+              ]
+            },
+            "05": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 283,
+                  "area_sqm": 26.3,
+                  "source_pdf_page": 40,
+                  "source_printed_page": 38
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                283
+              ],
+              "area_sqft": 283,
+              "source_pages": [
+                40
+              ]
+            },
+            "06": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 287,
+                  "area_sqm": 26.7,
+                  "source_pdf_page": 40,
+                  "source_printed_page": 38
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                287
+              ],
+              "area_sqft": 287,
+              "source_pages": [
+                40
+              ]
+            },
+            "09": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 287,
+                  "area_sqm": 26.7,
+                  "source_pdf_page": 40,
+                  "source_printed_page": 38
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                287
+              ],
+              "area_sqft": 287,
+              "source_pages": [
+                40
+              ]
+            },
+            "07": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 282,
+                  "area_sqm": 26.2,
+                  "source_pdf_page": 40,
+                  "source_printed_page": 38
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                282
+              ],
+              "area_sqft": 282,
+              "source_pages": [
+                40
+              ]
+            },
+            "08": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 282,
+                  "area_sqm": 26.2,
+                  "source_pdf_page": 40,
+                  "source_printed_page": 38
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                282
+              ],
+              "area_sqft": 282,
+              "source_pages": [
+                40
+              ]
+            },
+            "10": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 391,
+                  "area_sqm": 36.3,
+                  "source_pdf_page": 41,
+                  "source_printed_page": 39
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                391
+              ],
+              "area_sqft": 391,
+              "source_pages": [
+                41
+              ]
+            },
+            "11": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 490,
+                  "area_sqm": 45.5,
+                  "source_pdf_page": 41,
+                  "source_printed_page": 39
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                490
+              ],
+              "area_sqft": 490,
+              "source_pages": [
+                41
+              ]
+            },
+            "12": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 295,
+                  "area_sqm": 27.4,
+                  "source_pdf_page": 41,
+                  "source_printed_page": 39
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                295
+              ],
+              "area_sqft": 295,
+              "source_pages": [
+                41
+              ]
+            },
+            "13": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 295,
+                  "area_sqm": 27.4,
+                  "source_pdf_page": 41,
+                  "source_printed_page": 39
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                295
+              ],
+              "area_sqft": 295,
+              "source_pages": [
+                41
+              ]
+            },
+            "14": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 377,
+                  "area_sqm": 35.0,
+                  "source_pdf_page": 41,
+                  "source_printed_page": 39
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                377
+              ],
+              "area_sqft": 377,
+              "source_pages": [
+                41
+              ]
+            },
+            "15": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 375,
+                  "area_sqm": 34.8,
+                  "source_pdf_page": 41,
+                  "source_printed_page": 39
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                375
+              ],
+              "area_sqft": 375,
+              "source_pages": [
+                41
+              ]
+            },
+            "16": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 375,
+                  "area_sqm": 34.8,
+                  "source_pdf_page": 41,
+                  "source_printed_page": 39
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                375
+              ],
+              "area_sqft": 375,
+              "source_pages": [
+                41
+              ]
+            }
+          }
+        },
+        "B": {
+          "units": {
+            "01": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 385,
+                  "area_sqm": 35.8,
+                  "source_pdf_page": 41,
+                  "source_printed_page": 39
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                385
+              ],
+              "area_sqft": 385,
+              "source_pages": [
+                41
+              ]
+            },
+            "13": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 385,
+                  "area_sqm": 35.8,
+                  "source_pdf_page": 41,
+                  "source_printed_page": 39
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                385
+              ],
+              "area_sqft": 385,
+              "source_pages": [
+                41
+              ]
+            },
+            "16": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 385,
+                  "area_sqm": 35.8,
+                  "source_pdf_page": 41,
+                  "source_printed_page": 39
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                385
+              ],
+              "area_sqft": 385,
+              "source_pages": [
+                41
+              ]
+            },
+            "02": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 468,
+                  "area_sqm": 43.5,
+                  "source_pdf_page": 41,
+                  "source_printed_page": 39
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                468
+              ],
+              "area_sqft": 468,
+              "source_pages": [
+                41
+              ]
+            },
+            "03": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 42,
+                  "source_printed_page": 40
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                42
+              ]
+            },
+            "09": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 42,
+                  "source_printed_page": 40
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                42
+              ]
+            },
+            "12": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 42,
+                  "source_printed_page": 40
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                42
+              ]
+            },
+            "24": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 42,
+                  "source_printed_page": 40
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                42
+              ]
+            },
+            "29": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 42,
+                  "source_printed_page": 40
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                42
+              ]
+            },
+            "04": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 478,
+                  "area_sqm": 44.4,
+                  "source_pdf_page": 42,
+                  "source_printed_page": 40
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                478
+              ],
+              "area_sqft": 478,
+              "source_pages": [
+                42
+              ]
+            },
+            "05": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 383,
+                  "area_sqm": 35.6,
+                  "source_pdf_page": 42,
+                  "source_printed_page": 40
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                383
+              ],
+              "area_sqft": 383,
+              "source_pages": [
+                42
+              ]
+            },
+            "06": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 298,
+                  "area_sqm": 27.7,
+                  "source_pdf_page": 42,
+                  "source_printed_page": 40
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                298
+              ],
+              "area_sqft": 298,
+              "source_pages": [
+                42
+              ]
+            },
+            "07": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 298,
+                  "area_sqm": 27.7,
+                  "source_pdf_page": 42,
+                  "source_printed_page": 40
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                298
+              ],
+              "area_sqft": 298,
+              "source_pages": [
+                42
+              ]
+            },
+            "08": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 390,
+                  "area_sqm": 36.2,
+                  "source_pdf_page": 42,
+                  "source_printed_page": 40
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                390
+              ],
+              "area_sqft": 390,
+              "source_pages": [
+                42
+              ]
+            },
+            "10": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 464,
+                  "area_sqm": 43.1,
+                  "source_pdf_page": 42,
+                  "source_printed_page": 40
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                464
+              ],
+              "area_sqft": 464,
+              "source_pages": [
+                42
+              ]
+            },
+            "11": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 464,
+                  "area_sqm": 43.1,
+                  "source_pdf_page": 42,
+                  "source_printed_page": 40
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                464
+              ],
+              "area_sqft": 464,
+              "source_pages": [
+                42
+              ]
+            },
+            "14": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 287,
+                  "area_sqm": 26.7,
+                  "source_pdf_page": 42,
+                  "source_printed_page": 40
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                287
+              ],
+              "area_sqft": 287,
+              "source_pages": [
+                42
+              ]
+            },
+            "15": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 287,
+                  "area_sqm": 26.7,
+                  "source_pdf_page": 42,
+                  "source_printed_page": 40
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                287
+              ],
+              "area_sqft": 287,
+              "source_pages": [
+                42
+              ]
+            },
+            "26": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 287,
+                  "area_sqm": 26.7,
+                  "source_pdf_page": 42,
+                  "source_printed_page": 40
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                287
+              ],
+              "area_sqft": 287,
+              "source_pages": [
+                42
+              ]
+            },
+            "17": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 393,
+                  "area_sqm": 36.5,
+                  "source_pdf_page": 43,
+                  "source_printed_page": 41
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                393
+              ],
+              "area_sqft": 393,
+              "source_pages": [
+                43
+              ]
+            },
+            "22": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 393,
+                  "area_sqm": 36.5,
+                  "source_pdf_page": 43,
+                  "source_printed_page": 41
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                393
+              ],
+              "area_sqft": 393,
+              "source_pages": [
+                43
+              ]
+            },
+            "18": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 284,
+                  "area_sqm": 26.4,
+                  "source_pdf_page": 43,
+                  "source_printed_page": 41
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                284
+              ],
+              "area_sqft": 284,
+              "source_pages": [
+                43
+              ]
+            },
+            "21": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 284,
+                  "area_sqm": 26.4,
+                  "source_pdf_page": 43,
+                  "source_printed_page": 41
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                284
+              ],
+              "area_sqft": 284,
+              "source_pages": [
+                43
+              ]
+            },
+            "19": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 283,
+                  "area_sqm": 26.3,
+                  "source_pdf_page": 43,
+                  "source_printed_page": 41
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                283
+              ],
+              "area_sqft": 283,
+              "source_pages": [
+                43
+              ]
+            },
+            "20": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 283,
+                  "area_sqm": 26.3,
+                  "source_pdf_page": 43,
+                  "source_printed_page": 41
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                283
+              ],
+              "area_sqft": 283,
+              "source_pages": [
+                43
+              ]
+            },
+            "23": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 469,
+                  "area_sqm": 43.6,
+                  "source_pdf_page": 43,
+                  "source_printed_page": 41
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                469
+              ],
+              "area_sqft": 469,
+              "source_pages": [
+                43
+              ]
+            },
+            "25": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 391,
+                  "area_sqm": 36.3,
+                  "source_pdf_page": 43,
+                  "source_printed_page": 41
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                391
+              ],
+              "area_sqft": 391,
+              "source_pages": [
+                43
+              ]
+            },
+            "27": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 281,
+                  "area_sqm": 26.1,
+                  "source_pdf_page": 43,
+                  "source_printed_page": 41
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                281
+              ],
+              "area_sqft": 281,
+              "source_pages": [
+                43
+              ]
+            },
+            "28": {
+              "area_ranges": [
+                {
+                  "floor_min": 1,
+                  "floor_max": 40,
+                  "area_sqft": 375,
+                  "area_sqm": 34.8,
+                  "source_pdf_page": 43,
+                  "source_printed_page": 41
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                375
+              ],
+              "area_sqft": 375,
+              "source_pages": [
+                43
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "朗風苑",
+      "id": "LongFung",
+      "blocks": {
+        "A": {
+          "units": {
+            "01": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 392,
+                  "area_sqm": 36.4,
+                  "source_pdf_page": 46,
+                  "source_printed_page": 44
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                392
+              ],
+              "area_sqft": 392,
+              "source_pages": [
+                46
+              ]
+            },
+            "06": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 392,
+                  "area_sqm": 36.4,
+                  "source_pdf_page": 46,
+                  "source_printed_page": 44
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                392
+              ],
+              "area_sqft": 392,
+              "source_pages": [
+                46
+              ]
+            },
+            "12": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 392,
+                  "area_sqm": 36.4,
+                  "source_pdf_page": 46,
+                  "source_printed_page": 44
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                392
+              ],
+              "area_sqft": 392,
+              "source_pages": [
+                46
+              ]
+            },
+            "02": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 388,
+                  "area_sqm": 36.0,
+                  "source_pdf_page": 46,
+                  "source_printed_page": 44
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                388
+              ],
+              "area_sqft": 388,
+              "source_pages": [
+                46
+              ]
+            },
+            "07": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 388,
+                  "area_sqm": 36.0,
+                  "source_pdf_page": 46,
+                  "source_printed_page": 44
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                388
+              ],
+              "area_sqft": 388,
+              "source_pages": [
+                46
+              ]
+            },
+            "08": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 388,
+                  "area_sqm": 36.0,
+                  "source_pdf_page": 46,
+                  "source_printed_page": 44
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                388
+              ],
+              "area_sqft": 388,
+              "source_pages": [
+                46
+              ]
+            },
+            "11": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 388,
+                  "area_sqm": 36.0,
+                  "source_pdf_page": 46,
+                  "source_printed_page": 44
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                388
+              ],
+              "area_sqft": 388,
+              "source_pages": [
+                46
+              ]
+            },
+            "03": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 496,
+                  "area_sqm": 46.1,
+                  "source_pdf_page": 46,
+                  "source_printed_page": 44
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                496
+              ],
+              "area_sqft": 496,
+              "source_pages": [
+                46
+              ]
+            },
+            "04": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 496,
+                  "area_sqm": 46.1,
+                  "source_pdf_page": 46,
+                  "source_printed_page": 44
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                496
+              ],
+              "area_sqft": 496,
+              "source_pages": [
+                46
+              ]
+            },
+            "05": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 496,
+                  "area_sqm": 46.1,
+                  "source_pdf_page": 46,
+                  "source_printed_page": 44
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                496
+              ],
+              "area_sqft": 496,
+              "source_pages": [
+                46
+              ]
+            },
+            "09": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 294,
+                  "area_sqm": 27.3,
+                  "source_pdf_page": 46,
+                  "source_printed_page": 44
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                294
+              ],
+              "area_sqft": 294,
+              "source_pages": [
+                46
+              ]
+            },
+            "10": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 400,
+                  "area_sqm": 37.2,
+                  "source_pdf_page": 46,
+                  "source_printed_page": 44
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                400
+              ],
+              "area_sqft": 400,
+              "source_pages": [
+                46
+              ]
+            }
+          }
+        },
+        "B": {
+          "units": {
+            "01": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 40,
+                  "area_sqft": 396,
+                  "area_sqm": 36.8,
+                  "source_pdf_page": 47,
+                  "source_printed_page": 45
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                396
+              ],
+              "area_sqft": 396,
+              "source_pages": [
+                47
+              ]
+            },
+            "02": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 40,
+                  "area_sqft": 400,
+                  "area_sqm": 37.2,
+                  "source_pdf_page": 47,
+                  "source_printed_page": 45
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                400
+              ],
+              "area_sqft": 400,
+              "source_pages": [
+                47
+              ]
+            },
+            "11": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 40,
+                  "area_sqft": 400,
+                  "area_sqm": 37.2,
+                  "source_pdf_page": 47,
+                  "source_printed_page": 45
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                400
+              ],
+              "area_sqft": 400,
+              "source_pages": [
+                47
+              ]
+            },
+            "05": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 40,
+                  "area_sqft": 492,
+                  "area_sqm": 45.7,
+                  "source_pdf_page": 47,
+                  "source_printed_page": 45
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                492
+              ],
+              "area_sqft": 492,
+              "source_pages": [
+                47
+              ]
+            },
+            "12": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 40,
+                  "area_sqft": 492,
+                  "area_sqm": 45.7,
+                  "source_pdf_page": 47,
+                  "source_printed_page": 45
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                492
+              ],
+              "area_sqft": 492,
+              "source_pages": [
+                47
+              ]
+            },
+            "06": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 40,
+                  "area_sqft": 398,
+                  "area_sqm": 37.0,
+                  "source_pdf_page": 47,
+                  "source_printed_page": 45
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                398
+              ],
+              "area_sqft": 398,
+              "source_pages": [
+                47
+              ]
+            },
+            "13": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 40,
+                  "area_sqft": 494,
+                  "area_sqm": 45.9,
+                  "source_pdf_page": 47,
+                  "source_printed_page": 45
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                494
+              ],
+              "area_sqft": 494,
+              "source_pages": [
+                47
+              ]
+            },
+            "14": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 40,
+                  "area_sqft": 496,
+                  "area_sqm": 46.1,
+                  "source_pdf_page": 47,
+                  "source_printed_page": 45
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                496
+              ],
+              "area_sqft": 496,
+              "source_pages": [
+                47
+              ]
+            },
+            "15": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 40,
+                  "area_sqft": 496,
+                  "area_sqm": 46.1,
+                  "source_pdf_page": 47,
+                  "source_printed_page": 45
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                496
+              ],
+              "area_sqft": 496,
+              "source_pages": [
+                47
+              ]
+            },
+            "16": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 40,
+                  "area_sqft": 392,
+                  "area_sqm": 36.4,
+                  "source_pdf_page": 47,
+                  "source_printed_page": 45
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                392
+              ],
+              "area_sqft": 392,
+              "source_pages": [
+                47
+              ]
+            },
+            "03": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 23,
+                  "area_sqft": 400,
+                  "area_sqm": 37.2,
+                  "source_pdf_page": 48,
+                  "source_printed_page": 46
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                400
+              ],
+              "area_sqft": 400,
+              "source_pages": [
+                48
+              ]
+            },
+            "04": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 23,
+                  "area_sqft": 396,
+                  "area_sqm": 36.8,
+                  "source_pdf_page": 48,
+                  "source_printed_page": 46
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                396
+              ],
+              "area_sqft": 396,
+              "source_pages": [
+                48
+              ]
+            },
+            "07": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 24,
+                  "area_sqft": 401,
+                  "area_sqm": 37.3,
+                  "source_pdf_page": 48,
+                  "source_printed_page": 46
+                },
+                {
+                  "floor_min": 25,
+                  "floor_max": 40,
+                  "area_sqft": 406,
+                  "area_sqm": 37.7,
+                  "source_pdf_page": 48,
+                  "source_printed_page": 46
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                401,
+                406
+              ],
+              "area_sqft": null,
+              "source_pages": [
+                48
+              ]
+            },
+            "08": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 24,
+                  "area_sqft": 507,
+                  "area_sqm": 47.1,
+                  "source_pdf_page": 48,
+                  "source_printed_page": 46
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                507
+              ],
+              "area_sqft": 507,
+              "source_pages": [
+                48
+              ]
+            },
+            "09": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 24,
+                  "area_sqft": 507,
+                  "area_sqm": 47.1,
+                  "source_pdf_page": 48,
+                  "source_printed_page": 46
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                507
+              ],
+              "area_sqft": 507,
+              "source_pages": [
+                48
+              ]
+            },
+            "10": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 24,
+                  "area_sqft": 396,
+                  "area_sqm": 36.8,
+                  "source_pdf_page": 48,
+                  "source_printed_page": 46
+                },
+                {
+                  "floor_min": 25,
+                  "floor_max": 40,
+                  "area_sqft": 399,
+                  "area_sqm": 37.1,
+                  "source_pdf_page": 48,
+                  "source_printed_page": 46
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                396,
+                399
+              ],
+              "area_sqft": null,
+              "source_pages": [
+                48
+              ]
+            }
+          }
+        },
+        "C": {
+          "units": {
+            "01": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 40,
+                  "area_sqft": 494,
+                  "area_sqm": 45.9,
+                  "source_pdf_page": 49,
+                  "source_printed_page": 47
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                494
+              ],
+              "area_sqft": 494,
+              "source_pages": [
+                49
+              ]
+            },
+            "02": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 40,
+                  "area_sqft": 400,
+                  "area_sqm": 37.2,
+                  "source_pdf_page": 49,
+                  "source_printed_page": 47
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                400
+              ],
+              "area_sqft": 400,
+              "source_pages": [
+                49
+              ]
+            },
+            "06": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 40,
+                  "area_sqft": 400,
+                  "area_sqm": 37.2,
+                  "source_pdf_page": 49,
+                  "source_printed_page": 47
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                400
+              ],
+              "area_sqft": 400,
+              "source_pages": [
+                49
+              ]
+            },
+            "07": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 40,
+                  "area_sqft": 496,
+                  "area_sqm": 46.1,
+                  "source_pdf_page": 49,
+                  "source_printed_page": 47
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                496
+              ],
+              "area_sqft": 496,
+              "source_pages": [
+                49
+              ]
+            },
+            "08": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 40,
+                  "area_sqft": 496,
+                  "area_sqm": 46.1,
+                  "source_pdf_page": 49,
+                  "source_printed_page": 47
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                496
+              ],
+              "area_sqft": 496,
+              "source_pages": [
+                49
+              ]
+            },
+            "09": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 40,
+                  "area_sqft": 501,
+                  "area_sqm": 46.5,
+                  "source_pdf_page": 49,
+                  "source_printed_page": 47
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                501
+              ],
+              "area_sqft": 501,
+              "source_pages": [
+                49
+              ]
+            },
+            "10": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 40,
+                  "area_sqft": 501,
+                  "area_sqm": 46.5,
+                  "source_pdf_page": 49,
+                  "source_printed_page": 47
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                501
+              ],
+              "area_sqft": 501,
+              "source_pages": [
+                49
+              ]
+            },
+            "11": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 40,
+                  "area_sqft": 396,
+                  "area_sqm": 36.8,
+                  "source_pdf_page": 49,
+                  "source_printed_page": 47
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                396
+              ],
+              "area_sqft": 396,
+              "source_pages": [
+                49
+              ]
+            },
+            "03": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 25,
+                  "area_sqft": 400,
+                  "area_sqm": 37.2,
+                  "source_pdf_page": 49,
+                  "source_printed_page": 47
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                400
+              ],
+              "area_sqft": 400,
+              "source_pages": [
+                49
+              ]
+            },
+            "04": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 25,
+                  "area_sqft": 494,
+                  "area_sqm": 45.9,
+                  "source_pdf_page": 49,
+                  "source_printed_page": 47
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                494
+              ],
+              "area_sqft": 494,
+              "source_pages": [
+                49
+              ]
+            },
+            "05": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 23,
+                  "area_sqft": 407,
+                  "area_sqm": 37.8,
+                  "source_pdf_page": 49,
+                  "source_printed_page": 47
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                407
+              ],
+              "area_sqft": 407,
+              "source_pages": [
+                49
+              ]
+            }
+          }
+        },
+        "D": {
+          "units": {
+            "01": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 40,
+                  "area_sqft": 396,
+                  "area_sqm": 36.8,
+                  "source_pdf_page": 50,
+                  "source_printed_page": 48
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                396
+              ],
+              "area_sqft": 396,
+              "source_pages": [
+                50
+              ]
+            },
+            "04": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 40,
+                  "area_sqft": 396,
+                  "area_sqm": 36.8,
+                  "source_pdf_page": 50,
+                  "source_printed_page": 48
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                396
+              ],
+              "area_sqft": 396,
+              "source_pages": [
+                50
+              ]
+            },
+            "02": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 40,
+                  "area_sqft": 496,
+                  "area_sqm": 46.1,
+                  "source_pdf_page": 50,
+                  "source_printed_page": 48
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                496
+              ],
+              "area_sqft": 496,
+              "source_pages": [
+                50
+              ]
+            },
+            "03": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 40,
+                  "area_sqft": 496,
+                  "area_sqm": 46.1,
+                  "source_pdf_page": 50,
+                  "source_printed_page": 48
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                496
+              ],
+              "area_sqft": 496,
+              "source_pages": [
+                50
+              ]
+            },
+            "05": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 40,
+                  "area_sqft": 394,
+                  "area_sqm": 36.6,
+                  "source_pdf_page": 50,
+                  "source_printed_page": 48
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                394
+              ],
+              "area_sqft": 394,
+              "source_pages": [
+                50
+              ]
+            },
+            "08": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 40,
+                  "area_sqft": 394,
+                  "area_sqm": 36.6,
+                  "source_pdf_page": 50,
+                  "source_printed_page": 48
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                394
+              ],
+              "area_sqft": 394,
+              "source_pages": [
+                50
+              ]
+            },
+            "09": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 40,
+                  "area_sqft": 390,
+                  "area_sqm": 36.2,
+                  "source_pdf_page": 50,
+                  "source_printed_page": 48
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                390
+              ],
+              "area_sqft": 390,
+              "source_pages": [
+                50
+              ]
+            },
+            "10": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 40,
+                  "area_sqft": 497,
+                  "area_sqm": 46.2,
+                  "source_pdf_page": 50,
+                  "source_printed_page": 48
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                497
+              ],
+              "area_sqft": 497,
+              "source_pages": [
+                50
+              ]
+            },
+            "13": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 40,
+                  "area_sqft": 404,
+                  "area_sqm": 37.5,
+                  "source_pdf_page": 50,
+                  "source_printed_page": 48
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                404
+              ],
+              "area_sqft": 404,
+              "source_pages": [
+                50
+              ]
+            },
+            "14": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 40,
+                  "area_sqft": 395,
+                  "area_sqm": 36.7,
+                  "source_pdf_page": 50,
+                  "source_printed_page": 48
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                395
+              ],
+              "area_sqft": 395,
+              "source_pages": [
+                50
+              ]
+            },
+            "06": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 32,
+                  "area_sqft": 390,
+                  "area_sqm": 36.2,
+                  "source_pdf_page": 51,
+                  "source_printed_page": 49
+                },
+                {
+                  "floor_min": 33,
+                  "floor_max": 40,
+                  "area_sqft": 394,
+                  "area_sqm": 36.6,
+                  "source_pdf_page": 51,
+                  "source_printed_page": 49
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                390,
+                394
+              ],
+              "area_sqft": null,
+              "source_pages": [
+                51
+              ]
+            },
+            "07": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 32,
+                  "area_sqft": 404,
+                  "area_sqm": 37.5,
+                  "source_pdf_page": 51,
+                  "source_printed_page": 49
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                404
+              ],
+              "area_sqft": 404,
+              "source_pages": [
+                51
+              ]
+            },
+            "11": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 25,
+                  "area_sqft": 499,
+                  "area_sqm": 46.4,
+                  "source_pdf_page": 51,
+                  "source_printed_page": 49
+                },
+                {
+                  "floor_min": 26,
+                  "floor_max": 32,
+                  "area_sqft": 504,
+                  "area_sqm": 46.8,
+                  "source_pdf_page": 51,
+                  "source_printed_page": 49
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                499,
+                504
+              ],
+              "area_sqft": null,
+              "source_pages": [
+                51
+              ]
+            },
+            "12": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 25,
+                  "area_sqft": 404,
+                  "area_sqm": 37.5,
+                  "source_pdf_page": 51,
+                  "source_printed_page": 49
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                404
+              ],
+              "area_sqft": 404,
+              "source_pages": [
+                51
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "匯熙苑",
+      "id": "WuiHei",
+      "blocks": {
+        "A": {
+          "units": {
+            "01": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 36,
+                  "source_printed_page": 34
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                36
+              ]
+            },
+            "04": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 36,
+                  "source_printed_page": 34
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                36
+              ]
+            },
+            "11": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 36,
+                  "source_printed_page": 34
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                36
+              ]
+            },
+            "14": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 36,
+                  "source_printed_page": 34
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                36
+              ]
+            },
+            "15": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 36,
+                  "source_printed_page": 34
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                36
+              ]
+            },
+            "22": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 36,
+                  "source_printed_page": 34
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                36
+              ]
+            },
+            "28": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 36,
+                  "source_printed_page": 34
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                36
+              ]
+            },
+            "29": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 36,
+                  "source_printed_page": 34
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                36
+              ]
+            },
+            "30": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 36,
+                  "source_printed_page": 34
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                36
+              ]
+            },
+            "02": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 443,
+                  "area_sqm": 41.2,
+                  "source_pdf_page": 36,
+                  "source_printed_page": 34
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                443
+              ],
+              "area_sqft": 443,
+              "source_pages": [
+                36
+              ]
+            },
+            "13": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 443,
+                  "area_sqm": 41.2,
+                  "source_pdf_page": 36,
+                  "source_printed_page": 34
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                443
+              ],
+              "area_sqft": 443,
+              "source_pages": [
+                36
+              ]
+            },
+            "03": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 381,
+                  "area_sqm": 35.4,
+                  "source_pdf_page": 36,
+                  "source_printed_page": 34
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                381
+              ],
+              "area_sqft": 381,
+              "source_pages": [
+                36
+              ]
+            },
+            "12": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 381,
+                  "area_sqm": 35.4,
+                  "source_pdf_page": 36,
+                  "source_printed_page": 34
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                381
+              ],
+              "area_sqft": 381,
+              "source_pages": [
+                36
+              ]
+            },
+            "05": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 291,
+                  "area_sqm": 27.0,
+                  "source_pdf_page": 36,
+                  "source_printed_page": 34
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                291
+              ],
+              "area_sqft": 291,
+              "source_pages": [
+                36
+              ]
+            },
+            "10": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 291,
+                  "area_sqm": 27.0,
+                  "source_pdf_page": 36,
+                  "source_printed_page": 34
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                291
+              ],
+              "area_sqft": 291,
+              "source_pages": [
+                36
+              ]
+            },
+            "18": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 291,
+                  "area_sqm": 27.0,
+                  "source_pdf_page": 36,
+                  "source_printed_page": 34
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                291
+              ],
+              "area_sqft": 291,
+              "source_pages": [
+                36
+              ]
+            },
+            "06": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 281,
+                  "area_sqm": 26.1,
+                  "source_pdf_page": 36,
+                  "source_printed_page": 34
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                281
+              ],
+              "area_sqft": 281,
+              "source_pages": [
+                36
+              ]
+            },
+            "09": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 281,
+                  "area_sqm": 26.1,
+                  "source_pdf_page": 36,
+                  "source_printed_page": 34
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                281
+              ],
+              "area_sqft": 281,
+              "source_pages": [
+                36
+              ]
+            },
+            "17": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 281,
+                  "area_sqm": 26.1,
+                  "source_pdf_page": 36,
+                  "source_printed_page": 34
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                281
+              ],
+              "area_sqft": 281,
+              "source_pages": [
+                36
+              ]
+            },
+            "07": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 285,
+                  "area_sqm": 26.5,
+                  "source_pdf_page": 36,
+                  "source_printed_page": 34
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                285
+              ],
+              "area_sqft": 285,
+              "source_pages": [
+                36
+              ]
+            },
+            "08": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 285,
+                  "area_sqm": 26.5,
+                  "source_pdf_page": 36,
+                  "source_printed_page": 34
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                285
+              ],
+              "area_sqft": 285,
+              "source_pages": [
+                36
+              ]
+            },
+            "16": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 375,
+                  "area_sqm": 34.8,
+                  "source_pdf_page": 36,
+                  "source_printed_page": 34
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                375
+              ],
+              "area_sqft": 375,
+              "source_pages": [
+                36
+              ]
+            },
+            "19": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 293,
+                  "area_sqm": 27.2,
+                  "source_pdf_page": 37,
+                  "source_printed_page": 35
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                293
+              ],
+              "area_sqft": 293,
+              "source_pages": [
+                37
+              ]
+            },
+            "20": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 296,
+                  "area_sqm": 27.5,
+                  "source_pdf_page": 37,
+                  "source_printed_page": 35
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                296
+              ],
+              "area_sqft": 296,
+              "source_pages": [
+                37
+              ]
+            },
+            "21": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 382,
+                  "area_sqm": 35.5,
+                  "source_pdf_page": 37,
+                  "source_printed_page": 35
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                382
+              ],
+              "area_sqft": 382,
+              "source_pages": [
+                37
+              ]
+            },
+            "23": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 448,
+                  "area_sqm": 41.6,
+                  "source_pdf_page": 37,
+                  "source_printed_page": 35
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                448
+              ],
+              "area_sqft": 448,
+              "source_pages": [
+                37
+              ]
+            },
+            "24": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 380,
+                  "area_sqm": 35.3,
+                  "source_pdf_page": 37,
+                  "source_printed_page": 35
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                380
+              ],
+              "area_sqft": 380,
+              "source_pages": [
+                37
+              ]
+            },
+            "25": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 380,
+                  "area_sqm": 35.3,
+                  "source_pdf_page": 37,
+                  "source_printed_page": 35
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                380
+              ],
+              "area_sqft": 380,
+              "source_pages": [
+                37
+              ]
+            },
+            "26": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 389,
+                  "area_sqm": 36.1,
+                  "source_pdf_page": 37,
+                  "source_printed_page": 35
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                389
+              ],
+              "area_sqft": 389,
+              "source_pages": [
+                37
+              ]
+            },
+            "27": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 447,
+                  "area_sqm": 41.5,
+                  "source_pdf_page": 37,
+                  "source_printed_page": 35
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                447
+              ],
+              "area_sqft": 447,
+              "source_pages": [
+                37
+              ]
+            }
+          }
+        },
+        "B": {
+          "units": {
+            "01": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 292,
+                  "area_sqm": 27.1,
+                  "source_pdf_page": 38,
+                  "source_printed_page": 36
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                292
+              ],
+              "area_sqft": 292,
+              "source_pages": [
+                38
+              ]
+            },
+            "02": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 449,
+                  "area_sqm": 41.7,
+                  "source_pdf_page": 38,
+                  "source_printed_page": 36
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                449
+              ],
+              "area_sqft": 449,
+              "source_pages": [
+                38
+              ]
+            },
+            "03": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 38,
+                  "source_printed_page": 36
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                38
+              ]
+            },
+            "04": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 38,
+                  "source_printed_page": 36
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                38
+              ]
+            },
+            "05": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 38,
+                  "source_printed_page": 36
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                38
+              ]
+            },
+            "11": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 38,
+                  "source_printed_page": 36
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                38
+              ]
+            },
+            "14": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 38,
+                  "source_printed_page": 36
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                38
+              ]
+            },
+            "20": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 38,
+                  "source_printed_page": 36
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                38
+              ]
+            },
+            "21": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 38,
+                  "source_printed_page": 36
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                38
+              ]
+            },
+            "32": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 38,
+                  "source_printed_page": 36
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                38
+              ]
+            },
+            "33": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 38,
+                  "source_printed_page": 36
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                38
+              ]
+            },
+            "34": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 38,
+                  "source_printed_page": 36
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                38
+              ]
+            },
+            "06": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 443,
+                  "area_sqm": 41.2,
+                  "source_pdf_page": 38,
+                  "source_printed_page": 36
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                443
+              ],
+              "area_sqft": 443,
+              "source_pages": [
+                38
+              ]
+            },
+            "23": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 443,
+                  "area_sqm": 41.2,
+                  "source_pdf_page": 38,
+                  "source_printed_page": 36
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                443
+              ],
+              "area_sqft": 443,
+              "source_pages": [
+                38
+              ]
+            },
+            "27": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 443,
+                  "area_sqm": 41.2,
+                  "source_pdf_page": 38,
+                  "source_printed_page": 36
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                443
+              ],
+              "area_sqft": 443,
+              "source_pages": [
+                38
+              ]
+            },
+            "07": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 287,
+                  "area_sqm": 26.7,
+                  "source_pdf_page": 38,
+                  "source_printed_page": 36
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                287
+              ],
+              "area_sqft": 287,
+              "source_pages": [
+                38
+              ]
+            },
+            "08": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 291,
+                  "area_sqm": 27.0,
+                  "source_pdf_page": 38,
+                  "source_printed_page": 36
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                291
+              ],
+              "area_sqft": 291,
+              "source_pages": [
+                38
+              ]
+            },
+            "09": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 291,
+                  "area_sqm": 27.0,
+                  "source_pdf_page": 38,
+                  "source_printed_page": 36
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                291
+              ],
+              "area_sqft": 291,
+              "source_pages": [
+                38
+              ]
+            },
+            "10": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 291,
+                  "area_sqm": 27.0,
+                  "source_pdf_page": 38,
+                  "source_printed_page": 36
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                291
+              ],
+              "area_sqft": 291,
+              "source_pages": [
+                38
+              ]
+            },
+            "12": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 375,
+                  "area_sqm": 34.8,
+                  "source_pdf_page": 38,
+                  "source_printed_page": 36
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                375
+              ],
+              "area_sqft": 375,
+              "source_pages": [
+                38
+              ]
+            },
+            "13": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 375,
+                  "area_sqm": 34.8,
+                  "source_pdf_page": 38,
+                  "source_printed_page": 36
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                375
+              ],
+              "area_sqft": 375,
+              "source_pages": [
+                38
+              ]
+            },
+            "28": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 375,
+                  "area_sqm": 34.8,
+                  "source_pdf_page": 38,
+                  "source_printed_page": 36
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                375
+              ],
+              "area_sqft": 375,
+              "source_pages": [
+                38
+              ]
+            },
+            "31": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 375,
+                  "area_sqm": 34.8,
+                  "source_pdf_page": 38,
+                  "source_printed_page": 36
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                375
+              ],
+              "area_sqft": 375,
+              "source_pages": [
+                38
+              ]
+            },
+            "15": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 379,
+                  "area_sqm": 35.2,
+                  "source_pdf_page": 39,
+                  "source_printed_page": 37
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                379
+              ],
+              "area_sqft": 379,
+              "source_pages": [
+                39
+              ]
+            },
+            "16": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 379,
+                  "area_sqm": 35.2,
+                  "source_pdf_page": 39,
+                  "source_printed_page": 37
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                379
+              ],
+              "area_sqft": 379,
+              "source_pages": [
+                39
+              ]
+            },
+            "17": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 285,
+                  "area_sqm": 26.5,
+                  "source_pdf_page": 39,
+                  "source_printed_page": 37
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                285
+              ],
+              "area_sqft": 285,
+              "source_pages": [
+                39
+              ]
+            },
+            "18": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 281,
+                  "area_sqm": 26.1,
+                  "source_pdf_page": 39,
+                  "source_printed_page": 37
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                281
+              ],
+              "area_sqft": 281,
+              "source_pages": [
+                39
+              ]
+            },
+            "19": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 385,
+                  "area_sqm": 35.8,
+                  "source_pdf_page": 39,
+                  "source_printed_page": 37
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                385
+              ],
+              "area_sqft": 385,
+              "source_pages": [
+                39
+              ]
+            },
+            "24": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 385,
+                  "area_sqm": 35.8,
+                  "source_pdf_page": 39,
+                  "source_printed_page": 37
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                385
+              ],
+              "area_sqft": 385,
+              "source_pages": [
+                39
+              ]
+            },
+            "22": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 448,
+                  "area_sqm": 41.6,
+                  "source_pdf_page": 39,
+                  "source_printed_page": 37
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                448
+              ],
+              "area_sqft": 448,
+              "source_pages": [
+                39
+              ]
+            },
+            "25": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 448,
+                  "area_sqm": 41.6,
+                  "source_pdf_page": 39,
+                  "source_printed_page": 37
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                448
+              ],
+              "area_sqft": 448,
+              "source_pages": [
+                39
+              ]
+            },
+            "26": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 381,
+                  "area_sqm": 35.4,
+                  "source_pdf_page": 39,
+                  "source_printed_page": 37
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                381
+              ],
+              "area_sqft": 381,
+              "source_pages": [
+                39
+              ]
+            },
+            "29": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 286,
+                  "area_sqm": 26.6,
+                  "source_pdf_page": 39,
+                  "source_printed_page": 37
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                286
+              ],
+              "area_sqft": 286,
+              "source_pages": [
+                39
+              ]
+            },
+            "30": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 16,
+                  "area_sqft": 286,
+                  "area_sqm": 26.6,
+                  "source_pdf_page": 39,
+                  "source_printed_page": 37
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                286
+              ],
+              "area_sqft": 286,
+              "source_pages": [
+                39
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "影輝苑",
+      "id": "YingFai",
+      "blocks": {
+        "A": {
+          "units": {
+            "01": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 382,
+                  "area_sqm": 35.5,
+                  "source_pdf_page": 32,
+                  "source_printed_page": 30
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                382
+              ],
+              "area_sqft": 382,
+              "source_pages": [
+                32
+              ]
+            },
+            "04": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 382,
+                  "area_sqm": 35.5,
+                  "source_pdf_page": 32,
+                  "source_printed_page": 30
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                382
+              ],
+              "area_sqft": 382,
+              "source_pages": [
+                32
+              ]
+            },
+            "02": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 560,
+                  "area_sqm": 52.0,
+                  "source_pdf_page": 32,
+                  "source_printed_page": 30
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                560
+              ],
+              "area_sqft": 560,
+              "source_pages": [
+                32
+              ]
+            },
+            "03": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 560,
+                  "area_sqm": 52.0,
+                  "source_pdf_page": 32,
+                  "source_printed_page": 30
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                560
+              ],
+              "area_sqft": 560,
+              "source_pages": [
+                32
+              ]
+            },
+            "05": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 287,
+                  "area_sqm": 26.7,
+                  "source_pdf_page": 32,
+                  "source_printed_page": 30
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                287
+              ],
+              "area_sqft": 287,
+              "source_pages": [
+                32
+              ]
+            },
+            "06": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 287,
+                  "area_sqm": 26.7,
+                  "source_pdf_page": 32,
+                  "source_printed_page": 30
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                287
+              ],
+              "area_sqft": 287,
+              "source_pages": [
+                32
+              ]
+            },
+            "17": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 287,
+                  "area_sqm": 26.7,
+                  "source_pdf_page": 32,
+                  "source_printed_page": 30
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                287
+              ],
+              "area_sqft": 287,
+              "source_pages": [
+                32
+              ]
+            },
+            "18": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 287,
+                  "area_sqm": 26.7,
+                  "source_pdf_page": 32,
+                  "source_printed_page": 30
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                287
+              ],
+              "area_sqft": 287,
+              "source_pages": [
+                32
+              ]
+            },
+            "07": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 447,
+                  "area_sqm": 41.5,
+                  "source_pdf_page": 32,
+                  "source_printed_page": 30
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                447
+              ],
+              "area_sqft": 447,
+              "source_pages": [
+                32
+              ]
+            },
+            "08": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 447,
+                  "area_sqm": 41.5,
+                  "source_pdf_page": 32,
+                  "source_printed_page": 30
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                447
+              ],
+              "area_sqft": 447,
+              "source_pages": [
+                32
+              ]
+            },
+            "09": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 447,
+                  "area_sqm": 41.5,
+                  "source_pdf_page": 32,
+                  "source_printed_page": 30
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                447
+              ],
+              "area_sqft": 447,
+              "source_pages": [
+                32
+              ]
+            },
+            "22": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 447,
+                  "area_sqm": 41.5,
+                  "source_pdf_page": 32,
+                  "source_printed_page": 30
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                447
+              ],
+              "area_sqft": 447,
+              "source_pages": [
+                32
+              ]
+            },
+            "10": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 32,
+                  "source_printed_page": 30
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                32
+              ]
+            },
+            "19": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 32,
+                  "source_printed_page": 30
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                32
+              ]
+            },
+            "20": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 32,
+                  "source_printed_page": 30
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                32
+              ]
+            },
+            "21": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 32,
+                  "source_printed_page": 30
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                32
+              ]
+            },
+            "11": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 385,
+                  "area_sqm": 35.8,
+                  "source_pdf_page": 32,
+                  "source_printed_page": 30
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                385
+              ],
+              "area_sqft": 385,
+              "source_pages": [
+                32
+              ]
+            },
+            "16": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 385,
+                  "area_sqm": 35.8,
+                  "source_pdf_page": 32,
+                  "source_printed_page": 30
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                385
+              ],
+              "area_sqft": 385,
+              "source_pages": [
+                32
+              ]
+            },
+            "12": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 283,
+                  "area_sqm": 26.3,
+                  "source_pdf_page": 33,
+                  "source_printed_page": 31
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                283
+              ],
+              "area_sqft": 283,
+              "source_pages": [
+                33
+              ]
+            },
+            "15": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 283,
+                  "area_sqm": 26.3,
+                  "source_pdf_page": 33,
+                  "source_printed_page": 31
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                283
+              ],
+              "area_sqft": 283,
+              "source_pages": [
+                33
+              ]
+            },
+            "13": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 381,
+                  "area_sqm": 35.4,
+                  "source_pdf_page": 33,
+                  "source_printed_page": 31
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                381
+              ],
+              "area_sqft": 381,
+              "source_pages": [
+                33
+              ]
+            },
+            "14": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 381,
+                  "area_sqm": 35.4,
+                  "source_pdf_page": 33,
+                  "source_printed_page": 31
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                381
+              ],
+              "area_sqft": 381,
+              "source_pages": [
+                33
+              ]
+            }
+          }
+        },
+        "B": {
+          "units": {
+            "01": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 38,
+                  "area_sqft": 448,
+                  "area_sqm": 41.6,
+                  "source_pdf_page": 34,
+                  "source_printed_page": 32
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                448
+              ],
+              "area_sqft": 448,
+              "source_pages": [
+                34
+              ]
+            },
+            "02": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 38,
+                  "area_sqft": 283,
+                  "area_sqm": 26.3,
+                  "source_pdf_page": 34,
+                  "source_printed_page": 32
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                283
+              ],
+              "area_sqft": 283,
+              "source_pages": [
+                34
+              ]
+            },
+            "05": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 38,
+                  "area_sqft": 283,
+                  "area_sqm": 26.3,
+                  "source_pdf_page": 34,
+                  "source_printed_page": 32
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                283
+              ],
+              "area_sqft": 283,
+              "source_pages": [
+                34
+              ]
+            },
+            "03": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 38,
+                  "area_sqft": 381,
+                  "area_sqm": 35.4,
+                  "source_pdf_page": 34,
+                  "source_printed_page": 32
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                381
+              ],
+              "area_sqft": 381,
+              "source_pages": [
+                34
+              ]
+            },
+            "04": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 38,
+                  "area_sqft": 381,
+                  "area_sqm": 35.4,
+                  "source_pdf_page": 34,
+                  "source_printed_page": 32
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                381
+              ],
+              "area_sqft": 381,
+              "source_pages": [
+                34
+              ]
+            },
+            "06": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 38,
+                  "area_sqft": 385,
+                  "area_sqm": 35.8,
+                  "source_pdf_page": 34,
+                  "source_printed_page": 32
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                385
+              ],
+              "area_sqft": 385,
+              "source_pages": [
+                34
+              ]
+            },
+            "18": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 38,
+                  "area_sqft": 385,
+                  "area_sqm": 35.8,
+                  "source_pdf_page": 34,
+                  "source_printed_page": 32
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                385
+              ],
+              "area_sqft": 385,
+              "source_pages": [
+                34
+              ]
+            },
+            "07": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 38,
+                  "area_sqft": 287,
+                  "area_sqm": 26.7,
+                  "source_pdf_page": 34,
+                  "source_printed_page": 32
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                287
+              ],
+              "area_sqft": 287,
+              "source_pages": [
+                34
+              ]
+            },
+            "08": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 38,
+                  "area_sqft": 287,
+                  "area_sqm": 26.7,
+                  "source_pdf_page": 34,
+                  "source_printed_page": 32
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                287
+              ],
+              "area_sqft": 287,
+              "source_pages": [
+                34
+              ]
+            },
+            "19": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 38,
+                  "area_sqft": 287,
+                  "area_sqm": 26.7,
+                  "source_pdf_page": 34,
+                  "source_printed_page": 32
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                287
+              ],
+              "area_sqft": 287,
+              "source_pages": [
+                34
+              ]
+            },
+            "20": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 38,
+                  "area_sqft": 287,
+                  "area_sqm": 26.7,
+                  "source_pdf_page": 34,
+                  "source_printed_page": 32
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                287
+              ],
+              "area_sqft": 287,
+              "source_pages": [
+                34
+              ]
+            },
+            "09": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 38,
+                  "area_sqft": 549,
+                  "area_sqm": 51.0,
+                  "source_pdf_page": 34,
+                  "source_printed_page": 32
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                549
+              ],
+              "area_sqft": 549,
+              "source_pages": [
+                34
+              ]
+            },
+            "10": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 38,
+                  "area_sqft": 550,
+                  "area_sqm": 51.1,
+                  "source_pdf_page": 35,
+                  "source_printed_page": 33
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                550
+              ],
+              "area_sqft": 550,
+              "source_pages": [
+                35
+              ]
+            },
+            "11": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 38,
+                  "area_sqft": 391,
+                  "area_sqm": 36.3,
+                  "source_pdf_page": 35,
+                  "source_printed_page": 33
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                391
+              ],
+              "area_sqft": 391,
+              "source_pages": [
+                35
+              ]
+            },
+            "13": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 38,
+                  "area_sqft": 391,
+                  "area_sqm": 36.3,
+                  "source_pdf_page": 35,
+                  "source_printed_page": 33
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                391
+              ],
+              "area_sqft": 391,
+              "source_pages": [
+                35
+              ]
+            },
+            "21": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 38,
+                  "area_sqft": 391,
+                  "area_sqm": 36.3,
+                  "source_pdf_page": 35,
+                  "source_printed_page": 33
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                391
+              ],
+              "area_sqft": 391,
+              "source_pages": [
+                35
+              ]
+            },
+            "22": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 38,
+                  "area_sqft": 391,
+                  "area_sqm": 36.3,
+                  "source_pdf_page": 35,
+                  "source_printed_page": 33
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                391
+              ],
+              "area_sqft": 391,
+              "source_pages": [
+                35
+              ]
+            },
+            "12": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 38,
+                  "area_sqft": 292,
+                  "area_sqm": 27.1,
+                  "source_pdf_page": 35,
+                  "source_printed_page": 33
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                292
+              ],
+              "area_sqft": 292,
+              "source_pages": [
+                35
+              ]
+            },
+            "14": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 38,
+                  "area_sqft": 401,
+                  "area_sqm": 37.3,
+                  "source_pdf_page": 35,
+                  "source_printed_page": 33
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                401
+              ],
+              "area_sqft": 401,
+              "source_pages": [
+                35
+              ]
+            },
+            "15": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 38,
+                  "area_sqft": 463,
+                  "area_sqm": 43.0,
+                  "source_pdf_page": 35,
+                  "source_printed_page": 33
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                463
+              ],
+              "area_sqft": 463,
+              "source_pages": [
+                35
+              ]
+            },
+            "16": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 38,
+                  "area_sqft": 377,
+                  "area_sqm": 35.0,
+                  "source_pdf_page": 35,
+                  "source_printed_page": 33
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                377
+              ],
+              "area_sqft": 377,
+              "source_pages": [
+                35
+              ]
+            },
+            "17": {
+              "area_ranges": [
+                {
+                  "floor_min": 3,
+                  "floor_max": 38,
+                  "area_sqft": 285,
+                  "area_sqm": 26.5,
+                  "source_pdf_page": 35,
+                  "source_printed_page": 33
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                285
+              ],
+              "area_sqft": 285,
+              "source_pages": [
+                35
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "裕豐苑",
+      "id": "YuFung",
+      "blocks": {
+        "A": {
+          "units": {
+            "01": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 15,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 74,
+                  "source_printed_page": 72
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                74
+              ]
+            },
+            "06": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 15,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 74,
+                  "source_printed_page": 72
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                74
+              ]
+            },
+            "07": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 15,
+                  "area_sqft": 384,
+                  "area_sqm": 35.7,
+                  "source_pdf_page": 74,
+                  "source_printed_page": 72
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                384
+              ],
+              "area_sqft": 384,
+              "source_pages": [
+                74
+              ]
+            },
+            "02": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 15,
+                  "area_sqft": 381,
+                  "area_sqm": 35.4,
+                  "source_pdf_page": 74,
+                  "source_printed_page": 72
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                381
+              ],
+              "area_sqft": 381,
+              "source_pages": [
+                74
+              ]
+            },
+            "03": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 15,
+                  "area_sqft": 459,
+                  "area_sqm": 42.6,
+                  "source_pdf_page": 74,
+                  "source_printed_page": 72
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                459
+              ],
+              "area_sqft": 459,
+              "source_pages": [
+                74
+              ]
+            },
+            "04": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 15,
+                  "area_sqft": 479,
+                  "area_sqm": 44.5,
+                  "source_pdf_page": 74,
+                  "source_printed_page": 72
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                479
+              ],
+              "area_sqft": 479,
+              "source_pages": [
+                74
+              ]
+            },
+            "05": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 15,
+                  "area_sqft": 479,
+                  "area_sqm": 44.5,
+                  "source_pdf_page": 74,
+                  "source_printed_page": 72
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                479
+              ],
+              "area_sqft": 479,
+              "source_pages": [
+                74
+              ]
+            },
+            "08": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 15,
+                  "area_sqft": 494,
+                  "area_sqm": 45.9,
+                  "source_pdf_page": 74,
+                  "source_printed_page": 72
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                494
+              ],
+              "area_sqft": 494,
+              "source_pages": [
+                74
+              ]
+            },
+            "09": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 12,
+                  "area_sqft": 392,
+                  "area_sqm": 36.4,
+                  "source_pdf_page": 74,
+                  "source_printed_page": 72
+                },
+                {
+                  "floor_min": 13,
+                  "floor_max": 15,
+                  "area_sqft": 395,
+                  "area_sqm": 36.7,
+                  "source_pdf_page": 75,
+                  "source_printed_page": 73
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                392,
+                395
+              ],
+              "area_sqft": null,
+              "source_pages": [
+                74,
+                75
+              ]
+            },
+            "10": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 12,
+                  "area_sqft": 386,
+                  "area_sqm": 35.9,
+                  "source_pdf_page": 74,
+                  "source_printed_page": 72
+                },
+                {
+                  "floor_min": 13,
+                  "floor_max": 15,
+                  "area_sqft": 389,
+                  "area_sqm": 36.1,
+                  "source_pdf_page": 75,
+                  "source_printed_page": 73
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                386,
+                389
+              ],
+              "area_sqft": null,
+              "source_pages": [
+                74,
+                75
+              ]
+            },
+            "11": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 12,
+                  "area_sqft": 481,
+                  "area_sqm": 44.7,
+                  "source_pdf_page": 75,
+                  "source_printed_page": 73
+                },
+                {
+                  "floor_min": 13,
+                  "floor_max": 15,
+                  "area_sqft": 485,
+                  "area_sqm": 45.1,
+                  "source_pdf_page": 75,
+                  "source_printed_page": 73
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                481,
+                485
+              ],
+              "area_sqft": null,
+              "source_pages": [
+                75
+              ]
+            },
+            "12": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 15,
+                  "area_sqft": 391,
+                  "area_sqm": 36.3,
+                  "source_pdf_page": 75,
+                  "source_printed_page": 73
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                391
+              ],
+              "area_sqft": 391,
+              "source_pages": [
+                75
+              ]
+            }
+          }
+        },
+        "B": {
+          "units": {
+            "01": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 38,
+                  "area_sqft": 385,
+                  "area_sqm": 35.8,
+                  "source_pdf_page": 76,
+                  "source_printed_page": 74
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                385
+              ],
+              "area_sqft": 385,
+              "source_pages": [
+                76
+              ]
+            },
+            "02": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 38,
+                  "area_sqft": 282,
+                  "area_sqm": 26.2,
+                  "source_pdf_page": 76,
+                  "source_printed_page": 74
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                282
+              ],
+              "area_sqft": 282,
+              "source_pages": [
+                76
+              ]
+            },
+            "09": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 38,
+                  "area_sqft": 282,
+                  "area_sqm": 26.2,
+                  "source_pdf_page": 76,
+                  "source_printed_page": 74
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                282
+              ],
+              "area_sqft": 282,
+              "source_pages": [
+                76
+              ]
+            },
+            "03": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 38,
+                  "area_sqft": 376,
+                  "area_sqm": 34.9,
+                  "source_pdf_page": 76,
+                  "source_printed_page": 74
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                376
+              ],
+              "area_sqft": 376,
+              "source_pages": [
+                76
+              ]
+            },
+            "08": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 38,
+                  "area_sqft": 376,
+                  "area_sqm": 34.9,
+                  "source_pdf_page": 76,
+                  "source_printed_page": 74
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                376
+              ],
+              "area_sqft": 376,
+              "source_pages": [
+                76
+              ]
+            },
+            "04": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 38,
+                  "area_sqft": 489,
+                  "area_sqm": 45.4,
+                  "source_pdf_page": 76,
+                  "source_printed_page": 74
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                489
+              ],
+              "area_sqft": 489,
+              "source_pages": [
+                76
+              ]
+            },
+            "05": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 38,
+                  "area_sqft": 484,
+                  "area_sqm": 45.0,
+                  "source_pdf_page": 76,
+                  "source_printed_page": 74
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                484
+              ],
+              "area_sqft": 484,
+              "source_pages": [
+                76
+              ]
+            },
+            "06": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 38,
+                  "area_sqft": 484,
+                  "area_sqm": 45.0,
+                  "source_pdf_page": 76,
+                  "source_printed_page": 74
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                484
+              ],
+              "area_sqft": 484,
+              "source_pages": [
+                76
+              ]
+            },
+            "07": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 38,
+                  "area_sqft": 391,
+                  "area_sqm": 36.3,
+                  "source_pdf_page": 76,
+                  "source_printed_page": 74
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                391
+              ],
+              "area_sqft": 391,
+              "source_pages": [
+                76
+              ]
+            },
+            "10": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 38,
+                  "area_sqft": 386,
+                  "area_sqm": 35.9,
+                  "source_pdf_page": 76,
+                  "source_printed_page": 74
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                386
+              ],
+              "area_sqft": 386,
+              "source_pages": [
+                76
+              ]
+            },
+            "11": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 38,
+                  "area_sqft": 492,
+                  "area_sqm": 45.7,
+                  "source_pdf_page": 77,
+                  "source_printed_page": 75
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                492
+              ],
+              "area_sqft": 492,
+              "source_pages": [
+                77
+              ]
+            },
+            "12": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 12,
+                  "area_sqft": 481,
+                  "area_sqm": 44.7,
+                  "source_pdf_page": 77,
+                  "source_printed_page": 75
+                },
+                {
+                  "floor_min": 13,
+                  "floor_max": 38,
+                  "area_sqft": 485,
+                  "area_sqm": 45.1,
+                  "source_pdf_page": 77,
+                  "source_printed_page": 75
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                481,
+                485
+              ],
+              "area_sqft": null,
+              "source_pages": [
+                77
+              ]
+            },
+            "13": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 12,
+                  "area_sqft": 386,
+                  "area_sqm": 35.9,
+                  "source_pdf_page": 77,
+                  "source_printed_page": 75
+                },
+                {
+                  "floor_min": 13,
+                  "floor_max": 38,
+                  "area_sqft": 390,
+                  "area_sqm": 36.2,
+                  "source_pdf_page": 77,
+                  "source_printed_page": 75
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                386,
+                390
+              ],
+              "area_sqft": null,
+              "source_pages": [
+                77
+              ]
+            },
+            "14": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 12,
+                  "area_sqft": 386,
+                  "area_sqm": 35.9,
+                  "source_pdf_page": 77,
+                  "source_printed_page": 75
+                },
+                {
+                  "floor_min": 13,
+                  "floor_max": 38,
+                  "area_sqft": 390,
+                  "area_sqm": 36.2,
+                  "source_pdf_page": 77,
+                  "source_printed_page": 75
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                386,
+                390
+              ],
+              "area_sqft": null,
+              "source_pages": [
+                77
+              ]
+            },
+            "15": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 12,
+                  "area_sqft": 386,
+                  "area_sqm": 35.9,
+                  "source_pdf_page": 77,
+                  "source_printed_page": 75
+                },
+                {
+                  "floor_min": 13,
+                  "floor_max": 38,
+                  "area_sqft": 390,
+                  "area_sqm": 36.2,
+                  "source_pdf_page": 77,
+                  "source_printed_page": 75
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                386,
+                390
+              ],
+              "area_sqft": null,
+              "source_pages": [
+                77
+              ]
+            },
+            "16": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 38,
+                  "area_sqft": 390,
+                  "area_sqm": 36.2,
+                  "source_pdf_page": 77,
+                  "source_printed_page": 75
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                390
+              ],
+              "area_sqft": 390,
+              "source_pages": [
+                77
+              ]
+            },
+            "17": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 38,
+                  "area_sqft": 391,
+                  "area_sqm": 36.3,
+                  "source_pdf_page": 77,
+                  "source_printed_page": 75
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                391
+              ],
+              "area_sqft": 391,
+              "source_pages": [
+                77
+              ]
+            }
+          }
+        },
+        "C": {
+          "units": {
+            "01": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 386,
+                  "area_sqm": 35.9,
+                  "source_pdf_page": 78,
+                  "source_printed_page": 76
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                386
+              ],
+              "area_sqft": 386,
+              "source_pages": [
+                78
+              ]
+            },
+            "12": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 386,
+                  "area_sqm": 35.9,
+                  "source_pdf_page": 78,
+                  "source_printed_page": 76
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                386
+              ],
+              "area_sqft": 386,
+              "source_pages": [
+                78
+              ]
+            },
+            "02": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 282,
+                  "area_sqm": 26.2,
+                  "source_pdf_page": 78,
+                  "source_printed_page": 76
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                282
+              ],
+              "area_sqft": 282,
+              "source_pages": [
+                78
+              ]
+            },
+            "11": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 282,
+                  "area_sqm": 26.2,
+                  "source_pdf_page": 78,
+                  "source_printed_page": 76
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                282
+              ],
+              "area_sqft": 282,
+              "source_pages": [
+                78
+              ]
+            },
+            "03": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 376,
+                  "area_sqm": 34.9,
+                  "source_pdf_page": 78,
+                  "source_printed_page": 76
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                376
+              ],
+              "area_sqft": 376,
+              "source_pages": [
+                78
+              ]
+            },
+            "10": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 376,
+                  "area_sqm": 34.9,
+                  "source_pdf_page": 78,
+                  "source_printed_page": 76
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                376
+              ],
+              "area_sqft": 376,
+              "source_pages": [
+                78
+              ]
+            },
+            "04": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 388,
+                  "area_sqm": 36.0,
+                  "source_pdf_page": 78,
+                  "source_printed_page": 76
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                388
+              ],
+              "area_sqft": 388,
+              "source_pages": [
+                78
+              ]
+            },
+            "05": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 464,
+                  "area_sqm": 43.1,
+                  "source_pdf_page": 78,
+                  "source_printed_page": 76
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                464
+              ],
+              "area_sqft": 464,
+              "source_pages": [
+                78
+              ]
+            },
+            "06": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 295,
+                  "area_sqm": 27.4,
+                  "source_pdf_page": 78,
+                  "source_printed_page": 76
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                295
+              ],
+              "area_sqft": 295,
+              "source_pages": [
+                78
+              ]
+            },
+            "07": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 389,
+                  "area_sqm": 36.1,
+                  "source_pdf_page": 78,
+                  "source_printed_page": 76
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                389
+              ],
+              "area_sqft": 389,
+              "source_pages": [
+                78
+              ]
+            },
+            "08": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 391,
+                  "area_sqm": 36.3,
+                  "source_pdf_page": 79,
+                  "source_printed_page": 77
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                391
+              ],
+              "area_sqft": 391,
+              "source_pages": [
+                79
+              ]
+            },
+            "09": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 391,
+                  "area_sqm": 36.3,
+                  "source_pdf_page": 79,
+                  "source_printed_page": 77
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                391
+              ],
+              "area_sqft": 391,
+              "source_pages": [
+                79
+              ]
+            },
+            "13": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 391,
+                  "area_sqm": 36.3,
+                  "source_pdf_page": 79,
+                  "source_printed_page": 77
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                391
+              ],
+              "area_sqft": 391,
+              "source_pages": [
+                79
+              ]
+            },
+            "14": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 39,
+                  "area_sqft": 390,
+                  "area_sqm": 36.2,
+                  "source_pdf_page": 79,
+                  "source_printed_page": 77
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                390
+              ],
+              "area_sqft": 390,
+              "source_pages": [
+                79
+              ]
+            },
+            "15": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 11,
+                  "area_sqft": 386,
+                  "area_sqm": 35.9,
+                  "source_pdf_page": 79,
+                  "source_printed_page": 77
+                },
+                {
+                  "floor_min": 12,
+                  "floor_max": 39,
+                  "area_sqft": 390,
+                  "area_sqm": 36.2,
+                  "source_pdf_page": 79,
+                  "source_printed_page": 77
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                386,
+                390
+              ],
+              "area_sqft": null,
+              "source_pages": [
+                79
+              ]
+            },
+            "16": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 11,
+                  "area_sqft": 386,
+                  "area_sqm": 35.9,
+                  "source_pdf_page": 79,
+                  "source_printed_page": 77
+                },
+                {
+                  "floor_min": 12,
+                  "floor_max": 39,
+                  "area_sqft": 390,
+                  "area_sqm": 36.2,
+                  "source_pdf_page": 79,
+                  "source_printed_page": 77
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                386,
+                390
+              ],
+              "area_sqft": null,
+              "source_pages": [
+                79
+              ]
+            },
+            "17": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 11,
+                  "area_sqft": 386,
+                  "area_sqm": 35.9,
+                  "source_pdf_page": 79,
+                  "source_printed_page": 77
+                },
+                {
+                  "floor_min": 12,
+                  "floor_max": 28,
+                  "area_sqft": 390,
+                  "area_sqm": 36.2,
+                  "source_pdf_page": 79,
+                  "source_printed_page": 77
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                386,
+                390
+              ],
+              "area_sqft": null,
+              "source_pages": [
+                79
+              ]
+            },
+            "18": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 11,
+                  "area_sqft": 481,
+                  "area_sqm": 44.7,
+                  "source_pdf_page": 79,
+                  "source_printed_page": 77
+                },
+                {
+                  "floor_min": 12,
+                  "floor_max": 28,
+                  "area_sqft": 485,
+                  "area_sqm": 45.1,
+                  "source_pdf_page": 79,
+                  "source_printed_page": 77
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                481,
+                485
+              ],
+              "area_sqft": null,
+              "source_pages": [
+                79
+              ]
+            },
+            "19": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 28,
+                  "area_sqft": 492,
+                  "area_sqm": 45.7,
+                  "source_pdf_page": 80,
+                  "source_printed_page": 78
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                492
+              ],
+              "area_sqft": 492,
+              "source_pages": [
+                80
+              ]
+            }
+          }
+        },
+        "D": {
+          "units": {
+            "01": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 29,
+                  "area_sqft": 287,
+                  "area_sqm": 26.7,
+                  "source_pdf_page": 81,
+                  "source_printed_page": 79
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                287
+              ],
+              "area_sqft": 287,
+              "source_pages": [
+                81
+              ]
+            },
+            "02": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 29,
+                  "area_sqft": 283,
+                  "area_sqm": 26.3,
+                  "source_pdf_page": 81,
+                  "source_printed_page": 79
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                283
+              ],
+              "area_sqft": 283,
+              "source_pages": [
+                81
+              ]
+            },
+            "03": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 29,
+                  "area_sqft": 381,
+                  "area_sqm": 35.4,
+                  "source_pdf_page": 81,
+                  "source_printed_page": 79
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                381
+              ],
+              "area_sqft": 381,
+              "source_pages": [
+                81
+              ]
+            },
+            "04": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 29,
+                  "area_sqft": 395,
+                  "area_sqm": 36.7,
+                  "source_pdf_page": 81,
+                  "source_printed_page": 79
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                395
+              ],
+              "area_sqft": 395,
+              "source_pages": [
+                81
+              ]
+            },
+            "05": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 29,
+                  "area_sqft": 395,
+                  "area_sqm": 36.7,
+                  "source_pdf_page": 81,
+                  "source_printed_page": 79
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                395
+              ],
+              "area_sqft": 395,
+              "source_pages": [
+                81
+              ]
+            },
+            "06": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 14,
+                  "area_sqft": 494,
+                  "area_sqm": 45.9,
+                  "source_pdf_page": 81,
+                  "source_printed_page": 79
+                },
+                {
+                  "floor_min": 15,
+                  "floor_max": 29,
+                  "area_sqft": 499,
+                  "area_sqm": 46.4,
+                  "source_pdf_page": 82,
+                  "source_printed_page": 80
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                494,
+                499
+              ],
+              "area_sqft": null,
+              "source_pages": [
+                81,
+                82
+              ]
+            },
+            "07": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 14,
+                  "area_sqft": 494,
+                  "area_sqm": 45.9,
+                  "source_pdf_page": 81,
+                  "source_printed_page": 79
+                },
+                {
+                  "floor_min": 15,
+                  "floor_max": 29,
+                  "area_sqft": 499,
+                  "area_sqm": 46.4,
+                  "source_pdf_page": 82,
+                  "source_printed_page": 80
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                494,
+                499
+              ],
+              "area_sqft": null,
+              "source_pages": [
+                81,
+                82
+              ]
+            },
+            "08": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 14,
+                  "area_sqft": 469,
+                  "area_sqm": 43.6,
+                  "source_pdf_page": 81,
+                  "source_printed_page": 79
+                },
+                {
+                  "floor_min": 15,
+                  "floor_max": 29,
+                  "area_sqft": 474,
+                  "area_sqm": 44.0,
+                  "source_pdf_page": 82,
+                  "source_printed_page": 80
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                469,
+                474
+              ],
+              "area_sqft": null,
+              "source_pages": [
+                81,
+                82
+              ]
+            },
+            "09": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 14,
+                  "area_sqft": 389,
+                  "area_sqm": 36.1,
+                  "source_pdf_page": 81,
+                  "source_printed_page": 79
+                },
+                {
+                  "floor_min": 15,
+                  "floor_max": 29,
+                  "area_sqft": 392,
+                  "area_sqm": 36.4,
+                  "source_pdf_page": 82,
+                  "source_printed_page": 80
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                389,
+                392
+              ],
+              "area_sqft": null,
+              "source_pages": [
+                81,
+                82
+              ]
+            },
+            "10": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 14,
+                  "area_sqft": 378,
+                  "area_sqm": 35.1,
+                  "source_pdf_page": 82,
+                  "source_printed_page": 80
+                },
+                {
+                  "floor_min": 15,
+                  "floor_max": 29,
+                  "area_sqft": 381,
+                  "area_sqm": 35.4,
+                  "source_pdf_page": 82,
+                  "source_printed_page": 80
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                378,
+                381
+              ],
+              "area_sqft": null,
+              "source_pages": [
+                82
+              ]
+            },
+            "11": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 14,
+                  "area_sqft": 281,
+                  "area_sqm": 26.1,
+                  "source_pdf_page": 82,
+                  "source_printed_page": 80
+                },
+                {
+                  "floor_min": 15,
+                  "floor_max": 29,
+                  "area_sqft": 283,
+                  "area_sqm": 26.3,
+                  "source_pdf_page": 83,
+                  "source_printed_page": 81
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                281,
+                283
+              ],
+              "area_sqft": null,
+              "source_pages": [
+                82,
+                83
+              ]
+            },
+            "12": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 14,
+                  "area_sqft": 288,
+                  "area_sqm": 26.8,
+                  "source_pdf_page": 82,
+                  "source_printed_page": 80
+                },
+                {
+                  "floor_min": 15,
+                  "floor_max": 29,
+                  "area_sqft": 291,
+                  "area_sqm": 27.0,
+                  "source_pdf_page": 83,
+                  "source_printed_page": 81
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                288,
+                291
+              ],
+              "area_sqft": null,
+              "source_pages": [
+                82,
+                83
+              ]
+            },
+            "13": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 29,
+                  "area_sqft": 292,
+                  "area_sqm": 27.1,
+                  "source_pdf_page": 83,
+                  "source_printed_page": 81
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                292
+              ],
+              "area_sqft": 292,
+              "source_pages": [
+                83
+              ]
+            },
+            "14": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 29,
+                  "area_sqft": 287,
+                  "area_sqm": 26.7,
+                  "source_pdf_page": 83,
+                  "source_printed_page": 81
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                287
+              ],
+              "area_sqft": 287,
+              "source_pages": [
+                83
+              ]
+            },
+            "15": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 29,
+                  "area_sqft": 287,
+                  "area_sqm": 26.7,
+                  "source_pdf_page": 83,
+                  "source_printed_page": 81
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                287
+              ],
+              "area_sqft": 287,
+              "source_pages": [
+                83
+              ]
+            },
+            "19": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 29,
+                  "area_sqft": 287,
+                  "area_sqm": 26.7,
+                  "source_pdf_page": 83,
+                  "source_printed_page": 81
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                287
+              ],
+              "area_sqft": 287,
+              "source_pages": [
+                83
+              ]
+            },
+            "16": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 29,
+                  "area_sqft": 391,
+                  "area_sqm": 36.3,
+                  "source_pdf_page": 83,
+                  "source_printed_page": 81
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                391
+              ],
+              "area_sqft": 391,
+              "source_pages": [
+                83
+              ]
+            },
+            "17": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 29,
+                  "area_sqft": 479,
+                  "area_sqm": 44.5,
+                  "source_pdf_page": 83,
+                  "source_printed_page": 81
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                479
+              ],
+              "area_sqft": 479,
+              "source_pages": [
+                83
+              ]
+            },
+            "18": {
+              "area_ranges": [
+                {
+                  "floor_min": 2,
+                  "floor_max": 29,
+                  "area_sqft": 480,
+                  "area_sqm": 44.6,
+                  "source_pdf_page": 83,
+                  "source_printed_page": 81
+                }
+              ],
+              "layout": null,
+              "direction": null,
+              "area_options_sqft": [
+                480
+              ],
+              "area_sqft": 480,
+              "source_pages": [
+                83
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}
