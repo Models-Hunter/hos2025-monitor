@@ -1,1 +1,585 @@
 
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>居屋2025 銷售監察平台</title>
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #0b1120;
+  --panel: #151e2e;
+  --border: #2c394d;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --green: #15803d;
+  --orange: #b45309;
+  --red: #991b1b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont,
+    "Noto Sans TC", sans-serif;
+}
+main {
+  max-width: 1400px;
+  margin: auto;
+  padding: 20px 14px;
+}
+h1 { font-size: 26px; margin: 8px 0; }
+h2 { font-size: 19px; }
+p { line-height: 1.6; }
+.muted { color: var(--muted); font-size: 13px; }
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  margin: 16px 0;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 10px;
+}
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 15px;
+}
+.number {
+  font-size: 32px;
+  font-weight: bold;
+  margin: 8px 0;
+}
+.green { color: #4ade80; }
+.orange { color: #fbbf24; }
+.red { color: #f87171; }
+button, select, input {
+  background: #202c40;
+  color: var(--text);
+  border: 1px solid #475569;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 16px;
+}
+button { cursor: pointer; }
+button:hover { background: #334155; }
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.filters > * { flex: 1 1 120px; min-width: 0; }
+.track {
+  height: 8px;
+  background: #334155;
+  border-radius: 5px;
+  overflow: hidden;
+  margin: 12px 0;
+}
+.fill { height: 100%; background: #22c55e; }
+.scroll {
+  overflow: auto;
+  max-height: 75vh;
+}
+table {
+  border-collapse: separate;
+  border-spacing: 3px;
+  width: 100%;
+  font-size: 13px;
+}
+th, td {
+  padding: 8px;
+  text-align: center;
+  white-space: nowrap;
+}
+th { background: #202c40; }
+thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+tr > :first-child {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: #202c40;
+}
+thead tr > :first-child { z-index: 3; }
+.cell {
+  min-width: 42px;
+  height: 36px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.available { background: var(--green); }
+.selected { background: var(--orange); }
+.sold { background: var(--red); }
+.unknown { background: #334155; color: #94a3b8; }
+.hidden-cell { opacity: .12; pointer-events: none; }
+.legend {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  margin: 14px 0;
+}
+.dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  margin-right: 5px;
+}
+.warning {
+  color: #fbbf24;
+  line-height: 1.6;
+}
+#detail { min-height: 24px; }
+a { color: #93c5fd; }
+footer {
+  color: var(--muted);
+  font-size: 12px;
+  padding: 20px 0;
+}
+</style>
+</head>
+<body>
+<main>
+
+<h1>居屋2025 銷售監察平台</h1>
+<p class="muted">HOS 2025 Sales Monitor</p>
+<p id="updated" class="muted">正在讀取數據...</p>
+<button id="refresh">重新整理數據</button>
+
+<div id="error" class="warning"></div>
+
+<section class="panel">
+  <h2>整體銷售概況</h2>
+  <div id="summary" class="cards"></div>
+</section>
+
+<h2>五個屋苑</h2>
+<div id="projects" class="cards"></div>
+
+<section class="panel">
+  <h2>互動銷控表</h2>
+  <div class="filters">
+    <select id="project"></select>
+    <select id="block"></select>
+    <select id="status">
+      <option value="all">全部狀態</option>
+      <option value="available">只顯示未售</option>
+      <option value="selected">只顯示已選</option>
+      <option value="sold">只顯示已售</option>
+    </select>
+    <input id="floor" type="number" min="1"
+      placeholder="指定樓層">
+    <input id="unit" type="number" min="1"
+      placeholder="指定室號">
+  </div>
+
+  <p id="blockInfo" class="muted"></p>
+
+  <div class="legend">
+    <span><i class="dot available"></i>未售</span>
+    <span><i class="dot selected"></i>已選</span>
+    <span><i class="dot sold"></i>已售</span>
+    <span><i class="dot unknown"></i>未知／未列出</span>
+  </div>
+
+  <p id="detail">點擊單位查看詳情</p>
+  <div id="matrix" class="scroll"></div>
+</section>
+
+<section class="panel">
+  <h2>剩餘單位清單</h2>
+  <p id="listCount" class="muted"></p>
+  <div id="unitList" class="scroll"></div>
+</section>
+
+<section class="panel">
+  <h2>數據驗證</h2>
+  <div id="validation"></div>
+</section>
+
+<footer>
+  資料來源：香港房屋委員會官方銷售情況及成交紀錄。
+  本網站並非房委會官方網站。
+  實際可選購單位及申請類別配額以房委會為準。
+</footer>
+
+</main>
+
+<script>
+const URL_DATA =
+  "https://raw.githubusercontent.com/Models-Hunter/hos2025-monitor/main/data/dashboard.json";
+
+const $ = id => document.getElementById(id);
+
+const labels = {
+  available: "未售",
+  selected: "已選",
+  sold: "已售",
+  unknown: "未知／未列出"
+};
+
+const areas = {
+  KaiYeung: "啟德",
+  WuiHei: "錦上路",
+  YingFai: "將軍澳",
+  LongFung: "朗屏",
+  YuFung: "東涌"
+};
+
+let data = null;
+
+function escapeHTML(value) {
+  return String(value ?? "").replace(
+    /[&<>"']/g,
+    c => ({
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+      "'": "&#39;"
+    })[c]
+  );
+}
+
+function fmt(value) {
+  return value == null
+    ? "待核實"
+    : Number(value).toLocaleString("zh-HK");
+}
+
+function counts(p) {
+  return {
+    available: p.remaining,
+    selected: p.blocks.reduce(
+      (s,b) => s + (b.selected_count || 0), 0),
+    sold: p.blocks.reduce(
+      (s,b) => s + (b.sold_count || 0), 0)
+  };
+}
+
+function statCard(label, value, color) {
+  return `<div class="card">
+    <div class="muted">${escapeHTML(label)}</div>
+    <div class="number ${color}">${fmt(value)}</div>
+  </div>`;
+}
+
+async function loadData() {
+  $("refresh").disabled = true;
+  $("error").textContent = "";
+
+  try {
+    const response = await fetch(
+      URL_DATA + "?t=" + Date.now(),
+      { cache: "no-store" }
+    );
+
+    if (!response.ok) {
+      throw new Error("HTTP " + response.status);
+    }
+
+    const result = await response.json();
+
+    if (!Array.isArray(result.projects) ||
+        result.projects.length === 0) {
+      throw new Error("JSON 格式不正確");
+    }
+
+    data = result;
+
+    $("updated").textContent =
+      "系統生成時間（香港）：" +
+      new Date(data.generated_at).toLocaleString(
+        "zh-HK", { timeZone: "Asia/Hong_Kong" }
+      );
+
+    renderSummary();
+    setupProjects();
+    renderValidation();
+
+  } catch (err) {
+    $("error").textContent =
+      "數據讀取失敗：" + err.message +
+      "。如仍顯示舊資料，請勿視為最新結果。";
+  } finally {
+    $("refresh").disabled = false;
+  }
+}
+
+function renderSummary() {
+  let available = 0;
+  let selected = 0;
+  let sold = 0;
+  let verified = 0;
+
+  data.projects.forEach(p => {
+    const c = counts(p);
+    available += c.available || 0;
+    selected += c.selected;
+    sold += c.sold;
+    if (p.verified) verified++;
+  });
+
+  $("summary").innerHTML =
+    statCard("剩餘單位",
+      verified === data.projects.length
+        ? available : null, "green") +
+    statCard("已選（解析）", selected, "orange") +
+    statCard("已售（解析）", sold, "red") +
+    statCard("通過狀態驗證屋苑", verified, "green");
+
+  $("projects").innerHTML = data.projects.map(p => {
+    const c = counts(p);
+    const total = (c.available || 0) +
+      c.selected + c.sold;
+
+    const rate = total && p.verified
+      ? c.sold / total * 100 : null;
+
+    return `<div class="card">
+      <strong>${escapeHTML(p.name)}</strong>
+      <div class="muted">
+        ${escapeHTML(areas[p.id] || "")}
+      </div>
+      <div class="number green">
+        ${fmt(c.available)}
+      </div>
+      <div class="muted">剩餘單位</div>
+      <div class="track">
+        <div class="fill"
+          style="width:${rate || 0}%"></div>
+      </div>
+      <div class="muted">
+        解析已售比例：
+        ${rate == null ? "待核實" : rate.toFixed(1) + "%"}
+      </div>
+      <p class="muted">
+        已選 ${fmt(c.selected)} · 已售 ${fmt(c.sold)}
+      </p>
+      <button data-project="${escapeHTML(p.id)}">
+        查看銷控表
+      </button>
+    </div>`;
+  }).join("");
+
+  document.querySelectorAll("[data-project]")
+    .forEach(button => {
+      button.onclick = () => {
+        $("project").value = button.dataset.project;
+        setupBlocks();
+        $("project").scrollIntoView({
+          behavior: "smooth", block: "center"
+        });
+      };
+    });
+}
+
+function currentProject() {
+  return data.projects.find(
+    p => p.id === $("project").value
+  );
+}
+
+function currentBlock() {
+  return currentProject()?.blocks.find(
+    b => b.block === $("block").value
+  );
+}
+
+function setupProjects() {
+  const old = $("project").value;
+
+  $("project").innerHTML = data.projects.map(p =>
+    `<option value="${escapeHTML(p.id)}">
+      ${escapeHTML(p.name)}
+    </option>`
+  ).join("");
+
+  if (data.projects.some(p => p.id === old)) {
+    $("project").value = old;
+  }
+
+  setupBlocks();
+}
+
+function setupBlocks() {
+  const p = currentProject();
+  const old = $("block").value;
+
+  $("block").innerHTML = (p?.blocks || []).map(b =>
+    `<option value="${escapeHTML(b.block)}">
+      ${escapeHTML(b.block)}座
+    </option>`
+  ).join("");
+
+  if (p?.blocks.some(b => b.block === old)) {
+    $("block").value = old;
+  }
+
+  renderMatrix();
+}
+
+function renderMatrix() {
+  const p = currentProject();
+  const b = currentBlock();
+
+  if (!b) {
+    $("matrix").textContent = "沒有可用座數資料";
+    $("unitList").innerHTML = "";
+    $("listCount").textContent = "";
+    $("blockInfo").textContent = "";
+    return;
+  }
+
+  const map = new Map();
+
+  const groups = [
+    ["available", b.units || []],
+    ["selected", b.selected_units || []],
+    ["sold", b.sold_units || []]
+  ];
+
+  groups.forEach(([status, units]) => {
+    units.forEach(u => {
+      const key = Number(u.floor) + "-" + Number(u.unit);
+      map.set(key, map.has(key) ? "unknown" : status);
+    });
+  });
+
+  const floors = [...new Set(
+    [...map.keys()].map(k => Number(k.split("-")[0]))
+  )].sort((a,b) => b-a);
+
+  const rooms = [...new Set(
+    [...map.keys()].map(k => Number(k.split("-")[1]))
+  )].sort((a,b) => a-b);
+
+  const filter = $("status").value;
+  const floorFilter = $("floor").value;
+  const unitFilter = $("unit").value;
+
+  const showFloors = floors.filter(f =>
+    !floorFilter || f === Number(floorFilter)
+  );
+
+  const showRooms = rooms.filter(u =>
+    !unitFilter || u === Number(unitFilter)
+  );
+
+  $("blockInfo").textContent =
+    p.name + " " + b.block + "座｜官方剩餘 " +
+    fmt(b.remaining) + " 伙｜" +
+    (b.verified ? "狀態驗證通過" : "數據待核實") +
+    "｜房委會更新：" + (b.updated || "未知");
+
+  $("detail").textContent = "點擊單位查看詳情";
+
+  let html = "<table><thead><tr><th>樓層</th>";
+
+  showRooms.forEach(u => {
+    html += "<th>" + String(u).padStart(2,"0") + "</th>";
+  });
+
+  html += "</tr></thead><tbody>";
+
+  showFloors.forEach(f => {
+    html += "<tr><th>" + f + "F</th>";
+
+    showRooms.forEach(u => {
+      const status = map.get(f + "-" + u) || "unknown";
+      const hide = filter !== "all" && filter !== status;
+
+      html += `<td class="cell ${status}
+        ${hide ? "hidden-cell" : ""}"
+        data-floor="${f}" data-unit="${u}"
+        data-status="${status}">
+        ${status === "unknown"
+          ? "—" : String(u).padStart(2,"0")}
+      </td>`;
+    });
+
+    html += "</tr>";
+  });
+
+  html += "</tbody></table>";
+  $("matrix").innerHTML = html;
+
+  $("matrix").querySelectorAll(".cell").forEach(cell => {
+    cell.onclick = () => {
+      $("detail").textContent =
+        p.name + " " + b.block + "座 " +
+        cell.dataset.floor + "樓 " +
+        String(cell.dataset.unit).padStart(2,"0") +
+        "室｜" + labels[cell.dataset.status];
+    };
+  });
+
+  const available = (b.units || []).filter(u =>
+    (!floorFilter || Number(u.floor) === Number(floorFilter)) &&
+    (!unitFilter || Number(u.unit) === Number(unitFilter))
+  ).sort((a,b) =>
+    Number(b.floor) - Number(a.floor) ||
+    Number(a.unit) - Number(b.unit)
+  );
+
+  $("listCount").textContent =
+    "符合樓層及室號條件：" + available.length + " 伙";
+
+  $("unitList").innerHTML =
+    "<table><thead><tr><th>座數</th><th>樓層</th>" +
+    "<th>室號</th><th>狀態</th></tr></thead><tbody>" +
+    available.map(u => `
+      <tr>
+        <td>${escapeHTML(b.block)}</td>
+        <td>${escapeHTML(u.floor)}</td>
+        <td>${escapeHTML(u.unit)}</td>
+        <td class="green">未售</td>
+      </tr>
+    `).join("") + "</tbody></table>";
+}
+
+function renderValidation() {
+  $("validation").innerHTML = data.projects.map(p =>
+    `<p>
+      <strong>${escapeHTML(p.name)}</strong>：
+      <span class="${p.verified ? "green" : "orange"}">
+        ${p.verified ? "狀態驗證通過" : "待核實"}
+      </span>
+      <br>
+      <span class="muted">
+        成交紀錄解析 ${fmt(p.transaction_count)} 筆；
+        ${p.transactions_verified
+          ? "成交紀錄已驗證" : "成交紀錄尚未完整驗證"}
+      </span>
+      ${(p.warnings || []).map(w =>
+        `<br><span class="warning">${escapeHTML(w)}</span>`
+      ).join("")}
+    </p>`
+  ).join("");
+}
+
+$("project").onchange = setupBlocks;
+$("block").onchange = renderMatrix;
+$("status").onchange = renderMatrix;
+$("floor").oninput = renderMatrix;
+$("unit").oninput = renderMatrix;
+$("refresh").onclick = loadData;
+
+loadData();
+</script>
+</body>
+</html>
+
