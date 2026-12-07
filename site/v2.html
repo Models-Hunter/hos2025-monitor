@@ -1,9 +1,9 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>居屋2025 智能選樓 V2</title>
+<title>居屋2025 智能選樓 V2.1</title>
 <style>
 *{box-sizing:border-box}
 body{
@@ -49,14 +49,16 @@ a{color:#60a5fa}
 </head>
 <body>
 
-<h1>居屋2025 智能選樓 V2</h1>
+<h1>居屋2025 智能選樓 V2.1</h1>
 <p id="status">正在讀取資料...</p>
 
 <div class="panel">
 <div class="muted">全部未售單位</div>
 <div class="big ok" id="total">—</div>
 <p id="coverage"></p>
+<p id="unmatched" class="warn"></p>
 <p class="muted" id="updated"></p>
+<p class="muted">資料庫：unit_master_v2.json</p>
 <a href="index.html?v=2">返回原有銷控表</a>
 </div>
 
@@ -100,6 +102,13 @@ a{color:#60a5fa}
 <input id="areaMax" type="number" min="0" placeholder="不限">
 </label>
 
+<label>面積配對狀態
+<select id="match">
+<option value="">全部</option>
+<option value="yes">已配對</option>
+<option value="no">尚待核實</option>
+</select></label>
+
 <label>排序方式
 <select id="sort">
 <option value="floorDesc">樓層：高至低</option>
@@ -135,6 +144,7 @@ a{color:#60a5fa}
 <th>面積</th>
 <th>戶型</th>
 <th>坐向</th>
+<th>來源頁碼</th>
 <th>狀態</th>
 </tr>
 </thead>
@@ -142,8 +152,9 @@ a{color:#60a5fa}
 </table>
 </div>
 <p class="muted">
+面積按屋苑、座別、室號及樓層範圍配對。
 未核實資料不作推測。
-面積如有多個候選值，會列出全部候選面積。
+來源頁碼為售樓書印刷頁碼。
 未售不代表白表單人配額仍然充足。
 </p>
 </div>
@@ -182,7 +193,7 @@ function addOptions(id,values){
 
 function floorNumber(value){
  const n=parseInt(value,10);
- return Number.isFinite(n)?n:0;
+ return Number.isFinite(n)?n:NaN;
 }
 
 async function init(){
@@ -207,20 +218,31 @@ async function init(){
        for(const u of b.units || []){
          const unit=normalizeUnit(u.unit);
          const d=mb?.units?.[unit] || {};
+         const floor=floorNumber(u.floor);
 
-         const options=Array.isArray(d.area_options_sqft)
-           ? [...new Set(d.area_options_sqft)]
-           : [];
+         const ranges=Array.isArray(d.area_ranges)
+           ? d.area_ranges : [];
 
-         let area=options.length>1
-           ? null
-           : Number(d.area_sqft || options[0]) || null;
+         const matched=ranges.filter(r=>
+           r.floor_min!=null &&
+           r.floor_max!=null &&
+           Number.isFinite(floor) &&
+           floor>=Number(r.floor_min) &&
+           floor<=Number(r.floor_max)
+         );
 
-         if(mb?.floor_min!=null &&
-            floorNumber(u.floor)<mb.floor_min)area=null;
+         const options=[...new Set(
+           matched.map(r=>Number(r.area_sqft))
+           .filter(n=>Number.isFinite(n) && n>0)
+         )];
 
-         if(mb?.floor_max!=null &&
-            floorNumber(u.floor)>mb.floor_max)area=null;
+         const area=options.length===1
+           ? options[0] : null;
+
+         const pages=[...new Set(
+           matched.map(r=>r.source_printed_page)
+           .filter(n=>n!=null)
+         )];
 
          rows.push({
            project:p.name,
@@ -229,10 +251,14 @@ async function init(){
            unit:unit,
            area:area,
            areaText:options.length>1
-             ? options.join("/")+"呎（待配對）"
-             : area ? area+"呎" : "待核實",
+             ? options.join("/")+"呎（待核實）"
+             : area!==null
+               ? area+"呎"
+               : "待核實",
            layout:d.layout || "待核實",
            direction:d.direction || "待核實",
+           pages:pages.length
+             ? pages.join(", ") : "—",
            verified:b.verified===true
          });
        }
@@ -241,16 +267,27 @@ async function init(){
 
    $("total").textContent=rows.length.toLocaleString();
 
-   const matched=rows.filter(r=>r.area!==null).length;
+   const matchedCount=rows.filter(
+     r=>r.area!==null
+   ).length;
+
+   const rate=rows.length
+     ? (matchedCount/rows.length*100).toFixed(2)
+     : "—";
 
    $("coverage").textContent=
-     "已配對單一面積："+matched+" / "+rows.length;
+     "樓層面積配對："+matchedCount+
+     " / "+rows.length+"（"+rate+"%）";
+
+   $("unmatched").textContent=
+     "尚待核實："+(rows.length-matchedCount)+"伙";
 
    $("updated").textContent=
      "資料生成時間："+(sales.generated_at || "未知");
 
    $("status").className="ok";
-   $("status").textContent="兩個資料庫連線成功";
+   $("status").textContent=
+     "V2.1 樓層面積資料庫連線成功";
 
    addOptions("project",rows.map(r=>r.project));
    addOptions("block",rows.map(r=>r.block));
@@ -270,6 +307,7 @@ function render(){
  const block=$("block").value;
  const layout=$("layout").value;
  const direction=$("direction").value;
+ const match=$("match").value;
 
  const fmin=$("floorMin").value;
  const fmax=$("floorMax").value;
@@ -284,8 +322,16 @@ function render(){
    if(layout && r.layout!==layout)return false;
    if(direction && r.direction!==direction)return false;
 
-   if(fmin!=="" && floor<Number(fmin))return false;
-   if(fmax!=="" && floor>Number(fmax))return false;
+   if(match==="yes" && r.area===null)return false;
+   if(match==="no" && r.area!==null)return false;
+
+   if(fmin!=="" &&
+      (!Number.isFinite(floor) || floor<Number(fmin)))
+     return false;
+
+   if(fmax!=="" &&
+      (!Number.isFinite(floor) || floor>Number(fmax)))
+     return false;
 
    if(amin!=="" &&
       (r.area===null || r.area<Number(amin)))return false;
@@ -299,10 +345,14 @@ function render(){
  const sort=$("sort").value;
 
  list.sort((a,b)=>{
+   const af=floorNumber(a.floor);
+   const bf=floorNumber(b.floor);
+
    if(sort==="floorDesc")
-     return floorNumber(b.floor)-floorNumber(a.floor);
+     return (bf||0)-(af||0);
+
    if(sort==="floorAsc")
-     return floorNumber(a.floor)-floorNumber(b.floor);
+     return (af||0)-(bf||0);
 
    if(sort==="areaDesc" || sort==="areaAsc"){
      if(a.area===null && b.area===null)return 0;
@@ -315,7 +365,7 @@ function render(){
    return a.project.localeCompare(b.project,"zh-Hant")
      || a.block.localeCompare(b.block)
      || a.unit.localeCompare(b.unit)
-     || floorNumber(b.floor)-floorNumber(a.floor);
+     || (bf||0)-(af||0);
  });
 
  const limit=Number($("limit").value);
@@ -332,7 +382,7 @@ function render(){
 
    const values=[
      r.project,r.block,r.floor,r.unit,
-     r.areaText,r.layout,r.direction,
+     r.areaText,r.layout,r.direction,r.pages,
      r.verified?"未售":"未售（待核對）"
    ];
 
@@ -340,7 +390,10 @@ function render(){
      const td=document.createElement("td");
      td.textContent=value;
 
-     if(index===7)
+     if(index===4)
+       td.className=r.area!==null?"ok":"warn";
+
+     if(index===8)
        td.className=r.verified?"ok":"warn";
 
      tr.appendChild(td);
@@ -356,7 +409,7 @@ document.querySelectorAll("select,input").forEach(el=>{
 
 $("reset").addEventListener("click",()=>{
  ["project","block","layout","direction",
-  "floorMin","floorMax","areaMin","areaMax"]
+  "floorMin","floorMax","areaMin","areaMax","match"]
  .forEach(id=>$(id).value="");
 
  $("sort").value="floorDesc";
