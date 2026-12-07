@@ -1,0 +1,31 @@
+{
+  "projects": [
+    {
+      "name": "啟陽苑",
+      "key": "KaiYeung",
+      "url": "https://www.housingauthority.gov.hk/hos/2025/KaiYeung"
+    },
+    {
+      "name": "匯熙苑",
+      "key": "WuiHei",
+      "url": "https://www.housingauthority.gov.hk/hos/2025/WuiHei"
+    },
+    {
+      "name": "影輝苑",
+      "key": "YingFai",
+      "url": "https://www.housingauthority.gov.hk/hos/2025/YingFai"
+    },
+    {
+      "name": "朗風苑",
+      "key": "LongFung",
+      "url": "https://www.housingauthority.gov.hk/hos/2025/LongFung"
+    },
+    {
+      "name": "裕豐苑",
+      "key": "YuFung",
+      "url": "https://www.housingauthority.gov.hk/hos/2025/YuFung"
+    }
+  ],
+  "source_page": "https://hos.housingauthority.gov.hk/mini-site/hos2025/tc/flat-selection.html",
+  "history_limit": 180
+}
