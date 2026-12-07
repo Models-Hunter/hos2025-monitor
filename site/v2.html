@@ -71,7 +71,50 @@ async function loadFile(file, element, label) {
 }
 
 loadFile("dashboard.json", "sales", "每日銷售資料");
-loadFile("unit_master.json", "master", "單位資料庫");
+loadFile("unit_master.json", "master", "單位資料庫")
+.then(data => {
+  if (!data) return;
+
+  const panel = document.createElement("div");
+  panel.className = "panel";
+
+  let html = `
+    <h2>單位資料庫</h2>
+    <p>目前已匯入的官方實用面積</p>
+    <table style="width:100%;text-align:left;
+      border-collapse:collapse;line-height:2">
+    <tr>
+      <th>屋苑</th>
+      <th>座數</th>
+      <th>室號</th>
+      <th>面積</th>
+      <th>戶型</th>
+      <th>坐向</th>
+    </tr>`;
+
+  for (const project of data.projects) {
+    for (const [block, info] of
+      Object.entries(project.blocks)) {
+      for (const [unit, details] of
+        Object.entries(info.units || {})) {
+
+        html += `
+          <tr>
+            <td>${project.name}</td>
+            <td>${block}</td>
+            <td>${unit}</td>
+            <td>${details.area_sqft || "—"}呎</td>
+            <td>${details.layout || "待核實"}</td>
+            <td>${details.direction || "待核實"}</td>
+          </tr>`;
+      }
+    }
+  }
+
+  html += "</table>";
+  panel.innerHTML = html;
+  document.body.appendChild(panel);
+});
 </script>
 
 </body>
