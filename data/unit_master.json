@@ -1,10 +1,42 @@
 {
   "schema_version": 1,
-  "data_status": "pending_verification",
+  "data_status": "partial",
   "projects": [
     {
       "name": "啟陽苑",
-      "blocks": {}
+      "blocks": {
+        "B": {
+          "floor_min": 1,
+          "floor_max": 40,
+          "units": {
+            "03": {"area_sqft": 384},
+            "04": {"area_sqft": 478},
+            "05": {"area_sqft": 383},
+            "06": {"area_sqft": 298},
+            "07": {"area_sqft": 298},
+            "08": {"area_sqft": 390},
+            "09": {"area_sqft": 384},
+            "10": {"area_sqft": 464},
+            "11": {"area_sqft": 464},
+            "12": {"area_sqft": 384},
+            "14": {"area_sqft": 287},
+            "15": {"area_sqft": 287},
+            "17": {"area_sqft": 393},
+            "18": {"area_sqft": 284},
+            "19": {"area_sqft": 283},
+            "20": {"area_sqft": 283},
+            "21": {"area_sqft": 284},
+            "22": {"area_sqft": 393},
+            "23": {"area_sqft": 469},
+            "24": {"area_sqft": 384},
+            "25": {"area_sqft": 391},
+            "26": {"area_sqft": 287},
+            "27": {"area_sqft": 281},
+            "28": {"area_sqft": 375},
+            "29": {"area_sqft": 384}
+          }
+        }
+      }
     },
     {
       "name": "匯熙苑",
