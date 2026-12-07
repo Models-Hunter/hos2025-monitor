@@ -5,117 +5,366 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>居屋2025 智能選樓 V2</title>
 <style>
-body {
-  background: #0f172a;
-  color: #f1f5f9;
-  font-family: -apple-system, sans-serif;
-  padding: 20px;
+*{box-sizing:border-box}
+body{
+ background:#0f172a;color:#f1f5f9;
+ font-family:-apple-system,sans-serif;
+ margin:0;padding:16px
 }
-.panel {
-  background: #1e293b;
-  padding: 20px;
-  margin: 15px 0;
-  border-radius: 12px;
+h1{font-size:25px}
+.panel{
+ background:#1e293b;border-radius:12px;
+ padding:16px;margin:14px 0
 }
-.ok { color: #4ade80; }
-.error { color: #f87171; }
-a { color: #60a5fa; }
+.filters{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:12px
+}
+label{font-size:13px;color:#cbd5e1}
+select,input,button{
+ width:100%;padding:10px;margin-top:5px;
+ background:#334155;color:white;
+ border:1px solid #475569;border-radius:8px;
+ font-size:16px
+}
+button{cursor:pointer}
+.table-wrap{overflow-x:auto}
+table{
+ width:100%;border-collapse:collapse;
+ white-space:nowrap;font-size:13px
+}
+th,td{
+ padding:10px 8px;text-align:left;
+ border-bottom:1px solid #334155
+}
+th{background:#334155}
+.ok{color:#4ade80}
+.warn{color:#fbbf24}
+.error{color:#f87171}
+.muted{color:#94a3b8;font-size:13px}
+a{color:#60a5fa}
+.big{font-size:32px;font-weight:bold}
 </style>
 </head>
 <body>
 
 <h1>居屋2025 智能選樓 V2</h1>
-<p>單位資料整合系統</p>
+<p id="status">正在讀取資料...</p>
 
 <div class="panel">
-<h2>資料連線狀態</h2>
-<p id="sales">正在讀取銷售資料...</p>
-<p id="master">正在讀取單位資料...</p>
+<div class="muted">全部未售單位</div>
+<div class="big ok" id="total">—</div>
+<p id="coverage"></p>
+<p class="muted" id="updated"></p>
+<a href="index.html?v=2">返回原有銷控表</a>
 </div>
 
 <div class="panel">
-<h2>單位資料功能</h2>
-<p>實用面積</p>
-<p>單位坐向</p>
-<p>開放式／一房大廳／一房細廳／兩房</p>
-<p>官方售價及實用呎價</p>
-<p>預計景觀</p>
-<p>資料尚待核實及匯入。</p>
+<h2>剩餘單位篩選</h2>
+<div class="filters">
+
+<label>屋苑
+<select id="project">
+<option value="">全部屋苑</option>
+</select></label>
+
+<label>座數
+<select id="block">
+<option value="">全部座數</option>
+</select></label>
+
+<label>戶型
+<select id="layout">
+<option value="">全部戶型</option>
+</select></label>
+
+<label>坐向
+<select id="direction">
+<option value="">全部坐向</option>
+</select></label>
+
+<label>最低樓層
+<input id="floorMin" type="number" min="0" placeholder="不限">
+</label>
+
+<label>最高樓層
+<input id="floorMax" type="number" min="0" placeholder="不限">
+</label>
+
+<label>最小面積（呎）
+<input id="areaMin" type="number" min="0" placeholder="不限">
+</label>
+
+<label>最大面積（呎）
+<input id="areaMax" type="number" min="0" placeholder="不限">
+</label>
+
+<label>排序方式
+<select id="sort">
+<option value="floorDesc">樓層：高至低</option>
+<option value="floorAsc">樓層：低至高</option>
+<option value="areaDesc">面積：大至小</option>
+<option value="areaAsc">面積：小至大</option>
+<option value="unit">屋苑／座數／室號</option>
+</select></label>
+
+<label>顯示數量
+<select id="limit">
+<option value="100">100個</option>
+<option value="300">300個</option>
+<option value="99999">全部</option>
+</select></label>
+
+</div>
+<button id="reset">重設篩選</button>
+<button onclick="location.reload()">更新資料</button>
 </div>
 
-<a href="index.html?v=2">返回原有 Dashboard</a>
+<div class="panel">
+<h2>可選購單位</h2>
+<p id="count"></p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>屋苑</th>
+<th>座</th>
+<th>樓</th>
+<th>室</th>
+<th>面積</th>
+<th>戶型</th>
+<th>坐向</th>
+<th>狀態</th>
+</tr>
+</thead>
+<tbody id="results"></tbody>
+</table>
+</div>
+<p class="muted">
+未核實資料不作推測。
+面積如有多個候選值，會列出全部候選面積。
+未售不代表白表單人配額仍然充足。
+</p>
+</div>
 
 <script>
 const base =
-  "https://raw.githubusercontent.com/Models-Hunter/hos2025-monitor/main/data/";
+ "https://raw.githubusercontent.com/Models-Hunter/hos2025-monitor/main/data/";
 
-async function loadFile(file, element, label) {
-  const el = document.getElementById(element);
-  try {
-    const response = await fetch(
-      base + file + "?t=" + Date.now(),
-      {cache: "no-store"}
-    );
-    if (!response.ok) {
-      throw new Error("HTTP " + response.status);
-    }
-    const data = await response.json();
-    el.className = "ok";
-    el.textContent = label + "：連線成功";
-    return data;
-  } catch (error) {
-    el.className = "error";
-    el.textContent = label + "：" + error.message;
-    return null;
-  }
+const $ = id => document.getElementById(id);
+let rows = [];
+
+async function fetchJSON(file){
+ const response = await fetch(
+   base + file + "?t=" + Date.now(),
+   {cache:"no-store"}
+ );
+ if(!response.ok)
+   throw new Error(file+" HTTP "+response.status);
+ return response.json();
 }
 
-loadFile("dashboard.json", "sales", "每日銷售資料");
-loadFile("unit_master.json", "master", "單位資料庫")
-.then(data => {
-  if (!data) return;
+function normalizeUnit(value){
+ return String(value).trim().padStart(2,"0");
+}
 
-  const panel = document.createElement("div");
-  panel.className = "panel";
+function addOptions(id,values){
+ const select=$(id);
+ [...new Set(values)].sort().forEach(value=>{
+   if(!value)return;
+   const option=document.createElement("option");
+   option.value=value;
+   option.textContent=value;
+   select.appendChild(option);
+ });
+}
 
-  let html = `
-    <h2>單位資料庫</h2>
-    <p>目前已匯入的官方實用面積</p>
-    <table style="width:100%;text-align:left;
-      border-collapse:collapse;line-height:2">
-    <tr>
-      <th>屋苑</th>
-      <th>座數</th>
-      <th>室號</th>
-      <th>面積</th>
-      <th>戶型</th>
-      <th>坐向</th>
-    </tr>`;
+function floorNumber(value){
+ const n=parseInt(value,10);
+ return Number.isFinite(n)?n:0;
+}
 
-  for (const project of data.projects) {
-    for (const [block, info] of
-      Object.entries(project.blocks)) {
-      for (const [unit, details] of
-        Object.entries(info.units || {})) {
+async function init(){
+ try{
+   const [sales,master]=await Promise.all([
+     fetchJSON("dashboard.json"),
+     fetchJSON("unit_master.json")
+   ]);
 
-        html += `
-          <tr>
-            <td>${project.name}</td>
-            <td>${block}</td>
-            <td>${unit}</td>
-            <td>${details.area_sqft || "—"}呎</td>
-            <td>${details.layout || "待核實"}</td>
-            <td>${details.direction || "待核實"}</td>
-          </tr>`;
-      }
-    }
-  }
+   const masterMap=new Map(
+     master.projects.map(p=>[p.name,p])
+   );
 
-  html += "</table>";
-  panel.innerHTML = html;
-  document.body.appendChild(panel);
+   rows=[];
+
+   for(const p of sales.projects){
+     const mp=masterMap.get(p.name);
+
+     for(const b of p.blocks){
+       const mb=mp?.blocks?.[b.block];
+
+       for(const u of b.units || []){
+         const unit=normalizeUnit(u.unit);
+         const d=mb?.units?.[unit] || {};
+
+         const options=Array.isArray(d.area_options_sqft)
+           ? [...new Set(d.area_options_sqft)]
+           : [];
+
+         let area=options.length>1
+           ? null
+           : Number(d.area_sqft || options[0]) || null;
+
+         if(mb?.floor_min!=null &&
+            floorNumber(u.floor)<mb.floor_min)area=null;
+
+         if(mb?.floor_max!=null &&
+            floorNumber(u.floor)>mb.floor_max)area=null;
+
+         rows.push({
+           project:p.name,
+           block:b.block,
+           floor:u.floor,
+           unit:unit,
+           area:area,
+           areaText:options.length>1
+             ? options.join("/")+"呎（待配對）"
+             : area ? area+"呎" : "待核實",
+           layout:d.layout || "待核實",
+           direction:d.direction || "待核實",
+           verified:b.verified===true
+         });
+       }
+     }
+   }
+
+   $("total").textContent=rows.length.toLocaleString();
+
+   const matched=rows.filter(r=>r.area!==null).length;
+
+   $("coverage").textContent=
+     "已配對單一面積："+matched+" / "+rows.length;
+
+   $("updated").textContent=
+     "資料生成時間："+(sales.generated_at || "未知");
+
+   $("status").className="ok";
+   $("status").textContent="兩個資料庫連線成功";
+
+   addOptions("project",rows.map(r=>r.project));
+   addOptions("block",rows.map(r=>r.block));
+   addOptions("layout",rows.map(r=>r.layout));
+   addOptions("direction",rows.map(r=>r.direction));
+
+   render();
+
+ }catch(error){
+   $("status").className="error";
+   $("status").textContent="讀取失敗："+error.message;
+ }
+}
+
+function render(){
+ const project=$("project").value;
+ const block=$("block").value;
+ const layout=$("layout").value;
+ const direction=$("direction").value;
+
+ const fmin=$("floorMin").value;
+ const fmax=$("floorMax").value;
+ const amin=$("areaMin").value;
+ const amax=$("areaMax").value;
+
+ let list=rows.filter(r=>{
+   const floor=floorNumber(r.floor);
+
+   if(project && r.project!==project)return false;
+   if(block && r.block!==block)return false;
+   if(layout && r.layout!==layout)return false;
+   if(direction && r.direction!==direction)return false;
+
+   if(fmin!=="" && floor<Number(fmin))return false;
+   if(fmax!=="" && floor>Number(fmax))return false;
+
+   if(amin!=="" &&
+      (r.area===null || r.area<Number(amin)))return false;
+
+   if(amax!=="" &&
+      (r.area===null || r.area>Number(amax)))return false;
+
+   return true;
+ });
+
+ const sort=$("sort").value;
+
+ list.sort((a,b)=>{
+   if(sort==="floorDesc")
+     return floorNumber(b.floor)-floorNumber(a.floor);
+   if(sort==="floorAsc")
+     return floorNumber(a.floor)-floorNumber(b.floor);
+
+   if(sort==="areaDesc" || sort==="areaAsc"){
+     if(a.area===null && b.area===null)return 0;
+     if(a.area===null)return 1;
+     if(b.area===null)return -1;
+     return sort==="areaDesc"
+       ? b.area-a.area : a.area-b.area;
+   }
+
+   return a.project.localeCompare(b.project,"zh-Hant")
+     || a.block.localeCompare(b.block)
+     || a.unit.localeCompare(b.unit)
+     || floorNumber(b.floor)-floorNumber(a.floor);
+ });
+
+ const limit=Number($("limit").value);
+ const shown=list.slice(0,limit);
+
+ $("count").textContent=
+   "符合條件："+list.length+"伙；顯示："+shown.length+"伙";
+
+ const tbody=$("results");
+ tbody.replaceChildren();
+
+ for(const r of shown){
+   const tr=document.createElement("tr");
+
+   const values=[
+     r.project,r.block,r.floor,r.unit,
+     r.areaText,r.layout,r.direction,
+     r.verified?"未售":"未售（待核對）"
+   ];
+
+   values.forEach((value,index)=>{
+     const td=document.createElement("td");
+     td.textContent=value;
+
+     if(index===7)
+       td.className=r.verified?"ok":"warn";
+
+     tr.appendChild(td);
+   });
+
+   tbody.appendChild(tr);
+ }
+}
+
+document.querySelectorAll("select,input").forEach(el=>{
+ el.addEventListener("change",render);
 });
-</script>
 
+$("reset").addEventListener("click",()=>{
+ ["project","block","layout","direction",
+  "floorMin","floorMax","areaMin","areaMax"]
+ .forEach(id=>$(id).value="");
+
+ $("sort").value="floorDesc";
+ $("limit").value="100";
+ render();
+});
+
+init();
+</script>
 </body>
 </html>
