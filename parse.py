@@ -1,3 +1,4 @@
+
 import json
 import re
 from pathlib import Path
@@ -23,17 +24,65 @@ EXPECTED_BLOCKS = {
     "YuFung": 4
 }
 
+
 def read_text(path):
     return path.read_text(
         encoding="utf-8-sig",
         errors="replace"
     )
 
+
+def extract_units(text, status):
+    pattern = (
+        rf"以下為{status}單位\s*[:：]"
+        r"(.*?)"
+        r"(?=以下為(?:未售|已選|已售)單位"
+        r"|The following"
+        r"|Last Modified Date"
+        r"|Sale of Home Ownership Scheme"
+        r"|\Z)"
+    )
+
+    section = re.search(
+        pattern,
+        text,
+        re.S | re.I
+    )
+
+    if not section:
+        return []
+
+    matches = re.findall(
+        r"(\d+)\s*樓\s*單位\s*(\d+)",
+        section.group(1)
+    )
+
+    unique = {
+        (int(f), int(u))
+        for f, u in matches
+    }
+
+    return [
+        {
+            "floor": str(f),
+            "unit": str(u).zfill(2)
+        }
+        for f, u in sorted(unique)
+    ]
+
+
+def unit_keys(units):
+    return {
+        (u["floor"], u["unit"])
+        for u in units
+    }
+
+
 def parse_status(path):
     text = read_text(path)
 
     count = re.search(
-        r"剩餘單位數目\s*[:：]\s*(\d+)",
+        r"剩餘單位數目\s*[:：]\s*([\d,]+)",
         text
     )
 
@@ -53,31 +102,28 @@ def parse_status(path):
             f"Cannot parse {path.name}"
         )
 
-    section = re.search(
-        r"以下為未售單位\s*[:：](.*?)(?:以下為已售單位|The following|$)",
-        text,
-        re.S
+    remaining = int(
+        count.group(1).replace(",", "")
     )
 
-    units = []
+    available = extract_units(text, "未售")
+    selected = extract_units(text, "已選")
+    sold = extract_units(text, "已售")
 
-    if section:
-        matches = re.findall(
-            r"(\d+)\s*樓\s*單位\s*(\d+)",
-            section.group(1)
-        )
+    a = unit_keys(available)
+    b = unit_keys(selected)
+    c = unit_keys(sold)
 
-        units = [
-            {"floor": f, "unit": u.zfill(2)}
-            for f, u in sorted(
-                set(matches),
-                key=lambda x: (
-                    int(x[0]), int(x[1])
-                )
-            )
-        ]
+    overlap = (
+        (a & b) |
+        (a & c) |
+        (b & c)
+    )
 
-    remaining = int(count.group(1))
+    verified = (
+        len(available) == remaining
+        and not overlap
+    )
 
     return {
         "block": block.group(1).upper(),
@@ -86,10 +132,20 @@ def parse_status(path):
             if updated else None
         ),
         "remaining": remaining,
-        "units": units,
-        "verified": len(units) == remaining,
+        "units": available,
+        "available_count": len(available),
+        "selected_count": len(selected),
+        "sold_count": len(sold),
+        "selected_units": selected,
+        "sold_units": sold,
+        "count_difference": (
+            len(available) - remaining
+        ),
+        "overlap_count": len(overlap),
+        "verified": verified,
         "source": str(path.relative_to(ROOT))
     }
+
 
 def parse_transactions(path):
     text = read_text(path)
@@ -120,13 +176,16 @@ def parse_transactions(path):
             "block": block.upper(),
             "floor": floor,
             "unit": unit.zfill(2),
-            "price": float(price.replace(",", ""))
+            "price": float(
+                price.replace(",", "")
+            )
         }
 
     return sorted(
         records.values(),
         key=lambda x: x["serial"]
     )
+
 
 def main():
     DATA.mkdir(exist_ok=True)
@@ -140,6 +199,7 @@ def main():
 
     for key, name in PROJECTS.items():
         folder = DOWNLOADS / key
+
         blocks = []
         transactions = []
         warnings = []
@@ -151,9 +211,23 @@ def main():
                 result = parse_status(path)
                 blocks.append(result)
 
+                print(
+                    name,
+                    "Block:", result["block"],
+                    "Official:", result["remaining"],
+                    "Available:", result["available_count"],
+                    "Selected:", result["selected_count"],
+                    "Sold:", result["sold_count"],
+                    "Verified:", result["verified"]
+                )
+
                 if not result["verified"]:
                     warnings.append(
-                        f"{path.name}: unit count mismatch"
+                        f"{path.name}: "
+                        f"official={result['remaining']}, "
+                        f"parsed={result['available_count']}, "
+                        f"difference={result['count_difference']}, "
+                        f"overlap={result['overlap_count']}"
                     )
 
             except Exception as exc:
@@ -166,8 +240,19 @@ def main():
                 parse_transactions(path)
             )
 
+        expected = {
+            chr(65 + i)
+            for i in range(EXPECTED_BLOCKS[key])
+        }
+
+        actual = {
+            b["block"]
+            for b in blocks
+        }
+
         complete = (
             len(blocks) == EXPECTED_BLOCKS[key]
+            and actual == expected
             and all(b["verified"] for b in blocks)
         )
 
@@ -222,6 +307,7 @@ def main():
     )
 
     print("Dashboard data saved:", target)
+
 
 if __name__ == "__main__":
     main()
