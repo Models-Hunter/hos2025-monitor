@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T19:17:58+08:00",
+  "updated_at": "2026-12-07T19:43:21+08:00",
   "projects": [
     {
       "name": "啟陽苑",
@@ -17,7 +17,7 @@
           "pages": 118,
           "bytes": 2727132,
           "text_chars": 115170,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         },
         {
           "url": "https://www.housingauthority.gov.hk/mini-site/hos2025/common/pdf/status/status-kai-yeung-a.pdf",
@@ -30,7 +30,7 @@
           "pages": 3,
           "bytes": 93521,
           "text_chars": 4919,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         },
         {
           "url": "https://www.housingauthority.gov.hk/mini-site/hos2025/common/pdf/status/status-kai-yeung-a-text.pdf",
@@ -43,7 +43,7 @@
           "pages": 26,
           "bytes": 75921,
           "text_chars": 12390,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         },
         {
           "url": "https://www.housingauthority.gov.hk/mini-site/hos2025/common/pdf/status/status-kai-yeung-b.pdf",
@@ -56,7 +56,7 @@
           "pages": 3,
           "bytes": 111619,
           "text_chars": 6374,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         },
         {
           "url": "https://www.housingauthority.gov.hk/mini-site/hos2025/common/pdf/status/status-kai-yeung-b-text.pdf",
@@ -69,7 +69,7 @@
           "pages": 42,
           "bytes": 91003,
           "text_chars": 21102,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         }
       ],
       "errors": [],
@@ -93,7 +93,7 @@
           "pages": 66,
           "bytes": 1543131,
           "text_chars": 64228,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         },
         {
           "url": "https://www.housingauthority.gov.hk/mini-site/hos2025/common/pdf/status/status-wui-hei-a.pdf",
@@ -106,7 +106,7 @@
           "pages": 1,
           "bytes": 84285,
           "text_chars": 2761,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         },
         {
           "url": "https://www.housingauthority.gov.hk/mini-site/hos2025/common/pdf/status/status-wui-hei-a-text.pdf",
@@ -119,7 +119,7 @@
           "pages": 24,
           "bytes": 74999,
           "text_chars": 11842,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         },
         {
           "url": "https://www.housingauthority.gov.hk/mini-site/hos2025/common/pdf/status/status-wui-hei-b.pdf",
@@ -132,7 +132,7 @@
           "pages": 2,
           "bytes": 90057,
           "text_chars": 3963,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         },
         {
           "url": "https://www.housingauthority.gov.hk/mini-site/hos2025/common/pdf/status/status-wui-hei-b-text.pdf",
@@ -145,7 +145,7 @@
           "pages": 28,
           "bytes": 77851,
           "text_chars": 13352,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         }
       ],
       "errors": [],
@@ -169,7 +169,7 @@
           "pages": 89,
           "bytes": 2066440,
           "text_chars": 86713,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         },
         {
           "url": "https://www.housingauthority.gov.hk/mini-site/hos2025/common/pdf/status/status-ying-fai-a.pdf",
@@ -182,7 +182,7 @@
           "pages": 3,
           "bytes": 107065,
           "text_chars": 6755,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         },
         {
           "url": "https://www.housingauthority.gov.hk/mini-site/hos2025/common/pdf/status/status-ying-fai-a-text.pdf",
@@ -195,7 +195,7 @@
           "pages": 44,
           "bytes": 92188,
           "text_chars": 22084,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         },
         {
           "url": "https://www.housingauthority.gov.hk/mini-site/hos2025/common/pdf/status/status-ying-fai-b.pdf",
@@ -208,7 +208,7 @@
           "pages": 2,
           "bytes": 102250,
           "text_chars": 5548,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         },
         {
           "url": "https://www.housingauthority.gov.hk/mini-site/hos2025/common/pdf/status/status-ying-fai-b-text.pdf",
@@ -221,7 +221,7 @@
           "pages": 42,
           "bytes": 90382,
           "text_chars": 21094,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         }
       ],
       "errors": [],
@@ -245,7 +245,7 @@
           "pages": 110,
           "bytes": 2536900,
           "text_chars": 107985,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         },
         {
           "url": "https://www.housingauthority.gov.hk/mini-site/hos2025/common/pdf/status/status-long-fung-a.pdf",
@@ -258,7 +258,7 @@
           "pages": 3,
           "bytes": 87647,
           "text_chars": 5038,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         },
         {
           "url": "https://www.housingauthority.gov.hk/mini-site/hos2025/common/pdf/status/status-long-fung-a-text.pdf",
@@ -271,7 +271,7 @@
           "pages": 26,
           "bytes": 74358,
           "text_chars": 12740,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         },
         {
           "url": "https://www.housingauthority.gov.hk/mini-site/hos2025/common/pdf/status/status-long-fung-b.pdf",
@@ -284,7 +284,7 @@
           "pages": 3,
           "bytes": 93683,
           "text_chars": 5237,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         },
         {
           "url": "https://www.housingauthority.gov.hk/mini-site/hos2025/common/pdf/status/status-long-fung-b-text.pdf",
@@ -297,7 +297,7 @@
           "pages": 32,
           "bytes": 79182,
           "text_chars": 15496,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         },
         {
           "url": "https://www.housingauthority.gov.hk/mini-site/hos2025/common/pdf/status/status-long-fung-c.pdf",
@@ -310,7 +310,7 @@
           "pages": 3,
           "bytes": 85155,
           "text_chars": 4422,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         },
         {
           "url": "https://www.housingauthority.gov.hk/mini-site/hos2025/common/pdf/status/status-long-fung-c-text.pdf",
@@ -323,7 +323,7 @@
           "pages": 22,
           "bytes": 70545,
           "text_chars": 10556,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         },
         {
           "url": "https://www.housingauthority.gov.hk/mini-site/hos2025/common/pdf/status/status-long-fung-d.pdf",
@@ -336,7 +336,7 @@
           "pages": 3,
           "bytes": 91158,
           "text_chars": 5048,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         },
         {
           "url": "https://www.housingauthority.gov.hk/mini-site/hos2025/common/pdf/status/status-long-fung-d-text.pdf",
@@ -349,7 +349,7 @@
           "pages": 30,
           "bytes": 77115,
           "text_chars": 14284,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         }
       ],
       "errors": [],
@@ -373,7 +373,7 @@
           "pages": 108,
           "bytes": 2489339,
           "text_chars": 104742,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         },
         {
           "url": "https://www.housingauthority.gov.hk/mini-site/hos2025/common/pdf/status/status-yu-fung-a.pdf",
@@ -386,7 +386,7 @@
           "pages": 1,
           "bytes": 70789,
           "text_chars": 1612,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         },
         {
           "url": "https://www.housingauthority.gov.hk/mini-site/hos2025/common/pdf/status/status-yu-fung-a-text.pdf",
@@ -399,7 +399,7 @@
           "pages": 10,
           "bytes": 62770,
           "text_chars": 4985,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         },
         {
           "url": "https://www.housingauthority.gov.hk/mini-site/hos2025/common/pdf/status/status-yu-fung-b.pdf",
@@ -412,7 +412,7 @@
           "pages": 3,
           "bytes": 99363,
           "text_chars": 5876,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         },
         {
           "url": "https://www.housingauthority.gov.hk/mini-site/hos2025/common/pdf/status/status-yu-fung-b-text.pdf",
@@ -425,7 +425,7 @@
           "pages": 36,
           "bytes": 85564,
           "text_chars": 17844,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         },
         {
           "url": "https://www.housingauthority.gov.hk/mini-site/hos2025/common/pdf/status/status-yu-fung-c.pdf",
@@ -438,7 +438,7 @@
           "pages": 3,
           "bytes": 102142,
           "text_chars": 6168,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         },
         {
           "url": "https://www.housingauthority.gov.hk/mini-site/hos2025/common/pdf/status/status-yu-fung-c-text.pdf",
@@ -451,7 +451,7 @@
           "pages": 40,
           "bytes": 88765,
           "text_chars": 19544,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         },
         {
           "url": "https://www.housingauthority.gov.hk/mini-site/hos2025/common/pdf/status/status-yu-fung-d.pdf",
@@ -464,7 +464,7 @@
           "pages": 2,
           "bytes": 90470,
           "text_chars": 4435,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         },
         {
           "url": "https://www.housingauthority.gov.hk/mini-site/hos2025/common/pdf/status/status-yu-fung-d-text.pdf",
@@ -477,7 +477,7 @@
           "pages": 32,
           "bytes": 81058,
           "text_chars": 15329,
-          "checked_at": "2026-12-07T19:17:58+08:00"
+          "checked_at": "2026-12-07T19:43:21+08:00"
         }
       ],
       "errors": [],
