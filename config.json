@@ -3,27 +3,27 @@
     {
       "name": "啟陽苑",
       "key": "KaiYeung",
-      "url": "https://www.housingauthority.gov.hk/hos/2025/KaiYeung"
+      "url": "https://hos.housingauthority.gov.hk/mini-site/hos2025/tc/kai-yeung.html"
     },
     {
       "name": "匯熙苑",
       "key": "WuiHei",
-      "url": "https://www.housingauthority.gov.hk/hos/2025/WuiHei"
+      "url": "https://hos.housingauthority.gov.hk/mini-site/hos2025/tc/wui-hei.html"
     },
     {
       "name": "影輝苑",
       "key": "YingFai",
-      "url": "https://www.housingauthority.gov.hk/hos/2025/YingFai"
+      "url": "https://hos.housingauthority.gov.hk/mini-site/hos2025/tc/ying-fai.html"
     },
     {
       "name": "朗風苑",
       "key": "LongFung",
-      "url": "https://www.housingauthority.gov.hk/hos/2025/LongFung"
+      "url": "https://hos.housingauthority.gov.hk/mini-site/hos2025/tc/long-fung.html"
     },
     {
       "name": "裕豐苑",
       "key": "YuFung",
-      "url": "https://www.housingauthority.gov.hk/hos/2025/YuFung"
+      "url": "https://hos.housingauthority.gov.hk/mini-site/hos2025/tc/yu-fung.html"
     }
   ],
   "source_page": "https://hos.housingauthority.gov.hk/mini-site/hos2025/tc/flat-selection.html",
