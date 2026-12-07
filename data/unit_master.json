@@ -1,58 +1,3117 @@
 {
   "schema_version": 1,
-  "data_status": "partial",
+  "data_status": "area_extracted_partial",
   "projects": [
     {
-      "name": "啟陽苑",
+      "name": "匯熙苑",
       "blocks": {
-        "B": {
-          "floor_min": 1,
-          "floor_max": 40,
+        "A": {
           "units": {
-            "03": {"area_sqft": 384},
-            "04": {"area_sqft": 478},
-            "05": {"area_sqft": 383},
-            "06": {"area_sqft": 298},
-            "07": {"area_sqft": 298},
-            "08": {"area_sqft": 390},
-            "09": {"area_sqft": 384},
-            "10": {"area_sqft": 464},
-            "11": {"area_sqft": 464},
-            "12": {"area_sqft": 384},
-            "14": {"area_sqft": 287},
-            "15": {"area_sqft": 287},
-            "17": {"area_sqft": 393},
-            "18": {"area_sqft": 284},
-            "19": {"area_sqft": 283},
-            "20": {"area_sqft": 283},
-            "21": {"area_sqft": 284},
-            "22": {"area_sqft": 393},
-            "23": {"area_sqft": 469},
-            "24": {"area_sqft": 384},
-            "25": {"area_sqft": 391},
-            "26": {"area_sqft": 287},
-            "27": {"area_sqft": 281},
-            "28": {"area_sqft": 375},
-            "29": {"area_sqft": 384}
+            "01": {
+              "source_pages": [
+                36
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "04": {
+              "source_pages": [
+                36
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "11": {
+              "source_pages": [
+                36
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "14": {
+              "source_pages": [
+                36
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "15": {
+              "source_pages": [
+                36
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "22": {
+              "source_pages": [
+                36
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "28": {
+              "source_pages": [
+                36
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "29": {
+              "source_pages": [
+                36
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "30": {
+              "source_pages": [
+                36
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "02": {
+              "source_pages": [
+                36
+              ],
+              "area_sqft": 443,
+              "area_options_sqft": [
+                443
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "13": {
+              "source_pages": [
+                36
+              ],
+              "area_sqft": 443,
+              "area_options_sqft": [
+                443
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "03": {
+              "source_pages": [
+                36
+              ],
+              "area_sqft": 381,
+              "area_options_sqft": [
+                381
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "12": {
+              "source_pages": [
+                36
+              ],
+              "area_sqft": 381,
+              "area_options_sqft": [
+                381
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "05": {
+              "source_pages": [
+                36
+              ],
+              "area_sqft": 291,
+              "area_options_sqft": [
+                291
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "10": {
+              "source_pages": [
+                36
+              ],
+              "area_sqft": 291,
+              "area_options_sqft": [
+                291
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "18": {
+              "source_pages": [
+                36
+              ],
+              "area_sqft": 291,
+              "area_options_sqft": [
+                291
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "06": {
+              "source_pages": [
+                36
+              ],
+              "area_sqft": 281,
+              "area_options_sqft": [
+                281
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "09": {
+              "source_pages": [
+                36
+              ],
+              "area_sqft": 281,
+              "area_options_sqft": [
+                281
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "17": {
+              "source_pages": [
+                36
+              ],
+              "area_sqft": 281,
+              "area_options_sqft": [
+                281
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "07": {
+              "source_pages": [
+                36
+              ],
+              "area_sqft": 285,
+              "area_options_sqft": [
+                285
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "08": {
+              "source_pages": [
+                36
+              ],
+              "area_sqft": 285,
+              "area_options_sqft": [
+                285
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "16": {
+              "source_pages": [
+                36
+              ],
+              "area_sqft": 375,
+              "area_options_sqft": [
+                375
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "19": {
+              "source_pages": [
+                37
+              ],
+              "area_sqft": 293,
+              "area_options_sqft": [
+                293
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "20": {
+              "source_pages": [
+                37
+              ],
+              "area_sqft": 296,
+              "area_options_sqft": [
+                296
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "21": {
+              "source_pages": [
+                37
+              ],
+              "area_sqft": 382,
+              "area_options_sqft": [
+                382
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "23": {
+              "source_pages": [
+                37
+              ],
+              "area_sqft": 448,
+              "area_options_sqft": [
+                448
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "24": {
+              "source_pages": [
+                37
+              ],
+              "area_sqft": 380,
+              "area_options_sqft": [
+                380
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "25": {
+              "source_pages": [
+                37
+              ],
+              "area_sqft": 380,
+              "area_options_sqft": [
+                380
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "26": {
+              "source_pages": [
+                37
+              ],
+              "area_sqft": 389,
+              "area_options_sqft": [
+                389
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "27": {
+              "source_pages": [
+                37
+              ],
+              "area_sqft": 447,
+              "area_options_sqft": [
+                447
+              ],
+              "layout": null,
+              "direction": null
+            }
+          }
+        },
+        "B": {
+          "units": {
+            "01": {
+              "source_pages": [
+                38
+              ],
+              "area_sqft": 292,
+              "area_options_sqft": [
+                292
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "02": {
+              "source_pages": [
+                38
+              ],
+              "area_sqft": 449,
+              "area_options_sqft": [
+                449
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "03": {
+              "source_pages": [
+                38
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "04": {
+              "source_pages": [
+                38
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "05": {
+              "source_pages": [
+                38
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "11": {
+              "source_pages": [
+                38
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "14": {
+              "source_pages": [
+                38
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "20": {
+              "source_pages": [
+                38
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "21": {
+              "source_pages": [
+                38
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "32": {
+              "source_pages": [
+                38
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "33": {
+              "source_pages": [
+                38
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "34": {
+              "source_pages": [
+                38
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "06": {
+              "source_pages": [
+                38
+              ],
+              "area_sqft": 443,
+              "area_options_sqft": [
+                443
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "23": {
+              "source_pages": [
+                38
+              ],
+              "area_sqft": 443,
+              "area_options_sqft": [
+                443
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "27": {
+              "source_pages": [
+                38
+              ],
+              "area_sqft": 443,
+              "area_options_sqft": [
+                443
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "07": {
+              "source_pages": [
+                38
+              ],
+              "area_sqft": 287,
+              "area_options_sqft": [
+                287
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "08": {
+              "source_pages": [
+                38
+              ],
+              "area_sqft": 291,
+              "area_options_sqft": [
+                291
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "09": {
+              "source_pages": [
+                38
+              ],
+              "area_sqft": 291,
+              "area_options_sqft": [
+                291
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "10": {
+              "source_pages": [
+                38
+              ],
+              "area_sqft": 291,
+              "area_options_sqft": [
+                291
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "12": {
+              "source_pages": [
+                38
+              ],
+              "area_sqft": 375,
+              "area_options_sqft": [
+                375
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "13": {
+              "source_pages": [
+                38
+              ],
+              "area_sqft": 375,
+              "area_options_sqft": [
+                375
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "28": {
+              "source_pages": [
+                38
+              ],
+              "area_sqft": 375,
+              "area_options_sqft": [
+                375
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "31": {
+              "source_pages": [
+                38
+              ],
+              "area_sqft": 375,
+              "area_options_sqft": [
+                375
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "15": {
+              "source_pages": [
+                39
+              ],
+              "area_sqft": 379,
+              "area_options_sqft": [
+                379
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "16": {
+              "source_pages": [
+                39
+              ],
+              "area_sqft": 379,
+              "area_options_sqft": [
+                379
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "17": {
+              "source_pages": [
+                39
+              ],
+              "area_sqft": 285,
+              "area_options_sqft": [
+                285
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "18": {
+              "source_pages": [
+                39
+              ],
+              "area_sqft": 281,
+              "area_options_sqft": [
+                281
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "19": {
+              "source_pages": [
+                39
+              ],
+              "area_sqft": 385,
+              "area_options_sqft": [
+                385
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "24": {
+              "source_pages": [
+                39
+              ],
+              "area_sqft": 385,
+              "area_options_sqft": [
+                385
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "22": {
+              "source_pages": [
+                39
+              ],
+              "area_sqft": 448,
+              "area_options_sqft": [
+                448
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "25": {
+              "source_pages": [
+                39
+              ],
+              "area_sqft": 448,
+              "area_options_sqft": [
+                448
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "26": {
+              "source_pages": [
+                39
+              ],
+              "area_sqft": 381,
+              "area_options_sqft": [
+                381
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "29": {
+              "source_pages": [
+                39
+              ],
+              "area_sqft": 286,
+              "area_options_sqft": [
+                286
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "30": {
+              "source_pages": [
+                39
+              ],
+              "area_sqft": 286,
+              "area_options_sqft": [
+                286
+              ],
+              "layout": null,
+              "direction": null
+            }
           }
         }
-      }
-    },
-    {
-      "name": "匯熙苑",
-      "blocks": {}
+      },
+      "source": "Sales-Brochure-WuiHei.pdf"
     },
     {
       "name": "影輝苑",
-      "blocks": {}
+      "blocks": {
+        "A": {
+          "units": {
+            "01": {
+              "source_pages": [
+                32
+              ],
+              "area_sqft": 382,
+              "area_options_sqft": [
+                382
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "04": {
+              "source_pages": [
+                32
+              ],
+              "area_sqft": 382,
+              "area_options_sqft": [
+                382
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "02": {
+              "source_pages": [
+                32
+              ],
+              "area_sqft": 560,
+              "area_options_sqft": [
+                560
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "03": {
+              "source_pages": [
+                32
+              ],
+              "area_sqft": 560,
+              "area_options_sqft": [
+                560
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "05": {
+              "source_pages": [
+                32
+              ],
+              "area_sqft": 287,
+              "area_options_sqft": [
+                287
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "06": {
+              "source_pages": [
+                32
+              ],
+              "area_sqft": 287,
+              "area_options_sqft": [
+                287
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "17": {
+              "source_pages": [
+                32
+              ],
+              "area_sqft": 287,
+              "area_options_sqft": [
+                287
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "18": {
+              "source_pages": [
+                32
+              ],
+              "area_sqft": 287,
+              "area_options_sqft": [
+                287
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "07": {
+              "source_pages": [
+                32
+              ],
+              "area_sqft": 447,
+              "area_options_sqft": [
+                447
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "08": {
+              "source_pages": [
+                32
+              ],
+              "area_sqft": 447,
+              "area_options_sqft": [
+                447
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "09": {
+              "source_pages": [
+                32
+              ],
+              "area_sqft": 447,
+              "area_options_sqft": [
+                447
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "22": {
+              "source_pages": [
+                32
+              ],
+              "area_sqft": 447,
+              "area_options_sqft": [
+                447
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "10": {
+              "source_pages": [
+                32
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "19": {
+              "source_pages": [
+                32
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "20": {
+              "source_pages": [
+                32
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "21": {
+              "source_pages": [
+                32
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "11": {
+              "source_pages": [
+                32
+              ],
+              "area_sqft": 385,
+              "area_options_sqft": [
+                385
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "16": {
+              "source_pages": [
+                32
+              ],
+              "area_sqft": 385,
+              "area_options_sqft": [
+                385
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "12": {
+              "source_pages": [
+                33
+              ],
+              "area_sqft": 283,
+              "area_options_sqft": [
+                283
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "15": {
+              "source_pages": [
+                33
+              ],
+              "area_sqft": 283,
+              "area_options_sqft": [
+                283
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "13": {
+              "source_pages": [
+                33
+              ],
+              "area_sqft": 381,
+              "area_options_sqft": [
+                381
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "14": {
+              "source_pages": [
+                33
+              ],
+              "area_sqft": 381,
+              "area_options_sqft": [
+                381
+              ],
+              "layout": null,
+              "direction": null
+            }
+          }
+        },
+        "B": {
+          "units": {
+            "01": {
+              "source_pages": [
+                34
+              ],
+              "area_sqft": 448,
+              "area_options_sqft": [
+                448
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "02": {
+              "source_pages": [
+                34
+              ],
+              "area_sqft": 283,
+              "area_options_sqft": [
+                283
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "05": {
+              "source_pages": [
+                34
+              ],
+              "area_sqft": 283,
+              "area_options_sqft": [
+                283
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "03": {
+              "source_pages": [
+                34
+              ],
+              "area_sqft": 381,
+              "area_options_sqft": [
+                381
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "04": {
+              "source_pages": [
+                34
+              ],
+              "area_sqft": 381,
+              "area_options_sqft": [
+                381
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "06": {
+              "source_pages": [
+                34
+              ],
+              "area_sqft": 385,
+              "area_options_sqft": [
+                385
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "18": {
+              "source_pages": [
+                34
+              ],
+              "area_sqft": 385,
+              "area_options_sqft": [
+                385
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "07": {
+              "source_pages": [
+                34
+              ],
+              "area_sqft": 287,
+              "area_options_sqft": [
+                287
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "08": {
+              "source_pages": [
+                34
+              ],
+              "area_sqft": 287,
+              "area_options_sqft": [
+                287
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "19": {
+              "source_pages": [
+                34
+              ],
+              "area_sqft": 287,
+              "area_options_sqft": [
+                287
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "20": {
+              "source_pages": [
+                34
+              ],
+              "area_sqft": 287,
+              "area_options_sqft": [
+                287
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "09": {
+              "source_pages": [
+                34
+              ],
+              "area_sqft": 549,
+              "area_options_sqft": [
+                549
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "10": {
+              "source_pages": [
+                35
+              ],
+              "area_sqft": 550,
+              "area_options_sqft": [
+                550
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "11": {
+              "source_pages": [
+                35
+              ],
+              "area_sqft": 391,
+              "area_options_sqft": [
+                391
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "13": {
+              "source_pages": [
+                35
+              ],
+              "area_sqft": 391,
+              "area_options_sqft": [
+                391
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "21": {
+              "source_pages": [
+                35
+              ],
+              "area_sqft": 391,
+              "area_options_sqft": [
+                391
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "22": {
+              "source_pages": [
+                35
+              ],
+              "area_sqft": 391,
+              "area_options_sqft": [
+                391
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "12": {
+              "source_pages": [
+                35
+              ],
+              "area_sqft": 292,
+              "area_options_sqft": [
+                292
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "14": {
+              "source_pages": [
+                35
+              ],
+              "area_sqft": 401,
+              "area_options_sqft": [
+                401
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "15": {
+              "source_pages": [
+                35
+              ],
+              "area_sqft": 463,
+              "area_options_sqft": [
+                463
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "16": {
+              "source_pages": [
+                35
+              ],
+              "area_sqft": 377,
+              "area_options_sqft": [
+                377
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "17": {
+              "source_pages": [
+                35
+              ],
+              "area_sqft": 285,
+              "area_options_sqft": [
+                285
+              ],
+              "layout": null,
+              "direction": null
+            }
+          }
+        }
+      },
+      "source": "Sales-Brochure-YingFai.pdf"
     },
     {
       "name": "朗風苑",
-      "blocks": {}
+      "blocks": {
+        "A": {
+          "units": {
+            "01": {
+              "source_pages": [
+                46
+              ],
+              "area_sqft": 392,
+              "area_options_sqft": [
+                392
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "06": {
+              "source_pages": [
+                46
+              ],
+              "area_sqft": 392,
+              "area_options_sqft": [
+                392
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "12": {
+              "source_pages": [
+                46
+              ],
+              "area_sqft": 392,
+              "area_options_sqft": [
+                392
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "02": {
+              "source_pages": [
+                46
+              ],
+              "area_sqft": 388,
+              "area_options_sqft": [
+                388
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "07": {
+              "source_pages": [
+                46
+              ],
+              "area_sqft": 388,
+              "area_options_sqft": [
+                388
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "08": {
+              "source_pages": [
+                46
+              ],
+              "area_sqft": 388,
+              "area_options_sqft": [
+                388
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "11": {
+              "source_pages": [
+                46
+              ],
+              "area_sqft": 388,
+              "area_options_sqft": [
+                388
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "03": {
+              "source_pages": [
+                46
+              ],
+              "area_sqft": 496,
+              "area_options_sqft": [
+                496
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "04": {
+              "source_pages": [
+                46
+              ],
+              "area_sqft": 496,
+              "area_options_sqft": [
+                496
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "05": {
+              "source_pages": [
+                46
+              ],
+              "area_sqft": 496,
+              "area_options_sqft": [
+                496
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "09": {
+              "source_pages": [
+                46
+              ],
+              "area_sqft": 294,
+              "area_options_sqft": [
+                294
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "10": {
+              "source_pages": [
+                46
+              ],
+              "area_sqft": 400,
+              "area_options_sqft": [
+                400
+              ],
+              "layout": null,
+              "direction": null
+            }
+          }
+        },
+        "B": {
+          "units": {
+            "01": {
+              "source_pages": [
+                47
+              ],
+              "area_sqft": 396,
+              "area_options_sqft": [
+                396
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "02": {
+              "source_pages": [
+                47
+              ],
+              "area_sqft": 400,
+              "area_options_sqft": [
+                400
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "11": {
+              "source_pages": [
+                47
+              ],
+              "area_sqft": 400,
+              "area_options_sqft": [
+                400
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "05": {
+              "source_pages": [
+                47
+              ],
+              "area_sqft": 492,
+              "area_options_sqft": [
+                492
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "12": {
+              "source_pages": [
+                47
+              ],
+              "area_sqft": 492,
+              "area_options_sqft": [
+                492
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "06": {
+              "source_pages": [
+                47
+              ],
+              "area_sqft": 398,
+              "area_options_sqft": [
+                398
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "13": {
+              "source_pages": [
+                47
+              ],
+              "area_sqft": 494,
+              "area_options_sqft": [
+                494
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "14": {
+              "source_pages": [
+                47
+              ],
+              "area_sqft": 496,
+              "area_options_sqft": [
+                496
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "15": {
+              "source_pages": [
+                47
+              ],
+              "area_sqft": 496,
+              "area_options_sqft": [
+                496
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "16": {
+              "source_pages": [
+                47
+              ],
+              "area_sqft": 392,
+              "area_options_sqft": [
+                392
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "03": {
+              "source_pages": [
+                48
+              ],
+              "area_sqft": 400,
+              "area_options_sqft": [
+                400
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "04": {
+              "source_pages": [
+                48
+              ],
+              "area_sqft": 396,
+              "area_options_sqft": [
+                396
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "07": {
+              "source_pages": [
+                48
+              ],
+              "area_sqft": null,
+              "area_options_sqft": [
+                401,
+                406
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "08": {
+              "source_pages": [
+                48
+              ],
+              "area_sqft": 507,
+              "area_options_sqft": [
+                507
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "09": {
+              "source_pages": [
+                48
+              ],
+              "area_sqft": 507,
+              "area_options_sqft": [
+                507
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "10": {
+              "source_pages": [
+                48
+              ],
+              "area_sqft": null,
+              "area_options_sqft": [
+                396,
+                399
+              ],
+              "layout": null,
+              "direction": null
+            }
+          }
+        },
+        "C": {
+          "units": {
+            "01": {
+              "source_pages": [
+                49
+              ],
+              "area_sqft": 494,
+              "area_options_sqft": [
+                494
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "02": {
+              "source_pages": [
+                49
+              ],
+              "area_sqft": 400,
+              "area_options_sqft": [
+                400
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "06": {
+              "source_pages": [
+                49
+              ],
+              "area_sqft": 400,
+              "area_options_sqft": [
+                400
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "07": {
+              "source_pages": [
+                49
+              ],
+              "area_sqft": 496,
+              "area_options_sqft": [
+                496
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "08": {
+              "source_pages": [
+                49
+              ],
+              "area_sqft": 496,
+              "area_options_sqft": [
+                496
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "09": {
+              "source_pages": [
+                49
+              ],
+              "area_sqft": 501,
+              "area_options_sqft": [
+                501
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "10": {
+              "source_pages": [
+                49
+              ],
+              "area_sqft": 501,
+              "area_options_sqft": [
+                501
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "11": {
+              "source_pages": [
+                49
+              ],
+              "area_sqft": 396,
+              "area_options_sqft": [
+                396
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "03": {
+              "source_pages": [
+                49
+              ],
+              "area_sqft": 400,
+              "area_options_sqft": [
+                400
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "04": {
+              "source_pages": [
+                49
+              ],
+              "area_sqft": 494,
+              "area_options_sqft": [
+                494
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "05": {
+              "source_pages": [
+                49
+              ],
+              "area_sqft": 407,
+              "area_options_sqft": [
+                407
+              ],
+              "layout": null,
+              "direction": null
+            }
+          }
+        },
+        "D": {
+          "units": {
+            "01": {
+              "source_pages": [
+                50
+              ],
+              "area_sqft": 396,
+              "area_options_sqft": [
+                396
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "04": {
+              "source_pages": [
+                50
+              ],
+              "area_sqft": 396,
+              "area_options_sqft": [
+                396
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "02": {
+              "source_pages": [
+                50
+              ],
+              "area_sqft": 496,
+              "area_options_sqft": [
+                496
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "03": {
+              "source_pages": [
+                50
+              ],
+              "area_sqft": 496,
+              "area_options_sqft": [
+                496
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "05": {
+              "source_pages": [
+                50
+              ],
+              "area_sqft": 394,
+              "area_options_sqft": [
+                394
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "08": {
+              "source_pages": [
+                50
+              ],
+              "area_sqft": 394,
+              "area_options_sqft": [
+                394
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "09": {
+              "source_pages": [
+                50
+              ],
+              "area_sqft": 390,
+              "area_options_sqft": [
+                390
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "10": {
+              "source_pages": [
+                50
+              ],
+              "area_sqft": 497,
+              "area_options_sqft": [
+                497
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "13": {
+              "source_pages": [
+                50
+              ],
+              "area_sqft": 404,
+              "area_options_sqft": [
+                404
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "14": {
+              "source_pages": [
+                50
+              ],
+              "area_sqft": 395,
+              "area_options_sqft": [
+                395
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "06": {
+              "source_pages": [
+                51
+              ],
+              "area_sqft": null,
+              "area_options_sqft": [
+                390,
+                394
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "07": {
+              "source_pages": [
+                51
+              ],
+              "area_sqft": 404,
+              "area_options_sqft": [
+                404
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "11": {
+              "source_pages": [
+                51
+              ],
+              "area_sqft": null,
+              "area_options_sqft": [
+                499,
+                504
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "12": {
+              "source_pages": [
+                51
+              ],
+              "area_sqft": 404,
+              "area_options_sqft": [
+                404
+              ],
+              "layout": null,
+              "direction": null
+            }
+          }
+        }
+      },
+      "source": "Sales-Brochure-LongFung.pdf"
+    },
+    {
+      "name": "啟陽苑",
+      "blocks": {
+        "A": {
+          "units": {
+            "01": {
+              "source_pages": [
+                40
+              ],
+              "area_sqft": 482,
+              "area_options_sqft": [
+                482
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "02": {
+              "source_pages": [
+                40
+              ],
+              "area_sqft": 468,
+              "area_options_sqft": [
+                468
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "03": {
+              "source_pages": [
+                40
+              ],
+              "area_sqft": 488,
+              "area_options_sqft": [
+                488
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "04": {
+              "source_pages": [
+                40
+              ],
+              "area_sqft": 381,
+              "area_options_sqft": [
+                381
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "17": {
+              "source_pages": [
+                40
+              ],
+              "area_sqft": 381,
+              "area_options_sqft": [
+                381
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "05": {
+              "source_pages": [
+                40
+              ],
+              "area_sqft": 283,
+              "area_options_sqft": [
+                283
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "06": {
+              "source_pages": [
+                40
+              ],
+              "area_sqft": 287,
+              "area_options_sqft": [
+                287
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "09": {
+              "source_pages": [
+                40
+              ],
+              "area_sqft": 287,
+              "area_options_sqft": [
+                287
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "07": {
+              "source_pages": [
+                40
+              ],
+              "area_sqft": 282,
+              "area_options_sqft": [
+                282
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "08": {
+              "source_pages": [
+                40
+              ],
+              "area_sqft": 282,
+              "area_options_sqft": [
+                282
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "10": {
+              "source_pages": [
+                41
+              ],
+              "area_sqft": 391,
+              "area_options_sqft": [
+                391
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "11": {
+              "source_pages": [
+                41
+              ],
+              "area_sqft": 490,
+              "area_options_sqft": [
+                490
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "12": {
+              "source_pages": [
+                41
+              ],
+              "area_sqft": 295,
+              "area_options_sqft": [
+                295
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "13": {
+              "source_pages": [
+                41
+              ],
+              "area_sqft": 295,
+              "area_options_sqft": [
+                295
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "14": {
+              "source_pages": [
+                41
+              ],
+              "area_sqft": 377,
+              "area_options_sqft": [
+                377
+              ],
+              "layout": null,
+              "direction": null
+            }
+          }
+        },
+        "B": {
+          "units": {
+            "15": {
+              "source_pages": [
+                41,
+                42
+              ],
+              "area_sqft": null,
+              "area_options_sqft": [
+                287,
+                375
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "16": {
+              "source_pages": [
+                41
+              ],
+              "area_sqft": null,
+              "area_options_sqft": [
+                375,
+                385
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "01": {
+              "source_pages": [
+                41
+              ],
+              "area_sqft": 385,
+              "area_options_sqft": [
+                385
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "13": {
+              "source_pages": [
+                41
+              ],
+              "area_sqft": 385,
+              "area_options_sqft": [
+                385
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "02": {
+              "source_pages": [
+                41
+              ],
+              "area_sqft": 468,
+              "area_options_sqft": [
+                468
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "03": {
+              "source_pages": [
+                42
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "09": {
+              "source_pages": [
+                42
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "12": {
+              "source_pages": [
+                42
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "24": {
+              "source_pages": [
+                42
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "29": {
+              "source_pages": [
+                42
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "04": {
+              "source_pages": [
+                42
+              ],
+              "area_sqft": 478,
+              "area_options_sqft": [
+                478
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "05": {
+              "source_pages": [
+                42
+              ],
+              "area_sqft": 383,
+              "area_options_sqft": [
+                383
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "06": {
+              "source_pages": [
+                42
+              ],
+              "area_sqft": 298,
+              "area_options_sqft": [
+                298
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "07": {
+              "source_pages": [
+                42
+              ],
+              "area_sqft": 298,
+              "area_options_sqft": [
+                298
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "08": {
+              "source_pages": [
+                42
+              ],
+              "area_sqft": 390,
+              "area_options_sqft": [
+                390
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "10": {
+              "source_pages": [
+                42
+              ],
+              "area_sqft": 464,
+              "area_options_sqft": [
+                464
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "11": {
+              "source_pages": [
+                42
+              ],
+              "area_sqft": 464,
+              "area_options_sqft": [
+                464
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "14": {
+              "source_pages": [
+                42
+              ],
+              "area_sqft": 287,
+              "area_options_sqft": [
+                287
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "26": {
+              "source_pages": [
+                42
+              ],
+              "area_sqft": 287,
+              "area_options_sqft": [
+                287
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "17": {
+              "source_pages": [
+                43
+              ],
+              "area_sqft": 393,
+              "area_options_sqft": [
+                393
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "22": {
+              "source_pages": [
+                43
+              ],
+              "area_sqft": 393,
+              "area_options_sqft": [
+                393
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "18": {
+              "source_pages": [
+                43
+              ],
+              "area_sqft": 284,
+              "area_options_sqft": [
+                284
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "21": {
+              "source_pages": [
+                43
+              ],
+              "area_sqft": 284,
+              "area_options_sqft": [
+                284
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "19": {
+              "source_pages": [
+                43
+              ],
+              "area_sqft": 283,
+              "area_options_sqft": [
+                283
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "20": {
+              "source_pages": [
+                43
+              ],
+              "area_sqft": 283,
+              "area_options_sqft": [
+                283
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "23": {
+              "source_pages": [
+                43
+              ],
+              "area_sqft": 469,
+              "area_options_sqft": [
+                469
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "25": {
+              "source_pages": [
+                43
+              ],
+              "area_sqft": 391,
+              "area_options_sqft": [
+                391
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "27": {
+              "source_pages": [
+                43
+              ],
+              "area_sqft": 281,
+              "area_options_sqft": [
+                281
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "28": {
+              "source_pages": [
+                43
+              ],
+              "area_sqft": 375,
+              "area_options_sqft": [
+                375
+              ],
+              "layout": null,
+              "direction": null
+            }
+          }
+        }
+      },
+      "source": "Sales-Brochure-KaiYeung.pdf"
     },
     {
       "name": "裕豐苑",
-      "blocks": {}
+      "blocks": {
+        "A": {
+          "units": {
+            "01": {
+              "source_pages": [
+                74
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "06": {
+              "source_pages": [
+                74
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "07": {
+              "source_pages": [
+                74
+              ],
+              "area_sqft": 384,
+              "area_options_sqft": [
+                384
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "02": {
+              "source_pages": [
+                74
+              ],
+              "area_sqft": 381,
+              "area_options_sqft": [
+                381
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "03": {
+              "source_pages": [
+                74
+              ],
+              "area_sqft": 459,
+              "area_options_sqft": [
+                459
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "04": {
+              "source_pages": [
+                74
+              ],
+              "area_sqft": 479,
+              "area_options_sqft": [
+                479
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "05": {
+              "source_pages": [
+                74
+              ],
+              "area_sqft": 479,
+              "area_options_sqft": [
+                479
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "08": {
+              "source_pages": [
+                74
+              ],
+              "area_sqft": 494,
+              "area_options_sqft": [
+                494
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "09": {
+              "source_pages": [
+                74,
+                75
+              ],
+              "area_sqft": null,
+              "area_options_sqft": [
+                392,
+                395
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "10": {
+              "source_pages": [
+                74,
+                75
+              ],
+              "area_sqft": null,
+              "area_options_sqft": [
+                386,
+                389
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "11": {
+              "source_pages": [
+                75
+              ],
+              "area_sqft": null,
+              "area_options_sqft": [
+                481,
+                485
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "12": {
+              "source_pages": [
+                75
+              ],
+              "area_sqft": 391,
+              "area_options_sqft": [
+                391
+              ],
+              "layout": null,
+              "direction": null
+            }
+          }
+        },
+        "B": {
+          "units": {
+            "01": {
+              "source_pages": [
+                76
+              ],
+              "area_sqft": 385,
+              "area_options_sqft": [
+                385
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "02": {
+              "source_pages": [
+                76
+              ],
+              "area_sqft": 282,
+              "area_options_sqft": [
+                282
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "09": {
+              "source_pages": [
+                76
+              ],
+              "area_sqft": 282,
+              "area_options_sqft": [
+                282
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "03": {
+              "source_pages": [
+                76
+              ],
+              "area_sqft": 376,
+              "area_options_sqft": [
+                376
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "08": {
+              "source_pages": [
+                76
+              ],
+              "area_sqft": 376,
+              "area_options_sqft": [
+                376
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "04": {
+              "source_pages": [
+                76
+              ],
+              "area_sqft": 489,
+              "area_options_sqft": [
+                489
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "05": {
+              "source_pages": [
+                76
+              ],
+              "area_sqft": 484,
+              "area_options_sqft": [
+                484
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "06": {
+              "source_pages": [
+                76
+              ],
+              "area_sqft": 484,
+              "area_options_sqft": [
+                484
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "07": {
+              "source_pages": [
+                76
+              ],
+              "area_sqft": 391,
+              "area_options_sqft": [
+                391
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "10": {
+              "source_pages": [
+                76
+              ],
+              "area_sqft": 386,
+              "area_options_sqft": [
+                386
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "11": {
+              "source_pages": [
+                77
+              ],
+              "area_sqft": 492,
+              "area_options_sqft": [
+                492
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "12": {
+              "source_pages": [
+                77
+              ],
+              "area_sqft": null,
+              "area_options_sqft": [
+                481,
+                485
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "13": {
+              "source_pages": [
+                77
+              ],
+              "area_sqft": null,
+              "area_options_sqft": [
+                386,
+                390
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "14": {
+              "source_pages": [
+                77
+              ],
+              "area_sqft": null,
+              "area_options_sqft": [
+                386,
+                390
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "15": {
+              "source_pages": [
+                77
+              ],
+              "area_sqft": null,
+              "area_options_sqft": [
+                386,
+                390
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "16": {
+              "source_pages": [
+                77
+              ],
+              "area_sqft": 390,
+              "area_options_sqft": [
+                390
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "17": {
+              "source_pages": [
+                77
+              ],
+              "area_sqft": 391,
+              "area_options_sqft": [
+                391
+              ],
+              "layout": null,
+              "direction": null
+            }
+          }
+        },
+        "C": {
+          "units": {
+            "01": {
+              "source_pages": [
+                78
+              ],
+              "area_sqft": 386,
+              "area_options_sqft": [
+                386
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "12": {
+              "source_pages": [
+                78
+              ],
+              "area_sqft": 386,
+              "area_options_sqft": [
+                386
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "02": {
+              "source_pages": [
+                78
+              ],
+              "area_sqft": 282,
+              "area_options_sqft": [
+                282
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "11": {
+              "source_pages": [
+                78
+              ],
+              "area_sqft": 282,
+              "area_options_sqft": [
+                282
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "03": {
+              "source_pages": [
+                78
+              ],
+              "area_sqft": 376,
+              "area_options_sqft": [
+                376
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "10": {
+              "source_pages": [
+                78
+              ],
+              "area_sqft": 376,
+              "area_options_sqft": [
+                376
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "04": {
+              "source_pages": [
+                78
+              ],
+              "area_sqft": 388,
+              "area_options_sqft": [
+                388
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "05": {
+              "source_pages": [
+                78
+              ],
+              "area_sqft": 464,
+              "area_options_sqft": [
+                464
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "06": {
+              "source_pages": [
+                78
+              ],
+              "area_sqft": 295,
+              "area_options_sqft": [
+                295
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "07": {
+              "source_pages": [
+                78
+              ],
+              "area_sqft": 389,
+              "area_options_sqft": [
+                389
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "08": {
+              "source_pages": [
+                79
+              ],
+              "area_sqft": 391,
+              "area_options_sqft": [
+                391
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "09": {
+              "source_pages": [
+                79
+              ],
+              "area_sqft": 391,
+              "area_options_sqft": [
+                391
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "13": {
+              "source_pages": [
+                79
+              ],
+              "area_sqft": 391,
+              "area_options_sqft": [
+                391
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "14": {
+              "source_pages": [
+                79
+              ],
+              "area_sqft": 390,
+              "area_options_sqft": [
+                390
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "15": {
+              "source_pages": [
+                79
+              ],
+              "area_sqft": null,
+              "area_options_sqft": [
+                386,
+                390
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "16": {
+              "source_pages": [
+                79
+              ],
+              "area_sqft": null,
+              "area_options_sqft": [
+                386,
+                390
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "17": {
+              "source_pages": [
+                79
+              ],
+              "area_sqft": null,
+              "area_options_sqft": [
+                386,
+                390
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "18": {
+              "source_pages": [
+                79
+              ],
+              "area_sqft": null,
+              "area_options_sqft": [
+                481,
+                485
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "19": {
+              "source_pages": [
+                80
+              ],
+              "area_sqft": 492,
+              "area_options_sqft": [
+                492
+              ],
+              "layout": null,
+              "direction": null
+            }
+          }
+        },
+        "D": {
+          "units": {
+            "01": {
+              "source_pages": [
+                81
+              ],
+              "area_sqft": 287,
+              "area_options_sqft": [
+                287
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "02": {
+              "source_pages": [
+                81
+              ],
+              "area_sqft": 283,
+              "area_options_sqft": [
+                283
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "03": {
+              "source_pages": [
+                81
+              ],
+              "area_sqft": 381,
+              "area_options_sqft": [
+                381
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "04": {
+              "source_pages": [
+                81
+              ],
+              "area_sqft": 395,
+              "area_options_sqft": [
+                395
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "05": {
+              "source_pages": [
+                81
+              ],
+              "area_sqft": 395,
+              "area_options_sqft": [
+                395
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "06": {
+              "source_pages": [
+                81,
+                82
+              ],
+              "area_sqft": null,
+              "area_options_sqft": [
+                494,
+                499
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "07": {
+              "source_pages": [
+                81,
+                82
+              ],
+              "area_sqft": null,
+              "area_options_sqft": [
+                494,
+                499
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "08": {
+              "source_pages": [
+                81,
+                82
+              ],
+              "area_sqft": null,
+              "area_options_sqft": [
+                469,
+                474
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "09": {
+              "source_pages": [
+                81,
+                82
+              ],
+              "area_sqft": null,
+              "area_options_sqft": [
+                389,
+                392
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "10": {
+              "source_pages": [
+                82
+              ],
+              "area_sqft": null,
+              "area_options_sqft": [
+                378,
+                381
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "11": {
+              "source_pages": [
+                82,
+                83
+              ],
+              "area_sqft": null,
+              "area_options_sqft": [
+                281,
+                283
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "12": {
+              "source_pages": [
+                82,
+                83
+              ],
+              "area_sqft": null,
+              "area_options_sqft": [
+                288,
+                291
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "13": {
+              "source_pages": [
+                83
+              ],
+              "area_sqft": 292,
+              "area_options_sqft": [
+                292
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "14": {
+              "source_pages": [
+                83
+              ],
+              "area_sqft": 287,
+              "area_options_sqft": [
+                287
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "15": {
+              "source_pages": [
+                83
+              ],
+              "area_sqft": 287,
+              "area_options_sqft": [
+                287
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "19": {
+              "source_pages": [
+                83
+              ],
+              "area_sqft": 287,
+              "area_options_sqft": [
+                287
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "16": {
+              "source_pages": [
+                83
+              ],
+              "area_sqft": 391,
+              "area_options_sqft": [
+                391
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "17": {
+              "source_pages": [
+                83
+              ],
+              "area_sqft": 479,
+              "area_options_sqft": [
+                479
+              ],
+              "layout": null,
+              "direction": null
+            },
+            "18": {
+              "source_pages": [
+                83
+              ],
+              "area_sqft": 480,
+              "area_options_sqft": [
+                480
+              ],
+              "layout": null,
+              "direction": null
+            }
+          }
+        }
+      },
+      "source": "Sales-Brochure-YuFung.pdf"
     }
   ]
 }
