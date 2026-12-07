@@ -1,0 +1,78 @@
+ <!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>居屋2025 智能選樓 V2</title>
+<style>
+body {
+  background: #0f172a;
+  color: #f1f5f9;
+  font-family: -apple-system, sans-serif;
+  padding: 20px;
+}
+.panel {
+  background: #1e293b;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 12px;
+}
+.ok { color: #4ade80; }
+.error { color: #f87171; }
+a { color: #60a5fa; }
+</style>
+</head>
+<body>
+
+<h1>居屋2025 智能選樓 V2</h1>
+<p>單位資料整合系統</p>
+
+<div class="panel">
+<h2>資料連線狀態</h2>
+<p id="sales">正在讀取銷售資料...</p>
+<p id="master">正在讀取單位資料...</p>
+</div>
+
+<div class="panel">
+<h2>單位資料功能</h2>
+<p>實用面積</p>
+<p>單位坐向</p>
+<p>開放式／一房大廳／一房細廳／兩房</p>
+<p>官方售價及實用呎價</p>
+<p>預計景觀</p>
+<p>資料尚待核實及匯入。</p>
+</div>
+
+<a href="index.html?v=2">返回原有 Dashboard</a>
+
+<script>
+const base =
+  "https://raw.githubusercontent.com/Models-Hunter/hos2025-monitor/main/data/";
+
+async function loadFile(file, element, label) {
+  const el = document.getElementById(element);
+  try {
+    const response = await fetch(
+      base + file + "?t=" + Date.now(),
+      {cache: "no-store"}
+    );
+    if (!response.ok) {
+      throw new Error("HTTP " + response.status);
+    }
+    const data = await response.json();
+    el.className = "ok";
+    el.textContent = label + "：連線成功";
+    return data;
+  } catch (error) {
+    el.className = "error";
+    el.textContent = label + "：" + error.message;
+    return null;
+  }
+}
+
+loadFile("dashboard.json", "sales", "每日銷售資料");
+loadFile("unit_master.json", "master", "單位資料庫");
+</script>
+
+</body>
+</html>
