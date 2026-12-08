@@ -3,6 +3,7 @@ import hashlib
 import json
 import re
 import os
+import unicodedata
 from collections import Counter, defaultdict
 from datetime import datetime
 from decimal import Decimal
@@ -15,6 +16,7 @@ from io import BytesIO
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / 'data'
 PROJECTS = ('KaiYeung','WuiHei','YingFai','LongFung','YuFung')
+AUDITOR_BUILD = '2.4.3-logfix-20261208-2'
 DATE = re.compile(r'\d{2}-\d{2}-\d{4}')
 AMOUNT = re.compile(r'(?:\d{1,3}(?:,\d{3})+|\d+)\.\d{2}')
 
@@ -38,17 +40,34 @@ def canonical(row):
         raise ValueError('invalid transaction fields')
     return (serial,row['date'],cancel,block,floor,unit,format(price,'.2f'))
 
+def normalize_pdf_text(value):
+    text = unicodedata.normalize('NFKC', str(value if value is not None else ''))
+    # PDF text may carry invisible directional/format marks or variation selectors.
+    text = ''.join(ch for ch in text if unicodedata.category(ch) != 'Cf'
+                   and not (0xFE00 <= ord(ch) <= 0xFE0F or 0xE0100 <= ord(ch) <= 0xE01EF))
+    return text.translate(str.maketrans({'ç²':'çº','ä¸º':'çº','å':'å®','é':'é¸','æ¥¼':'æ¨','ä½':'é¤','æ°':'æ¸','æ¶':'æ','å':'å¾'}))
+
 def clean(value):
-    import unicodedata
-    return ' '.join(unicodedata.normalize('NFKC', str(value or '')).split())
+    return ' '.join(normalize_pdf_text(value).split())
+
+def block_code(value):
+    label = re.sub(r'\s+', '', normalize_pdf_text(value)).upper()
+    # Read the English and Chinese block labels separately, avoiding a backreference.
+    bilingual = re.fullmatch(r'([A-D])(?:[\u3400-\u9fff])?[/ï¼]?BLOCK([A-D])', label)
+    if bilingual:
+        if bilingual.group(1) != bilingual.group(2):
+            raise ValueError('conflicting bilingual block labels: '+label)
+        return bilingual.group(2)
+    english = re.fullmatch(r'BLOCK([A-D])', label)
+    if english: return english.group(1)
+    chinese = re.fullmatch(r'([A-D])[åº§å]', label)
+    if chinese: return chinese.group(1)
+    raise ValueError('unrecognised block cell: '+repr(label)+' codepoints='+','.join(f'U+{ord(c):04X}' for c in label))
 
 def parse_cells(cells):
     # A, B, C, D (block/floor/unit), E, F, G. Only A-E are compared.
     serial, date, cancel, label, floor, unit, price = map(clean, cells[:7])
-    label = re.sub(r'\s+', '', label).upper()
-    m = re.fullmatch(r'([A-D])åº§(?:/)?BLOCK\1|BLOCK([A-D])|([A-D])åº§', label)
-    if not m: raise ValueError('unrecognised block cell: '+label)
-    block = next(x for x in m.groups() if x)
+    block = block_code(label)
     if cancel in ('','-','â','â'): cancel=None
     if not serial.isdigit() or not floor.isdigit() or not unit.isdigit() or not AMOUNT.fullmatch(price):
         raise ValueError('invalid numeric cell')
@@ -56,7 +75,7 @@ def parse_cells(cells):
 
 def parse_line(line):
     line=clean(line)
-    m=re.match(r'^(\d+)\s+(\d{2}-\d{2}-\d{4})\s+(?:(\d{2}-\d{2}-\d{4}|[-ââ])\s+)?(?:([A-D])\s*åº§\s*)?BLOCK\s*([A-D])\s+(\d+)\s+(\d+)\s+((?:\d{1,3}(?:,\d{3})+|\d+)\.\d{2})(?=\s|$)',line,re.I)
+    m=re.match(r'^(\d+)\s+(\d{2}-\d{2}-\d{4})\s+(?:(\d{2}-\d{2}-\d{4}|[-ââ])\s+)?(?:([A-D])\s*[\u3400-\u9fff]\s*)?BLOCK\s*([A-D])\s+(\d+)\s+(\d+)\s+((?:\d{1,3}(?:,\d{3})+|\d+)\.\d{2})(?=\s|$)',line,re.I)
     if not m: raise ValueError('unrecognised transaction line')
     serial,date,cancel,zh,block,floor,unit,price=m.groups()
     if zh and zh.upper()!=block.upper(): raise ValueError('inconsistent block')
@@ -147,6 +166,30 @@ EXPECTED_COUNTS = {'KaiYeung':1090,'WuiHei':820,'YingFai':1408,'LongFung':1730,'
 SLUGS = {'KaiYeung':'kai-yeung','WuiHei':'wui-hei','YingFai':'ying-fai','LongFung':'long-fung','YuFung':'yu-fung'}
 BLOCKS = {'KaiYeung':2,'WuiHei':2,'YingFai':2,'LongFung':4,'YuFung':4}
 
+def extract_status_sections(text, block):
+    text = normalize_pdf_text(text)
+    # The official text may merge headings with preceding/following lines. Recognise
+    # the state label itself, rather than requiring the exact phrase "ä»¥ä¸çº".
+    heads = list(re.finditer(r'(æª\s*å®|å·²\s*é¸|å·²\s*å®)\s*å®\s*ä½\s*:', text))
+    found = {state: Counter() for state in ('æªå®','å·²é¸','å·²å®')}
+    if not heads:
+        raise ValueError('no independent status sections; sample='+repr(text[:500])+
+                         '; codepoints='+','.join(f'U+{ord(c):04X}' for c in text[:250]))
+    for i, h in enumerate(heads):
+        state = re.sub(r'\s+', '', h.group(1))
+        section = text[h.end():heads[i+1].start() if i+1<len(heads) else len(text)]
+        for m in re.finditer(r'(\d+)\s*æ¨\s*å®\s*ä½\s*(\d+)', section):
+            found[state][f'{block}/{int(m[1])}/{int(m[2]):02d}'] += 1
+    return found
+
+
+def status_timestamp(text):
+    # Match the actual timestamp only, not the estate name/address on the same line.
+    m = re.search(r'(\d{4})\s*å¹´\s*(\d{1,2})\s*æ\s*(\d{1,2})\s*æ¥\s*(\d{1,2})\s*æ\s*(\d{1,2})\s*å', normalize_pdf_text(text))
+    if not m: return None
+    return datetime(*map(int,m.groups())).isoformat(timespec='minutes')
+
+
 def status_audit(key, project, manifest, price_project, master_project):
     result={'status':'not_verified','matched_units':0,'inventory_count':0,'price_area_matched':0,'issues':[]}
     issues=result['issues']; inventory=set()
@@ -178,24 +221,14 @@ def status_audit(key, project, manifest, price_project, master_project):
             with pdfplumber.open(path) as doc:
                 pages=[x.extract_text(x_tolerance=2,y_tolerance=3) or '' for x in doc.pages]
             if len(pages)!=f.get('pages') or not all(x.strip() for x in pages): raise ValueError('status page extraction incomplete '+filename)
-            text='\n'.join(pages)
-            import unicodedata
-            text=unicodedata.normalize('NFKC',text)
-            text=re.sub(r'(?<=[\u3400-\u9fff])\s+(?=[\u3400-\u9fff])','',text)
-            # Split Chinese state headers independently of the original regex. If the second
-            # engine does not preserve the text layout, fail visibly, never guess the state.
-            heads=list(re.finditer(r'ä»¥ä¸çº\s*(æªå®|å·²é¸|å·²å®)\s*å®ä½\s*[:ï¼]',text))
-            found={x:Counter() for x in ('æªå®','å·²é¸','å·²å®')}
-            if not heads: raise ValueError('no independent status sections '+filename+'; sample='+text[:400])
-            for i,h in enumerate(heads):
-                section=text[h.end():heads[i+1].start() if i+1<len(heads) else len(text)]
-                # English duplicate lists and page headers are not Chinese unit entries.
-                # Chinese entries are unambiguous; do not truncate at interleaved English headings.
-                for m in re.finditer(r'(\d+)\s*æ¨\s*å®ä½\s*(\d+)',section): found[h[1]][f'{block}/{int(m[1])}/{int(m[2]):02d}']+=1
-            count_values={int(x.replace(',','')) for x in re.findall(r'å©é¤å®ä½æ¸ç®\s*[:ï¼]\s*([\d,]+)',text)}
+            text=normalize_pdf_text('\n'.join(pages))
+            found=extract_status_sections(text,block)
+            count_values={int(x.replace(',','')) for x in re.findall(r'å©\s*é¤\s*å®\s*ä½\s*æ¸\s*ç®\s*:\s*([\d,]+)',text)}
             if count_values!={b['remaining']}: issues.append({'block':block,'reason':'official remaining count mismatch','pdf_counts':sorted(count_values),'dashboard':b['remaining']})
-            stamp=re.search(r'æå¾æ´æ°æ¥æ\s*[:ï¼]\s*([^\n]+)',text)
-            if not stamp or not b.get('updated') or ''.join(stamp[1].split())!=''.join(b['updated'].split()): issues.append({'block':block,'reason':'official update date not matched'})
+            pdf_stamp=status_timestamp(text)
+            dashboard_stamp=status_timestamp(b.get('updated') or '')
+            if pdf_stamp is None or dashboard_stamp is None or pdf_stamp!=dashboard_stamp:
+                issues.append({'block':block,'reason':'official update date not matched','pdf':pdf_stamp,'dashboard':dashboard_stamp,'dashboard_raw':b.get('updated')})
             for state,field,count_field in [('æªå®','units','available_count'),('å·²é¸','selected_units','selected_count'),('å·²å®','sold_units','sold_count')]:
                 pdf=found[state]; db=Counter(f'{block}/{int(x["floor"])}/{int(x["unit"]):02d}' for x in b[field]); missing=pdf-db; extra=db-pdf
                 if missing or extra or any(v!=1 for v in pdf.values()) or b.get(count_field)!=sum(db.values()): issues.append({'block':block,'state':state,'reason':'unit status mismatch','missing':list(missing.elements()),'extra':list(extra.elements())})
@@ -245,7 +278,35 @@ def price_pdf_audit(key, project, blob=None):
     except Exception as exc: out['issues'].append({'reason':str(exc)})
     return out
 
+def regression_self_test():
+    # Transcribed from GitHub Actions run #14; does not claim to verify live PDFs.
+    cases = [
+        (['1','29-09-2026','','Aåº§\nBLOCK A','36','3','4,741,100.00','-','-'], 'A', '4741100.00'),
+        (['1','30-09-2026','','Aåº§\nBlock A','15','13','3,448,500.00','-','-'], 'A', '3448500.00'),
+        (['2','13-10-2026','','Båº§\nBLOCK B','36','9','4,140,500.00','-','-'], 'B', '4140500.00'),
+        (['2','07-10-2026','','C åº§\nBLOCK C','39','1','3,320,300.00','-','-'], 'C', '3320300.00'),
+        (['1','14-10-2026','','Dåº§\nBLOCK D','28','6','3,348,600.00','-','-'], 'D', '3348600.00'),
+        (['1','29-09-2026','01-10-2026','ï¼¡åº§\u200bï¼¢ï¼¬ï¼¯ï¼£ï¼« ï¼¡','36','3','4,741,100.00','-','-'], 'A', '4741100.00'),
+    ]
+    for cells, block, price in cases:
+        r = parse_cells(cells)
+        if r[3]!=block or r[6]!=price: raise RuntimeError('transaction parser regression')
+    try:
+        block_code('Aåº§BLOCK B')
+    except ValueError:
+        pass
+    else:
+        raise RuntimeError('conflicting block labels were accepted')
+    sample='æå¾æ´æ°æ¥æï¼2026å¹´12æ08æ¥ 19æ14åå±èï¼å¯çè Aåº§å°åï¼é¦ç¾©è·¯1èå©é¤å®ä½æ¸ç®ï¼2\nä»¥ä¸çºæªå®å®ä½ï¼\n2æ¨å®ä½5ã\n2æ¨å®ä½6ã\nä»¥ä¸ç²å·²å®å®ä½ï¼\n2æ¨å®ä½1ã2æ¨å®ä½2'
+    actual=extract_status_sections(sample,'A')
+    if actual['æªå®']!=Counter({'A/2/05':1,'A/2/06':1}) or actual['å·²å®']!=Counter({'A/2/01':1,'A/2/02':1}) or actual['å·²é¸']:
+        raise RuntimeError('status parser regression')
+    if status_timestamp(sample)!='2026-12-08T19:14': raise RuntimeError('timestamp regression')
+    print('AUDITOR BUILD:',AUDITOR_BUILD, '| regression self-test passed',flush=True)
+
+
 def main():
+    regression_self_test()
     dashboard=json.loads((DATA/'dashboard.json').read_text(encoding='utf-8')); manifest=json.loads((DATA/'index.json').read_text(encoding='utf-8'))
     if manifest.get('success') is not True: raise RuntimeError('download manifest not successful')
     sig=sorted((p['key'],f['url'],f['kind'],f['sha256'],f.get('text_sha256')) for p in manifest['projects'] for f in p['pdfs'])
@@ -255,7 +316,7 @@ def main():
     if set(a)!=set(PROJECTS) or set(b)!=set(PROJECTS) or len(dashboard['projects'])!=5 or len(manifest['projects'])!=5: raise RuntimeError('project set mismatch')
     prices=json.loads((DATA/'price_master.json').read_text(encoding='utf-8'))['projects']
     master={p['id']:p for p in json.loads((DATA/'unit_master_v2.json').read_text(encoding='utf-8'))['projects'] if 'id' in p}
-    report={'audit_version':1,'source_manifest_sha256':signature,'dashboard_generated_at':dashboard['generated_at'],'dashboard_sha256':sha(DATA/'dashboard.json'), 'projects':[compare(k,a[k],b[k],prices.get(k)) for k in PROJECTS]}
+    report={'audit_version':1,'auditor_build':AUDITOR_BUILD,'source_manifest_sha256':signature,'dashboard_generated_at':dashboard['generated_at'],'dashboard_sha256':sha(DATA/'dashboard.json'), 'projects':[compare(k,a[k],b[k],prices.get(k)) for k in PROJECTS]}
     for item in report['projects']:
         key=item['id']; item['sales_status_audit']=status_audit(key,a[key],b[key],prices.get(key,{}),master.get(key,{}))
         item['price_pdf_audit']=price_pdf_audit(key,prices.get(key,{}))
