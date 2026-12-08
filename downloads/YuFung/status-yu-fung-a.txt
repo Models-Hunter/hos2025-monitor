@@ -1,40 +1,33 @@
-15/F
-1501 1502 1503 1504 1505 1506 1507 1508 1509 1510 1511 1512
 14/F
-1402 1403 1404 1405 1406 1407 1408 1409 1410 1411
+1401 1412
 13/F
-1301 1302 1303 1304 1305 1306 1307 1308 1309 1310 1312
+1311
 12/F
-1201 1203 1204 1205 1206 1207 1208 1209 1210 1211 1212
+1202
 11/F
-1101 1102 1104 1105 1106 1107 1108 1109 1110 1111 1112
+1103
 10/F
-1001 1002 1003 1004 1005 1007 1008 1009 1010 1011 1012
+1006
 9/F
-901 902 903 905 906 907 908 909 910 911 912
+904
 8/F
-801 802 803 804 805 806 808 809 810 811 812
+807
 7/F
-701 702 703 704 706 707 708 709 710 711 712
+705
 6/F
-601 602 603 604 605 606 607 608 610 611 612
+609
 5/F
-501 502 503 504 505 506 507 509 510 511 512
+508
 4/F
-401 402 403 404 405 406 407 408 409 411 412
+410
 3/F
-301 302 303 304 305 306 307 308 309 310 312
-2/F
-201 202 203 204 205 206 207 208 209 210 211 212
-最後更新日期  Last Modified Date  :  2026-12-08 19:14
+311
+最後更新日期  Last Modified Date  :  2026-12-08 16:02
 裕豐苑 A座 YU FUNG COURT BLOCK A
 匯東街12號   |   12 WUI TUNG STREET
-居屋 2025 HOS 2025  
+宏福苑業主「特設銷售計劃」 Special Sales Exercise for Wang Fuk Court Owners  
 剩餘單位數目(A座)
-No. of remaining flat(s) (BLOCK A) 17
-以下申請類別*的尚餘配額/可選單位數目 (包括A座、B座、C座及D座)
-Quota / flat(s) available for following application categories* (for BLOCK A, BLOCK B, BLOCK C & BLOCK D)
-其他家庭申請者 Other Family Applicants 363
+No. of remaining flat(s) (BLOCK A) 10
 1 2 3 4 5 6 7 8 9 10 11 12
 已售單位
 Flats Sold
@@ -50,6 +43,4 @@ Flats Available
 Flats Available
 [ 42.6 - 45.9 Saleable Area
 (sq. metre) ]
-*申請類別包括﹕「家有長者優先選樓計劃」、「家有初生優先選樓計劃」、其他核心/非核心家庭或一人申請者。
-*Categories of Applicants: Priority Scheme for Family with Elderly Members, Families with Newborns Flat Selection Priority Scheme, other nuclear / non-nuclear family applicants or one-person applicants
 頁  Page  1 / 1
