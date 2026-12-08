@@ -1,330 +1,251 @@
 import hashlib
 import json
+import os
 import re
 import time
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
+from io import BytesIO
 
 import requests
 from bs4 import BeautifulSoup
 from pypdf import PdfReader
-from io import BytesIO
 
 ROOT = Path(__file__).resolve().parent
-DATA = ROOT / "data"
-DOWNLOADS = ROOT / "downloads"
-
+DATA = ROOT / 'data'
+DOWNLOADS = ROOT / 'downloads'
 DATA.mkdir(exist_ok=True)
 DOWNLOADS.mkdir(exist_ok=True)
-
-CFG = json.loads(
-    (ROOT / "config.json").read_text(encoding="utf-8")
-)
-
+CFG = json.loads((ROOT / 'config.json').read_text(encoding='utf-8'))
 HK = timezone(timedelta(hours=8))
-NOW = datetime.now(HK).isoformat(timespec="seconds")
-
+NOW = datetime.now(HK).isoformat(timespec='seconds')
 SESSION = requests.Session()
-SESSION.headers.update({
-    "User-Agent": "Mozilla/5.0 HOS2025-Monitor/2.0"
-})
+SESSION.headers.update({'User-Agent': 'Mozilla/5.0 HOS2025-Monitor/2.0'})
+SLUGS = {'KaiYeung':'kai-yeung','WuiHei':'wui-hei','YingFai':'ying-fai','LongFung':'long-fung','YuFung':'yu-fung'}
+BASE = 'https://hos.housingauthority.gov.hk/mini-site/hos2025/tc/'
+EXPECTED = {'KaiYeung':2,'WuiHei':2,'YingFai':2,'LongFung':4,'YuFung':4}
 
-SLUGS = {
-    "KaiYeung": "kai-yeung",
-    "WuiHei": "wui-hei",
-    "YingFai": "ying-fai",
-    "LongFung": "long-fung",
-    "YuFung": "yu-fung"
-}
-
-BASE = (
-    "https://hos.housingauthority.gov.hk"
-    "/mini-site/hos2025/tc/"
-)
+def official(url):
+    host = urlparse(url).hostname or ''
+    return urlparse(url).scheme == 'https' and (host == 'housingauthority.gov.hk' or host.endswith('.housingauthority.gov.hk'))
 
 def fetch(url):
+    if not official(url):
+        raise ValueError('Unexpected source domain')
     last_error = None
     for attempt in range(3):
         try:
             r = SESSION.get(url, timeout=45)
             r.raise_for_status()
-
-            host = urlparse(r.url).hostname or ""
-            if not (
-                host == "housingauthority.gov.hk"
-                or host.endswith(".housingauthority.gov.hk")
-            ):
-                raise ValueError("Unexpected source domain")
-
+            if not official(r.url):
+                raise ValueError('Unexpected source domain')
             return r
         except Exception as e:
             last_error = e
-            time.sleep(2 ** attempt)
-
+            if attempt < 2:
+                time.sleep(2 ** attempt)
     raise RuntimeError(str(last_error))
-
 
 def discover(url):
     r = fetch(url)
-    soup = BeautifulSoup(r.content, "html.parser")
-
-    links = []
-    seen = set()
+    soup = BeautifulSoup(r.content, 'html.parser')
+    links, seen = [], set()
     special = False
-
     for node in soup.descendants:
-
         if isinstance(node, str):
             text = str(node).strip()
-
-            if "銷售情況" in text:
-                if "宏福苑" in text or "特設" in text:
+            if 'é·å®ææ³' in text:
+                if 'å®ç¦è' in text or 'ç¹è¨­' in text:
                     special = True
-                elif "2025" in text:
+                elif '2025' in text:
                     special = False
-
             continue
-
-        if getattr(node, "name", None) != "a":
+        if getattr(node, 'name', None) != 'a':
             continue
-
-        href = node.get("href", "")
-        label = node.get_text(" ", strip=True)
-        full = urljoin(r.url, href)
-
-        if not urlparse(full).path.lower().endswith(".pdf"):
+        full = urljoin(r.url, node.get('href', ''))
+        label = node.get_text(' ', strip=True)
+        if not official(full) or not urlparse(full).path.lower().endswith('.pdf'):
             continue
-
-        host = urlparse(full).hostname or ""
-        if not (
-            host == "housingauthority.gov.hk"
-            or host.endswith(".housingauthority.gov.hk")
-        ):
-            continue
-
-        if "成交紀錄冊" in label:
-            kind = "transactions"
-
-        elif "表列形式" in label and not special:
-            kind = "status_table"
-
-        elif "純文字" in label and not special:
-            kind = "status_text"
-
+        if 'æäº¤ç´éå' in label:
+            kind = 'transactions'
+        elif 'è¡¨åå½¢å¼' in label and not special:
+            kind = 'status_table'
+        elif 'ç´æå­' in label and not special:
+            kind = 'status_text'
         else:
             continue
-
-        if full in seen:
-            continue
-
-        seen.add(full)
-
-        links.append({
-            "url": full,
-            "label": label,
-            "kind": kind
-        })
-
+        if full not in seen:
+            seen.add(full)
+            links.append({'url':full,'label':label,'kind':kind})
     return links
 
+def sha(blob):
+    return hashlib.sha256(blob).hexdigest()
 
-def download_pdf(project, item, old_hashes):
-    url = item["url"]
-    response = fetch(url)
-    blob = response.content
-
-    if not blob.startswith(b"%PDF-"):
-        raise ValueError("Response is not a valid PDF")
-
-    digest = hashlib.sha256(blob).hexdigest()
-
-    filename = Path(urlparse(url).path).name
-    filename = re.sub(
-        r"[^A-Za-z0-9._-]", "_", filename
-    )
-
-    folder = DOWNLOADS / project["key"]
-    folder.mkdir(exist_ok=True)
-
-    target = folder / filename
-
-    archive = folder / "history"
-    archive.mkdir(exist_ok=True)
-
-    version = archive / (
-        digest + "_" + filename
-    )
-
-    if not version.exists():
-        version.write_bytes(blob)
-
-    target.write_bytes(blob)
-
-    reader = PdfReader(BytesIO(blob))
-    pages = []
-
-    for page in reader.pages:
-        pages.append(page.extract_text() or "")
-
-    text = "\n".join(pages)
-
-    text_file = target.with_suffix(".txt")
-    text_file.write_text(text, encoding="utf-8")
-
-    return {
-        "url": url,
-        "kind": item["kind"],
-        "filename": filename,
-        "path": target.relative_to(ROOT).as_posix(),
-        "text_path": text_file.relative_to(ROOT).as_posix(),
-        "sha256": digest,
-        "changed": old_hashes.get(url) != digest,
-        "pages": len(reader.pages),
-        "bytes": len(blob),
-        "text_chars": len(text.strip()),
-        "checked_at": NOW
-    }
-
-
-def read_json(path, default):
-    if not path.exists():
-        return default
-    try:
-        return json.loads(
-            path.read_text(encoding="utf-8")
-        )
-    except Exception:
-        return default
-
-
-def write_json(path, obj):
-    temp = path.with_suffix(".tmp")
-    temp.write_text(
-        json.dumps(
-            obj,
-            ensure_ascii=False,
-            indent=2
-        ),
-        encoding="utf-8"
-    )
+def atomic_write(path, blob):
+    temp = path.with_name(path.name + '.tmp')
+    temp.write_bytes(blob)
     temp.replace(path)
 
+def read_json(path, default):
+    try:
+        return json.loads(path.read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return default
+
+def write_json(path, obj):
+    atomic_write(path, json.dumps(obj,ensure_ascii=False,indent=2).encode('utf-8'))
+
+def valid_hash(path, digest):
+    return bool(digest) and path.is_file() and sha(path.read_bytes()) == digest
+
+def download_pdf(project, item, old_hashes, old_meta):
+    url = item['url']
+    response = fetch(url)
+    blob = response.content
+    if not blob.startswith(b'%PDF-'):
+        raise ValueError('Response is not a valid PDF')
+    digest = sha(blob)
+    filename = re.sub(r'[^A-Za-z0-9._-]', '_', Path(urlparse(url).path).name)
+    folder = DOWNLOADS / project['key']
+    folder.mkdir(exist_ok=True)
+    target = folder / filename
+    text_file = target.with_suffix('.txt')
+    archive = folder / 'history'
+    archive.mkdir(exist_ok=True)
+    version = archive / (digest + '_' + filename)
+    old = old_meta.get(url, {})
+    unchanged = old_hashes.get(url) == digest
+    cached = (unchanged and old.get('sha256') == digest and valid_hash(target,digest)
+              and valid_hash(text_file,old.get('text_sha256')) and isinstance(old.get('pages'),int)
+              and old['pages'] > 0)
+    if cached:
+        text_bytes = text_file.read_bytes()
+        pages = old['pages']
+        chars = len(text_bytes.decode('utf-8').strip())
+    else:
+        reader = PdfReader(BytesIO(blob))
+        pages = len(reader.pages)
+        if not pages:
+            raise ValueError('Empty PDF')
+        text = '\n'.join(page.extract_text() or '' for page in reader.pages)
+        chars = len(text.strip())
+        if item['kind'] in ('transactions','status_text') and not chars:
+            raise ValueError('Required PDF contains no extractable text')
+        text_bytes = text.encode('utf-8')
+        # Validate extraction before replacing the working copy.
+        atomic_write(target,blob)
+        atomic_write(text_file,text_bytes)
+    if not valid_hash(version,digest):
+        atomic_write(version,blob)
+    return {'url':url,'kind':item['kind'],'filename':filename,
+            'path':target.relative_to(ROOT).as_posix(),'text_path':text_file.relative_to(ROOT).as_posix(),
+            'sha256':digest,'text_sha256':sha(text_bytes),'changed':not unchanged,'pages':pages,
+            'bytes':len(blob),'text_chars':chars,'checked_at':NOW}, not cached
+
+def manifest_signature(index):
+    return sorted((p['key'],f['url'],f['kind'],f['sha256'],f.get('text_sha256'))
+                  for p in index.get('projects',[]) for f in p.get('pdfs',[]))
+
+def manifest_hash(index):
+    return sha(json.dumps(manifest_signature(index),ensure_ascii=False).encode('utf-8'))
+
+def output_flag(flag):
+    if os.environ.get('GITHUB_OUTPUT'):
+        with open(os.environ['GITHUB_OUTPUT'],'a',encoding='utf-8') as f:
+            f.write('needs_parse=' + str(flag).lower() + '\n')
+
+def summary(message):
+    print(message)
+    if os.environ.get('GITHUB_STEP_SUMMARY'):
+        with open(os.environ['GITHUB_STEP_SUMMARY'],'a',encoding='utf-8') as f:
+            f.write(message+'\n\n')
 
 def main():
-    hashes_file = DATA / "hashes.json"
-    old_hashes = read_json(hashes_file, {})
+    hashes_file = DATA / 'hashes.json'
+    index_file = DATA / 'index.json'
+    old_hashes = read_json(hashes_file,{})
+    old_index = read_json(index_file,{})
+    old_meta = {f['url']:f for p in old_index.get('projects',[]) for f in p.get('pdfs',[])}
     new_hashes = dict(old_hashes)
-
-    result = {
-        "updated_at": NOW,
-        "projects": [],
-        "total_pdfs": 0,
-        "changed_pdfs": 0,
-        "errors": []
-    }
-
-    for project in CFG["projects"]:
-
-        key = project["key"]
-        url = BASE + SLUGS[key] + ".html"
-
-        record = {
-            "name": project["name"],
-            "key": key,
-            "source": url,
-            "pdfs": [],
-            "errors": [],
-            "remaining_units": None,
-            "unit_status_verified": False
-        }
-
-        print("\nPROJECT:", project["name"])
-
+    result = {'updated_at':NOW,'projects':[],'total_pdfs':0,'changed_pdfs':0,'errors':[]}
+    repairs = False
+    if {p['key'] for p in CFG['projects']} != set(EXPECTED) or len(CFG['projects']) != 5:
+        raise RuntimeError('Expected exactly five configured projects')
+    for project in CFG['projects']:
+        key = project['key']
+        url = BASE + SLUGS[key] + '.html'
+        record = {'name':project['name'],'key':key,'source':url,'pdfs':[],'errors':[],
+                  'remaining_units':None,'unit_status_verified':False}
+        print('\nPROJECT:', project['name'])
         try:
             links = discover(url)
-
             if not links:
-                raise RuntimeError("No official PDF links found")
-
+                raise RuntimeError('No official PDF links found')
+            names = [Path(urlparse(i['url']).path).name for i in links]
+            if len(set(names)) != len(names):
+                raise RuntimeError('Duplicate PDF filenames')
             for item in links:
                 try:
-                    pdf = download_pdf(
-                        project, item, old_hashes
-                    )
-
-                    record["pdfs"].append(pdf)
-                    new_hashes[pdf["url"]] = pdf["sha256"]
-
-                    result["total_pdfs"] += 1
-
-                    if pdf["changed"]:
-                        result["changed_pdfs"] += 1
-
-                    print(
-                        "OK:",
-                        pdf["filename"],
-                        pdf["bytes"],
-                        "bytes"
-                    )
-
+                    pdf, rebuilt = download_pdf(project,item,old_hashes,old_meta)
+                    repairs = repairs or rebuilt
+                    record['pdfs'].append(pdf)
+                    new_hashes[pdf['url']] = pdf['sha256']
+                    result['total_pdfs'] += 1
+                    result['changed_pdfs'] += int(pdf['changed'])
+                    print('OK:',pdf['filename'],'new' if pdf['changed'] else 'unchanged')
                 except Exception as e:
-                    record["errors"].append(
-                        item["url"] + ": " + str(e)
-                    )
-
+                    record['errors'].append(item['url']+': '+str(e))
                 time.sleep(0.5)
-
-            kinds = {
-                p["kind"] for p in record["pdfs"]
-            }
-
-            if "transactions" not in kinds:
-                record["errors"].append(
-                    "Missing transaction register"
-                )
-
-            if "status_table" not in kinds:
-                record["errors"].append(
-                    "Missing sales status tables"
-                )
-
-            if "status_text" not in kinds:
-                record["errors"].append(
-                    "Missing sales status text PDFs"
-                )
-
+            kinds = {p['kind'] for p in record['pdfs']}
+            for kind in ('transactions','status_table','status_text'):
+                if kind not in kinds:
+                    record['errors'].append('Missing '+kind)
+            expected = {chr(65+i) for i in range(EXPECTED[key])}
+            actual = []
+            for p in record['pdfs']:
+                if p['kind'] == 'status_text':
+                    match = re.search(r'-([a-z])-text\.pdf$',p['filename'],re.I)
+                    if match:
+                        actual.append(match.group(1).upper())
+            if set(actual) != expected or len(actual) != len(expected) or sum(p['kind']=='status_text' for p in record['pdfs']) != len(expected):
+                record['errors'].append('Missing or unexpected sales status text blocks')
+            table_blocks = []
+            for p in record['pdfs']:
+                if p['kind'] == 'status_table':
+                    match = re.search(r'-([a-z])\.pdf$',p['filename'],re.I)
+                    if match:
+                        table_blocks.append(match.group(1).upper())
+            if set(table_blocks) != expected or len(table_blocks) != len(expected) or sum(p['kind']=='status_table' for p in record['pdfs']) != len(expected):
+                record['errors'].append('Missing or unexpected sales status table blocks')
         except Exception as e:
-            record["errors"].append(str(e))
-
-        record["success"] = not record["errors"]
-
-        for error in record["errors"]:
-            result["errors"].append(
-                project["name"] + ": " + error
-            )
-
-        result["projects"].append(record)
-
-    result["success"] = (
-        result["total_pdfs"] > 0
-        and not result["errors"]
-    )
-
-    write_json(DATA / "index.json", result)
-    write_json(hashes_file, new_hashes)
-
-    print("\nTOTAL PDFs:", result["total_pdfs"])
-    print("CHANGED PDFs:", result["changed_pdfs"])
-
-    for error in result["errors"]:
-        print("ERROR:", error)
-
-    if not result["success"]:
+            record['errors'].append(str(e))
+        record['success'] = not record['errors']
+        result['errors'].extend(project['name']+': '+e for e in record['errors'])
+        result['projects'].append(record)
+    result['success'] = bool(result['total_pdfs']) and not result['errors']
+    if not result['success']:
+        for e in result['errors']:
+            print('ERROR:',e)
+        summary('åæ­¥å¤±æï¼å®æ¹ PDF æªè½å®æ´ä¸è¼æé©è­ï¼ä¸ç¼å¸æ°æ¸æã')
         raise SystemExit(1)
+    dashboard = read_json(DATA/'dashboard.json',{})
+    complete = (dashboard.get('validation_version') == 1 and len(dashboard.get('projects',[])) == 5
+                and {p.get('id') for p in dashboard['projects']} == set(EXPECTED)
+                and all(p.get('verified') is True for p in dashboard['projects'])
+                and dashboard.get('source_manifest_sha256') == manifest_hash(result))
+    needs_parse = (repairs or result['changed_pdfs'] > 0 or not old_index.get('success')
+                   or manifest_signature(old_index) != manifest_signature(result) or not complete
+                   or os.environ.get('FORCE_PARSE','').lower() == 'true')
+    if needs_parse:
+        if repairs or not old_index.get('success') or manifest_signature(old_index) != manifest_signature(result) or new_hashes != old_hashes:
+            write_json(index_file,result)
+            write_json(hashes_file,new_hashes)
+        summary(f'å®æ¹ PDF æª¢æ¥æåï¼{result["total_pdfs"]} ä»½ï¼{result["changed_pdfs"]} ä»½å§å®¹æè®ï¼å°æ ¸å°é·æ§åæäº¤ã')
+    else:
+        summary(f'å®æ¹ PDF æª¢æ¥æåï¼{result["total_pdfs"]} ä»½ï¼æ²ææ°çæ¬ï¼æ²¿ç¨æææ¸æï¼ä¸éæ°è§£æã')
+    output_flag(needs_parse)
 
-    print("PDF download stage completed")
-
-
-if __name__ == "__main__":
+if __name__ == '__main__':
     main()
