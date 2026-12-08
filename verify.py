@@ -38,24 +38,29 @@ def canonical(row):
         raise ValueError('invalid transaction fields')
     return (serial,row['date'],cancel,block,floor,unit,format(price,'.2f'))
 
-def parse_line(line):
-    # Independent token parser, not the original pypdf regex.
-    # English BLOCK anchors the building and numeric columns; Chinese label may be split.
-    tokens = line.replace('åº§',' åº§ ').split()
-    if len(tokens)<2 or not tokens[0].isdigit() or not DATE.fullmatch(tokens[1]):
-        raise ValueError('row does not begin with serial and agreement date')
-    serial,date=tokens[:2]; i=2; cancel=None
-    if i<len(tokens) and (DATE.fullmatch(tokens[i]) or tokens[i] in ('-','â','â')):
-        if DATE.fullmatch(tokens[i]): cancel=tokens[i]
-        i+=1
-    j=next((k for k in range(i,len(tokens)) if tokens[k].upper()=='BLOCK'),-1)
-    if j<0 or j+4>=len(tokens): raise ValueError('missing BLOCK or numeric columns')
-    prefix=tokens[i:j]; block=tokens[j+1].upper()
-    if prefix not in ([block,'åº§'],[block],[]): raise ValueError('inconsistent building label')
-    floor,unit,price=tokens[j+2:j+5]
-    if not floor.isdigit() or not unit.isdigit() or not AMOUNT.fullmatch(price): raise ValueError('invalid floor/unit/price')
-    if len(tokens)!=j+5: raise ValueError('unexpected trailing fields')
+def clean(value):
+    import unicodedata
+    return ' '.join(unicodedata.normalize('NFKC', str(value or '')).split())
+
+def parse_cells(cells):
+    # A, B, C, D (block/floor/unit), E, F, G. Only A-E are compared.
+    serial, date, cancel, label, floor, unit, price = map(clean, cells[:7])
+    label = re.sub(r'\s+', '', label).upper()
+    m = re.fullmatch(r'([A-D])åº§(?:/)?BLOCK\1|BLOCK([A-D])|([A-D])åº§', label)
+    if not m: raise ValueError('unrecognised block cell: '+label)
+    block = next(x for x in m.groups() if x)
+    if cancel in ('','-','â','â'): cancel=None
+    if not serial.isdigit() or not floor.isdigit() or not unit.isdigit() or not AMOUNT.fullmatch(price):
+        raise ValueError('invalid numeric cell')
     return canonical(dict(serial=serial,date=date,cancelled=cancel,block=block,floor=floor,unit=unit,price=price.replace(',','')))
+
+def parse_line(line):
+    line=clean(line)
+    m=re.match(r'^(\d+)\s+(\d{2}-\d{2}-\d{4})\s+(?:(\d{2}-\d{2}-\d{4}|[-ââ])\s+)?(?:([A-D])\s*åº§\s*)?BLOCK\s*([A-D])\s+(\d+)\s+(\d+)\s+((?:\d{1,3}(?:,\d{3})+|\d+)\.\d{2})(?=\s|$)',line,re.I)
+    if not m: raise ValueError('unrecognised transaction line')
+    serial,date,cancel,zh,block,floor,unit,price=m.groups()
+    if zh and zh.upper()!=block.upper(): raise ValueError('inconsistent block')
+    return parse_cells([serial,date,cancel,'BLOCK '+block,floor,unit,price])
 
 def scan_pdf(path):
     rows=[]; issues=[]; candidates=0
@@ -63,14 +68,34 @@ def scan_pdf(path):
         if not pdf.pages: raise ValueError('empty PDF')
         for n,page in enumerate(pdf.pages,1):
             text=page.extract_text(x_tolerance=2,y_tolerance=3) or ''
+            table_rows=[]
+            for table in page.extract_tables():
+                for cells in table:
+                    if cells and clean(cells[0]).isdigit(): table_rows.append(cells)
+            if table_rows:
+                for cells in table_rows:
+                    candidates+=1
+                    try:
+                        if len(cells)<7: raise ValueError('fewer than seven table columns')
+                        rows.append((parse_cells(cells),n))
+                    except Exception as exc: issues.append({'page':n,'reason':str(exc),'cells':cells})
+                continue
             if not text.strip(): issues.append({'page':n,'reason':'no extractable text'})
+            # Fallback for pages without detectable grid: assemble bilingual lines.
+            groups=[]; current=None
             for line in text.splitlines():
-                # A dated row, including a possibly malformed one; unrelated headers ignored.
-                if not (re.match(r'^\s*\d+\s+\d{1,2}[-/]\d{1,2}[-/]\d{2,4}',line) or (re.search(r'\bBLOCK\s+[A-Z]\b',line,re.I) and re.search(r'\d{1,2}[-/]\d{1,2}[-/]\d{2,4}',line))):
-                    continue
+                line=clean(line)
+                if re.match(r'^\d+\s+\d{2}-\d{2}-\d{4}',line):
+                    if current is not None: groups.append(current)
+                    current=line
+                elif current is not None: current+=' '+line
+            if current is not None: groups.append(current)
+            if not groups and re.search(r'\bBLOCK\s*[A-D]\b',text,re.I):
+                issues.append({'page':n,'reason':'block labels but no identifiable transaction rows','sample':text[:350]})
+            for line in groups:
                 candidates+=1
                 try: rows.append((parse_line(line),n))
-                except Exception as exc: issues.append({'page':n,'reason':str(exc),'line':line[:250]})
+                except Exception as exc: issues.append({'page':n,'reason':str(exc),'line':line[:350]})
         pages=len(pdf.pages)
     return rows,issues,candidates,pages
 
@@ -127,6 +152,17 @@ def status_audit(key, project, manifest, price_project, master_project):
     issues=result['issues']; inventory=set()
     try:
         units=price_project['units']; expected=set(units)
+        # Independently compare the two existing master datasets, not a fresh floor-plan audit.
+        for k,values in units.items():
+            block,floor,unit=k.split('/'); d=master_project.get('blocks',{}).get(block,{}).get('units',{}).get(unit,{})
+            areas={int(r['area_sqft']) for r in d.get('area_ranges',[]) if int(r['floor_min'])<=int(floor)<=int(r['floor_max'])}
+            if areas=={values[2]} and values[0]>0 and values[1]>0: result['price_area_matched']+=1
+        result['master_crosscheck_status']='matched' if result['price_area_matched']==len(expected) else 'difference'
+    except Exception as exc:
+        result['master_crosscheck_status']='not_verified'
+        result['master_crosscheck_error']=str(exc)
+    try:
+        units=price_project['units']; expected=set(units)
         if len(expected)!=EXPECTED_COUNTS[key]: raise ValueError('ordinary price inventory count mismatch')
         blocks=project['blocks']; expected_blocks={chr(65+i) for i in range(BLOCKS[key])}
         if len(blocks)!=len(expected_blocks) or {b['block'] for b in blocks}!=expected_blocks: raise ValueError('dashboard block set mismatch')
@@ -143,15 +179,18 @@ def status_audit(key, project, manifest, price_project, master_project):
                 pages=[x.extract_text(x_tolerance=2,y_tolerance=3) or '' for x in doc.pages]
             if len(pages)!=f.get('pages') or not all(x.strip() for x in pages): raise ValueError('status page extraction incomplete '+filename)
             text='\n'.join(pages)
+            import unicodedata
+            text=unicodedata.normalize('NFKC',text)
+            text=re.sub(r'(?<=[\u3400-\u9fff])\s+(?=[\u3400-\u9fff])','',text)
             # Split Chinese state headers independently of the original regex. If the second
             # engine does not preserve the text layout, fail visibly, never guess the state.
             heads=list(re.finditer(r'ä»¥ä¸çº\s*(æªå®|å·²é¸|å·²å®)\s*å®ä½\s*[:ï¼]',text))
             found={x:Counter() for x in ('æªå®','å·²é¸','å·²å®')}
-            if not heads: raise ValueError('no independent status sections '+filename)
+            if not heads: raise ValueError('no independent status sections '+filename+'; sample='+text[:400])
             for i,h in enumerate(heads):
                 section=text[h.end():heads[i+1].start() if i+1<len(heads) else len(text)]
                 # English duplicate lists and page headers are not Chinese unit entries.
-                section=re.split(r'The following|Last Modified Date|Sale of Home Ownership Scheme',section,flags=re.I)[0]
+                # Chinese entries are unambiguous; do not truncate at interleaved English headings.
                 for m in re.finditer(r'(\d+)\s*æ¨\s*å®ä½\s*(\d+)',section): found[h[1]][f'{block}/{int(m[1])}/{int(m[2]):02d}']+=1
             count_values={int(x.replace(',','')) for x in re.findall(r'å©é¤å®ä½æ¸ç®\s*[:ï¼]\s*([\d,]+)',text)}
             if count_values!={b['remaining']}: issues.append({'block':block,'reason':'official remaining count mismatch','pdf_counts':sorted(count_values),'dashboard':b['remaining']})
@@ -167,12 +206,6 @@ def status_audit(key, project, manifest, price_project, master_project):
         if inventory!=expected: issues.append({'reason':'normal inventory mismatch','missing':sorted(expected-inventory),'extra':sorted(inventory-expected)})
         if project.get('remaining')!=sum(b['remaining'] for b in blocks): issues.append({'reason':'project remaining total mismatch'})
         result['status']='matched' if not issues and result['matched_units']==len(expected) else 'difference'
-        # Independently compare the two existing master datasets, not a fresh floor-plan audit.
-        for k,values in units.items():
-            block,floor,unit=k.split('/'); d=master_project.get('blocks',{}).get(block,{}).get('units',{}).get(unit,{})
-            areas={int(r['area_sqft']) for r in d.get('area_ranges',[]) if int(r['floor_min'])<=int(floor)<=int(r['floor_max'])}
-            if areas=={values[2]} and values[0]>0 and values[1]>0: result['price_area_matched']+=1
-        result['master_crosscheck_status']='matched' if result['price_area_matched']==len(expected) else 'difference'
     except Exception as exc: issues.append({'reason':str(exc)})
     return result
 
@@ -234,6 +267,9 @@ def main():
     for p in report['projects']:
         lines.append(f"{p['id']}: {p['status']} | matched {p['matched_count']}/{p['dashboard_count']} | issues {len(p['issues'])} | unit audit {p['sales_status_audit']['status']} ({p['sales_status_audit']['matched_units']})")
     print('\n'.join(lines))
+    for p in report['projects']:
+        for label, issues in [('transaction',p['issues']),('status',p['sales_status_audit']['issues'])]:
+            for issue in issues[:3]: print(p['id'], label, json.dumps(issue,ensure_ascii=False)[:900])
     if os.getenv('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'],'a',encoding='utf-8') as out: out.write('\n\n'+'\n\n'.join(lines)+'\n')
     # A failed row audit is published explicitly; it does not prevent the independent sales-status update.
