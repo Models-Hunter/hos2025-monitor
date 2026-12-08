@@ -48,36 +48,45 @@ def fetch(url):
     raise RuntimeError(str(last_error))
 
 def discover(url):
-    r = fetch(url)
-    soup = BeautifulSoup(r.content, 'html.parser')
-    links, seen = [], set()
-    special = False
-    for node in soup.descendants:
-        if isinstance(node, str):
-            text = str(node).strip()
-            if 'é·å®ææ³' in text:
-                if 'å®ç¦è' in text or 'ç¹è¨­' in text:
-                    special = True
-                elif '2025' in text:
-                    special = False
-            continue
-        if getattr(node, 'name', None) != 'a':
-            continue
-        full = urljoin(r.url, node.get('href', ''))
-        label = node.get_text(' ', strip=True)
-        if not official(full) or not urlparse(full).path.lower().endswith('.pdf'):
-            continue
-        if 'æäº¤ç´éå' in label:
-            kind = 'transactions'
-        elif 'è¡¨åå½¢å¼' in label and not special:
-            kind = 'status_table'
-        elif 'ç´æå­' in label and not special:
-            kind = 'status_text'
-        else:
-            continue
-        if full not in seen:
-            seen.add(full)
-            links.append({'url':full,'label':label,'kind':kind})
+    # The normal HOS sale and the special sale have different filenames.
+    # Use an exact allow-list; never mix special-sale status PDFs into HOS2025.
+    slug = Path(urlparse(url).path).stem
+    key = next((k for k, v in SLUGS.items() if v == slug), None)
+    if key is None:
+        raise ValueError('Unknown project page: ' + url)
+    host = 'https://www.housingauthority.gov.hk'
+    status_base = host + '/mini-site/hos2025/common/pdf/status/'
+    tx_base = host + '/hos/common/pdf/transactions/'
+    expected = {}
+    tx_name = 'transactions-' + key.lower() + '.pdf'
+    expected[tx_name] = ('transactions', tx_base + tx_name)
+    for i in range(EXPECTED[key]):
+        prefix = 'status-' + slug + '-' + chr(97 + i)
+        for suffix, kind in (('.pdf', 'status_table'), ('-text.pdf', 'status_text')):
+            name = prefix + suffix
+            expected[name] = (kind, status_base + name)
+
+    found = {}
+    try:
+        # Some official pages first show a cookie/redirect page.
+        r = fetch(url + '?query=skipcookies')
+        soup = BeautifulSoup(r.content, 'html.parser')
+        for a in soup.find_all('a', href=True):
+            full = urljoin(r.url, a['href'])
+            name = Path(urlparse(full).path).name.lower()
+            if official(full) and name in expected:
+                found[name] = full
+        print('DISCOVERY:', key, len(found), '/', len(expected), 'matched official links')
+    except Exception as exc:
+        print('DISCOVERY WARNING:', key, repr(exc))
+    # Only known official URLs. Every response still has to pass fetch(),
+    # PDF validation, extraction, full-block checks and parse.py validation.
+    links = []
+    for name, (kind, direct) in expected.items():
+        full = found.get(name, direct)
+        if name not in found:
+            print('DIRECT OFFICIAL PDF:', full)
+        links.append({'url': full, 'label': name, 'kind': kind})
     return links
 
 def sha(blob):
@@ -105,7 +114,7 @@ def download_pdf(project, item, old_hashes, old_meta):
     response = fetch(url)
     blob = response.content
     if not blob.startswith(b'%PDF-'):
-        raise ValueError('Response is not a valid PDF')
+        raise ValueError('Response is not a valid PDF; final URL=' + response.url + '; content-type=' + str(response.headers.get('Content-Type', 'unknown')))
     digest = sha(blob)
     filename = re.sub(r'[^A-Za-z0-9._-]', '_', Path(urlparse(url).path).name)
     folder = DOWNLOADS / project['key']
