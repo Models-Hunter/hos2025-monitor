@@ -1,10 +1,10 @@
 「出售居者有其屋計劃單位 2025」, 最新銷售情況: 
-最後更新日期: 2026年12月07日 19時41分
+最後更新日期: 2026年12月08日 14時27分
 屋苑: 朗風苑 C座
 地址: 朗風街18號
-剩餘單位數目: 45
+剩餘單位數目: 25
 以下為申請類別的尚餘配額/可選單位數目: 
-其他家庭申請者: 262
+其他家庭申請者: 202
 以下為未售單位: 
 3樓單位2, 
 3樓單位3, 
@@ -22,25 +22,29 @@
 7樓單位6, 
 7樓單位11, 
 8樓單位11, 
-9樓單位2, 
 9樓單位6, 
 9樓單位11, 
-10樓單位6, 
 10樓單位11, 
-11樓單位6, 
-11樓單位11, 
 12樓單位11, 
-13樓單位2, 
 13樓單位11, 
-
 14樓單位2, 
 14樓單位6, 
 14樓單位11, 
+17樓單位11.
+
+以下為已選單位: 
+9樓單位2, 
+10樓單位6, 
+11樓單位6, 
+11樓單位11, 
+13樓單位2, 
+13樓單位6, 
 15樓單位2, 
 15樓單位11, 
+16樓單位2, 
 17樓單位2, 
-17樓單位11, 
 18樓單位11, 
+20樓單位11, 
 21樓單位11, 
 23樓單位11, 
 24樓單位2, 
@@ -51,12 +55,8 @@
 34樓單位2, 
 34樓單位11, 
 35樓單位11, 
+37樓單位2, 
 40樓單位11.
-以下為已選單位: 
-13樓單位6, 
-16樓單位2, 
-20樓單位11, 
-37樓單位2.
 以下為已售單位: 
 3樓單位1, 
 3樓單位4, 
@@ -363,12 +363,12 @@
 40樓單位10.
 
 ‘Sale of Home Ownership Scheme Flats 2025’. The latest sales status is as follows: 
-Last Modified Date: December 07, 2026 at 19:41. 
+Last Modified Date: December 08, 2026 at 14:27. 
 Court: LONG FUNG COURT BLOCK C. 
 Address: 18 Long Fung Street. 
-Number of remaining flat(s): 45. 
+Number of remaining flat(s): 25. 
 The following are Quota / flat(s) available for application categories: 
-Other Family Applicants: 262. 
+Other Family Applicants: 202. 
 The following flats are available: 
 Flat 2 3rd Floor, 
 Flat 3 3rd Floor, 
@@ -386,25 +386,29 @@ Flat 2 7th Floor,
 Flat 6 7th Floor, 
 Flat 11 7th Floor, 
 Flat 11 8th Floor, 
-Flat 2 9th Floor, 
 Flat 6 9th Floor, 
 Flat 11 9th Floor, 
-Flat 6 10th Floor, 
 Flat 11 10th Floor, 
-Flat 6 11th Floor, 
-Flat 11 11th Floor, 
 Flat 11 12th Floor, 
-Flat 2 13th Floor, 
 Flat 11 13th Floor, 
-
 Flat 2 14th Floor, 
 Flat 6 14th Floor, 
 Flat 11 14th Floor, 
+Flat 11 17th Floor.
+
+The following flats were selected: 
+Flat 2 9th Floor, 
+Flat 6 10th Floor, 
+Flat 6 11th Floor, 
+Flat 11 11th Floor, 
+Flat 2 13th Floor, 
+Flat 6 13th Floor, 
 Flat 2 15th Floor, 
 Flat 11 15th Floor, 
+Flat 2 16th Floor, 
 Flat 2 17th Floor, 
-Flat 11 17th Floor, 
 Flat 11 18th Floor, 
+Flat 11 20th Floor, 
 Flat 11 21st Floor, 
 Flat 11 23rd Floor, 
 Flat 2 24th Floor, 
@@ -415,12 +419,8 @@ Flat 11 32nd Floor,
 Flat 2 34th Floor, 
 Flat 11 34th Floor, 
 Flat 11 35th Floor, 
+Flat 2 37th Floor, 
 Flat 11 40th Floor.
-The following flats were selected: 
-Flat 6 13th Floor, 
-Flat 2 16th Floor, 
-Flat 11 20th Floor, 
-Flat 2 37th Floor.
 The following flats were sold: 
 Flat 1 3rd Floor, 
 Flat 4 3rd Floor, 

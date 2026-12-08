@@ -8689,6 +8689,270 @@ BLOCK D
 1293 07-12-2026 D 座
 BLOCK D
 9 13 2,491,600.00 - -
+1294 08-12-2026 A 座
+BLOCK A
+20 2 2,408,000.00 - -
+1295 08-12-2026 A 座
+BLOCK A
+28 2 2,456,800.00 - -
+1296 08-12-2026 A 座
+BLOCK A
+29 12 2,538,900.00 - -
+1297 08-12-2026 A 座
+BLOCK A
+29 9 1,916,400.00 - -
+1298 08-12-2026 A 座
+BLOCK A
+31 8 2,553,800.00 - -
+1299 08-12-2026 A 座
+BLOCK A
+7 12 2,357,100.00 - -
+1300 08-12-2026 A 座
+BLOCK A
+9 11 2,377,500.00 - -
+1301 08-12-2026 A 座
+BLOCK A
+9 12 2,379,600.00 - -
+1302 08-12-2026 B 座
+BLOCK B
+22 10 2,461,600.00 - -
+(A)
+編號
+Serial
+No.
+(B)
+買賣協議的日期
+(日-月-年)
+Date of
+Agreement for
+Sale and Purchase
+(ASP)
+(DD-MM-YYYY)
+(C)
+撤銷買賣協議的日期
+(如適用)
+(日-月-年)
+Date of cancellation of
+ASP (if applicable)
+(DD-MM-YYYY)
+(D)
+住宅物業的描述
+Description of
+Residential Property
+座
+Block
+樓層
+Floor
+單位
+Unit
+(E)
+成交金額
+Transaction
+Price
+($)
+(F)
+售價修改的
+細節及日期
+(日-月-年)
+Details and date
+(DD-MM-YYYY) of
+any revision of price
+(G)
+支付條款
+Terms of Payment
+1303 08-12-2026 B 座
+BLOCK B
+23 2 2,613,300.00 - -
+1304 08-12-2026 B 座
+BLOCK B
+25 10 2,481,700.00 - -
+1305 08-12-2026 B 座
+BLOCK B
+29 11 2,513,300.00 - -
+1306 08-12-2026 B 座
+BLOCK B
+32 11 2,528,000.00 - -
+1307 08-12-2026 B 座
+BLOCK B
+33 10 2,525,300.00 - -
+1308 08-12-2026 B 座
+BLOCK B
+33 11 2,532,200.00 - -
+1309 08-12-2026 B 座
+BLOCK B
+35 10 2,533,700.00 - -
+1310 08-12-2026 B 座
+BLOCK B
+38 11 2,553,200.00 - -
+1311 08-12-2026 B 座
+BLOCK B
+39 10 2,550,500.00 - -
+1312 08-12-2026 B 座
+BLOCK B
+4 3 2,448,900.00 - -
+1313 08-12-2026 C 座
+BLOCK C
+10 6 2,511,300.00 - -
+1314 08-12-2026 C 座
+BLOCK C
+11 11 2,405,600.00 - -
+(A)
+編號
+Serial
+No.
+(B)
+買賣協議的日期
+(日-月-年)
+Date of
+Agreement for
+Sale and Purchase
+(ASP)
+(DD-MM-YYYY)
+(C)
+撤銷買賣協議的日期
+(如適用)
+(日-月-年)
+Date of cancellation of
+ASP (if applicable)
+(DD-MM-YYYY)
+(D)
+住宅物業的描述
+Description of
+Residential Property
+座
+Block
+樓層
+Floor
+單位
+Unit
+(E)
+成交金額
+Transaction
+Price
+($)
+(F)
+售價修改的
+細節及日期
+(日-月-年)
+Details and date
+(DD-MM-YYYY) of
+any revision of price
+(G)
+支付條款
+Terms of Payment
+1315 08-12-2026 C 座
+BLOCK C
+11 6 2,521,700.00 - -
+1316 08-12-2026 C 座
+BLOCK C
+13 2 2,527,900.00 - -
+1317 08-12-2026 C 座
+BLOCK C
+13 6 2,538,300.00 - -
+1318 08-12-2026 C 座
+BLOCK C
+15 2 2,544,500.00 - -
+1319 08-12-2026 C 座
+BLOCK C
+16 2 2,552,800.00 - -
+1320 08-12-2026 C 座
+BLOCK C
+17 2 2,561,100.00 - -
+1321 08-12-2026 C 座
+BLOCK C
+18 11 2,463,700.00 - -
+1322 08-12-2026 C 座
+BLOCK C
+20 11 2,480,300.00 - -
+1323 08-12-2026 C 座
+BLOCK C
+21 11 2,486,500.00 - -
+1324 08-12-2026 C 座
+BLOCK C
+23 11 2,498,900.00 - -
+1325 08-12-2026 C 座
+BLOCK C
+24 2 2,611,200.00 - -
+1326 08-12-2026 C 座
+BLOCK C
+27 11 2,523,700.00 - -
+(A)
+編號
+Serial
+No.
+(B)
+買賣協議的日期
+(日-月-年)
+Date of
+Agreement for
+Sale and Purchase
+(ASP)
+(DD-MM-YYYY)
+(C)
+撤銷買賣協議的日期
+(如適用)
+(日-月-年)
+Date of cancellation of
+ASP (if applicable)
+(DD-MM-YYYY)
+(D)
+住宅物業的描述
+Description of
+Residential Property
+座
+Block
+樓層
+Floor
+單位
+Unit
+(E)
+成交金額
+Transaction
+Price
+($)
+(F)
+售價修改的
+細節及日期
+(日-月-年)
+Details and date
+(DD-MM-YYYY) of
+any revision of price
+(G)
+支付條款
+Terms of Payment
+1327 08-12-2026 C 座
+BLOCK C
+31 2 2,653,200.00 - -
+1328 08-12-2026 C 座
+BLOCK C
+32 11 2,550,500.00 - -
+1329 08-12-2026 C 座
+BLOCK C
+35 11 2,562,800.00 - -
+1330 08-12-2026 C 座
+BLOCK C
+9 2 2,475,900.00 - -
+1331 08-12-2026 D 座
+BLOCK D
+11 4 2,482,000.00 - -
+1332 08-12-2026 D 座
+BLOCK D
+12 4 2,490,300.00 - -
+1333 08-12-2026 D 座
+BLOCK D
+24 4 2,581,500.00 - -
+1334 08-12-2026 D 座
+BLOCK D
+26 4 2,593,900.00 - -
+1335 08-12-2026 D 座
+BLOCK D
+30 4 2,618,700.00 - -
+1336 08-12-2026 D 座
+BLOCK D
+4 5 2,374,100.00 - -
+1337 08-12-2026 D 座
+BLOCK D
+40 9 2,492,800.00 - -
 第三部份 : 備註
 Part 3 : Remarks
 1. 在擁有人訂立買賣協議之後的1個工作日之內，賣方須在此記錄冊內記入該協議的日期。
@@ -8704,7 +8968,7 @@ The vendor should maintain this register until the first day on which the first 
 registered in the Land Registry.
 5. 下述互聯網可連結到此發展項目的價單: www.housingauthority.gov.hk/hos/2025/LongFung
 The price list of the development can be found in the following website: www.housingauthority.gov.hk/hos/2025/LongFung.
-更新日期及時間: 7PM, 07-12-2026
+更新日期及時間: 6PM, 08-12-2026
 (日-月-年)
-Date & Time of Update: 7PM, 07-12-2026
+Date & Time of Update: 6PM, 08-12-2026
 (DD-MM-YYYY)

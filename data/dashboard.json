@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:41:03.482469+08:00",
+  "generated_at": "2026-12-08T19:15:17.364511+08:00",
   "projects": [
     {
       "id": "KaiYeung",
@@ -9,7 +9,7 @@
       "blocks": [
         {
           "block": "A",
-          "updated": "2026年12月07日 19時41分",
+          "updated": "2026年12月08日 14時27分",
           "remaining": 60,
           "units": [
             {
@@ -1634,7 +1634,7 @@
         },
         {
           "block": "B",
-          "updated": "2026年12月07日 19時41分",
+          "updated": "2026年12月08日 14時27分",
           "remaining": 50,
           "units": [
             {
@@ -16957,9 +16957,36 @@
           "floor": "32",
           "unit": "03",
           "price": 4711900.0
+        },
+        {
+          "serial": 1396,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "16",
+          "unit": "14",
+          "price": 3398200.0
+        },
+        {
+          "serial": 1397,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "33",
+          "unit": "28",
+          "price": 3886000.0
+        },
+        {
+          "serial": 1398,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "36",
+          "unit": "10",
+          "price": 4625400.0
         }
       ],
-      "transaction_count": 1395,
+      "transaction_count": 1398,
       "transactions_verified": false,
       "warnings": []
     },
@@ -16971,7 +16998,7 @@
       "blocks": [
         {
           "block": "A",
-          "updated": "2026年12月07日 19時41分",
+          "updated": "2026年12月08日 14時27分",
           "remaining": 22,
           "units": [
             {
@@ -18528,7 +18555,7 @@
         },
         {
           "block": "B",
-          "updated": "2026年12月07日 19時41分",
+          "updated": "2026年12月08日 14時27分",
           "remaining": 61,
           "units": [
             {
@@ -27259,13 +27286,13 @@
     {
       "id": "YingFai",
       "name": "影輝苑",
-      "remaining": 375,
+      "remaining": 340,
       "verified": true,
       "blocks": [
         {
           "block": "A",
-          "updated": "2026年12月07日 19時41分",
-          "remaining": 170,
+          "updated": "2026年12月08日 14時27分",
+          "remaining": 152,
           "units": [
             {
               "floor": "2",
@@ -27477,10 +27504,6 @@
             },
             {
               "floor": "12",
-              "unit": "06"
-            },
-            {
-              "floor": "12",
               "unit": "15"
             },
             {
@@ -27557,10 +27580,6 @@
             },
             {
               "floor": "17",
-              "unit": "05"
-            },
-            {
-              "floor": "17",
               "unit": "06"
             },
             {
@@ -27578,10 +27597,6 @@
             {
               "floor": "17",
               "unit": "18"
-            },
-            {
-              "floor": "18",
-              "unit": "05"
             },
             {
               "floor": "18",
@@ -27626,10 +27641,6 @@
             {
               "floor": "20",
               "unit": "06"
-            },
-            {
-              "floor": "20",
-              "unit": "12"
             },
             {
               "floor": "20",
@@ -27661,10 +27672,6 @@
             },
             {
               "floor": "22",
-              "unit": "12"
-            },
-            {
-              "floor": "22",
               "unit": "15"
             },
             {
@@ -27677,14 +27684,6 @@
             },
             {
               "floor": "23",
-              "unit": "05"
-            },
-            {
-              "floor": "23",
-              "unit": "06"
-            },
-            {
-              "floor": "23",
               "unit": "15"
             },
             {
@@ -27694,10 +27693,6 @@
             {
               "floor": "23",
               "unit": "18"
-            },
-            {
-              "floor": "24",
-              "unit": "05"
             },
             {
               "floor": "24",
@@ -27714,10 +27709,6 @@
             {
               "floor": "24",
               "unit": "17"
-            },
-            {
-              "floor": "25",
-              "unit": "06"
             },
             {
               "floor": "25",
@@ -27742,10 +27733,6 @@
             {
               "floor": "26",
               "unit": "18"
-            },
-            {
-              "floor": "27",
-              "unit": "06"
             },
             {
               "floor": "27",
@@ -27765,15 +27752,7 @@
             },
             {
               "floor": "28",
-              "unit": "15"
-            },
-            {
-              "floor": "28",
               "unit": "17"
-            },
-            {
-              "floor": "29",
-              "unit": "06"
             },
             {
               "floor": "29",
@@ -27786,10 +27765,6 @@
             {
               "floor": "29",
               "unit": "18"
-            },
-            {
-              "floor": "30",
-              "unit": "06"
             },
             {
               "floor": "30",
@@ -27806,10 +27781,6 @@
             {
               "floor": "30",
               "unit": "18"
-            },
-            {
-              "floor": "31",
-              "unit": "06"
             },
             {
               "floor": "31",
@@ -27854,10 +27825,6 @@
             {
               "floor": "33",
               "unit": "18"
-            },
-            {
-              "floor": "34",
-              "unit": "06"
             },
             {
               "floor": "34",
@@ -27905,14 +27872,6 @@
             },
             {
               "floor": "38",
-              "unit": "06"
-            },
-            {
-              "floor": "38",
-              "unit": "12"
-            },
-            {
-              "floor": "38",
               "unit": "15"
             },
             {
@@ -27922,10 +27881,6 @@
             {
               "floor": "38",
               "unit": "18"
-            },
-            {
-              "floor": "39",
-              "unit": "05"
             },
             {
               "floor": "39",
@@ -27948,17 +27903,89 @@
               "unit": "18"
             }
           ],
-          "available_count": 170,
-          "selected_count": 2,
+          "available_count": 152,
+          "selected_count": 20,
           "sold_count": 549,
           "selected_units": [
+            {
+              "floor": "12",
+              "unit": "06"
+            },
+            {
+              "floor": "17",
+              "unit": "05"
+            },
+            {
+              "floor": "18",
+              "unit": "05"
+            },
+            {
+              "floor": "20",
+              "unit": "12"
+            },
+            {
+              "floor": "22",
+              "unit": "12"
+            },
+            {
+              "floor": "23",
+              "unit": "05"
+            },
+            {
+              "floor": "23",
+              "unit": "06"
+            },
+            {
+              "floor": "24",
+              "unit": "05"
+            },
+            {
+              "floor": "25",
+              "unit": "06"
+            },
+            {
+              "floor": "27",
+              "unit": "06"
+            },
+            {
+              "floor": "28",
+              "unit": "15"
+            },
+            {
+              "floor": "29",
+              "unit": "06"
+            },
+            {
+              "floor": "30",
+              "unit": "06"
+            },
             {
               "floor": "31",
               "unit": "05"
             },
             {
+              "floor": "31",
+              "unit": "06"
+            },
+            {
               "floor": "32",
               "unit": "06"
+            },
+            {
+              "floor": "34",
+              "unit": "06"
+            },
+            {
+              "floor": "38",
+              "unit": "06"
+            },
+            {
+              "floor": "38",
+              "unit": "12"
+            },
+            {
+              "floor": "39",
+              "unit": "05"
             }
           ],
           "sold_units": [
@@ -30166,8 +30193,8 @@
         },
         {
           "block": "B",
-          "updated": "2026年12月07日 19時41分",
-          "remaining": 205,
+          "updated": "2026年12月08日 14時27分",
+          "remaining": 188,
           "units": [
             {
               "floor": "3",
@@ -30239,10 +30266,6 @@
             },
             {
               "floor": "5",
-              "unit": "12"
-            },
-            {
-              "floor": "5",
               "unit": "19"
             },
             {
@@ -30280,10 +30303,6 @@
             {
               "floor": "7",
               "unit": "07"
-            },
-            {
-              "floor": "7",
-              "unit": "12"
             },
             {
               "floor": "7",
@@ -30335,10 +30354,6 @@
             },
             {
               "floor": "9",
-              "unit": "12"
-            },
-            {
-              "floor": "9",
               "unit": "17"
             },
             {
@@ -30360,10 +30375,6 @@
             {
               "floor": "10",
               "unit": "07"
-            },
-            {
-              "floor": "10",
-              "unit": "12"
             },
             {
               "floor": "10",
@@ -30463,15 +30474,7 @@
             },
             {
               "floor": "14",
-              "unit": "05"
-            },
-            {
-              "floor": "14",
               "unit": "08"
-            },
-            {
-              "floor": "14",
-              "unit": "12"
             },
             {
               "floor": "14",
@@ -30503,10 +30506,6 @@
             },
             {
               "floor": "16",
-              "unit": "05"
-            },
-            {
-              "floor": "16",
               "unit": "07"
             },
             {
@@ -30523,10 +30522,6 @@
             },
             {
               "floor": "17",
-              "unit": "05"
-            },
-            {
-              "floor": "17",
               "unit": "07"
             },
             {
@@ -30544,10 +30539,6 @@
             {
               "floor": "18",
               "unit": "02"
-            },
-            {
-              "floor": "18",
-              "unit": "05"
             },
             {
               "floor": "18",
@@ -30572,10 +30563,6 @@
             {
               "floor": "19",
               "unit": "02"
-            },
-            {
-              "floor": "19",
-              "unit": "05"
             },
             {
               "floor": "19",
@@ -30656,10 +30643,6 @@
             {
               "floor": "22",
               "unit": "17"
-            },
-            {
-              "floor": "22",
-              "unit": "19"
             },
             {
               "floor": "22",
@@ -30802,10 +30785,6 @@
               "unit": "17"
             },
             {
-              "floor": "29",
-              "unit": "19"
-            },
-            {
               "floor": "30",
               "unit": "02"
             },
@@ -30880,10 +30859,6 @@
             {
               "floor": "33",
               "unit": "07"
-            },
-            {
-              "floor": "33",
-              "unit": "08"
             },
             {
               "floor": "33",
@@ -30904,10 +30879,6 @@
             {
               "floor": "34",
               "unit": "08"
-            },
-            {
-              "floor": "34",
-              "unit": "17"
             },
             {
               "floor": "34",
@@ -30939,10 +30910,6 @@
             },
             {
               "floor": "36",
-              "unit": "17"
-            },
-            {
-              "floor": "36",
               "unit": "19"
             },
             {
@@ -30955,15 +30922,7 @@
             },
             {
               "floor": "37",
-              "unit": "07"
-            },
-            {
-              "floor": "37",
               "unit": "17"
-            },
-            {
-              "floor": "37",
-              "unit": "19"
             },
             {
               "floor": "38",
@@ -30990,13 +30949,81 @@
               "unit": "20"
             }
           ],
-          "available_count": 205,
-          "selected_count": 1,
+          "available_count": 188,
+          "selected_count": 18,
           "sold_count": 481,
           "selected_units": [
             {
+              "floor": "5",
+              "unit": "12"
+            },
+            {
+              "floor": "7",
+              "unit": "12"
+            },
+            {
+              "floor": "9",
+              "unit": "12"
+            },
+            {
+              "floor": "10",
+              "unit": "12"
+            },
+            {
+              "floor": "14",
+              "unit": "05"
+            },
+            {
+              "floor": "14",
+              "unit": "12"
+            },
+            {
+              "floor": "16",
+              "unit": "05"
+            },
+            {
+              "floor": "17",
+              "unit": "05"
+            },
+            {
+              "floor": "18",
+              "unit": "05"
+            },
+            {
+              "floor": "19",
+              "unit": "05"
+            },
+            {
               "floor": "22",
               "unit": "12"
+            },
+            {
+              "floor": "22",
+              "unit": "19"
+            },
+            {
+              "floor": "29",
+              "unit": "19"
+            },
+            {
+              "floor": "33",
+              "unit": "08"
+            },
+            {
+              "floor": "34",
+              "unit": "17"
+            },
+            {
+              "floor": "36",
+              "unit": "17"
+            },
+            {
+              "floor": "37",
+              "unit": "07"
+            },
+            {
+              "floor": "37",
+              "unit": "19"
             }
           ],
           "sold_units": [
@@ -42372,22 +42399,265 @@
           "floor": "36",
           "unit": "08",
           "price": 2070000.0
+        },
+        {
+          "serial": 1050,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "12",
+          "unit": "06",
+          "price": 1999800.0
+        },
+        {
+          "serial": 1051,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "17",
+          "unit": "05",
+          "price": 2040100.0
+        },
+        {
+          "serial": 1052,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "18",
+          "unit": "05",
+          "price": 2046800.0
+        },
+        {
+          "serial": 1053,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "22",
+          "unit": "12",
+          "price": 2022500.0
+        },
+        {
+          "serial": 1054,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "23",
+          "unit": "05",
+          "price": 2075200.0
+        },
+        {
+          "serial": 1055,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "23",
+          "unit": "06",
+          "price": 2068400.0
+        },
+        {
+          "serial": 1056,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "27",
+          "unit": "06",
+          "price": 2088400.0
+        },
+        {
+          "serial": 1057,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "28",
+          "unit": "15",
+          "price": 1994500.0
+        },
+        {
+          "serial": 1058,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "30",
+          "unit": "06",
+          "price": 2103400.0
+        },
+        {
+          "serial": 1059,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "31",
+          "unit": "05",
+          "price": 2113600.0
+        },
+        {
+          "serial": 1060,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "32",
+          "unit": "06",
+          "price": 2110200.0
+        },
+        {
+          "serial": 1061,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "38",
+          "unit": "12",
+          "price": 2088900.0
+        },
+        {
+          "serial": 1062,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "38",
+          "unit": "06",
+          "price": 2130600.0
+        },
+        {
+          "serial": 1063,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "39",
+          "unit": "05",
+          "price": 2120600.0
+        },
+        {
+          "serial": 1064,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "10",
+          "unit": "12",
+          "price": 1987000.0
+        },
+        {
+          "serial": 1065,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "14",
+          "unit": "12",
+          "price": 2015900.0
+        },
+        {
+          "serial": 1066,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "14",
+          "unit": "05",
+          "price": 1959600.0
+        },
+        {
+          "serial": 1067,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "16",
+          "unit": "05",
+          "price": 1972800.0
+        },
+        {
+          "serial": 1068,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "17",
+          "unit": "05",
+          "price": 1979400.0
+        },
+        {
+          "serial": 1069,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "19",
+          "unit": "05",
+          "price": 2000900.0
+        },
+        {
+          "serial": 1070,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "22",
+          "unit": "12",
+          "price": 2082500.0
+        },
+        {
+          "serial": 1071,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "22",
+          "unit": "19",
+          "price": 2019700.0
+        },
+        {
+          "serial": 1072,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "29",
+          "unit": "19",
+          "price": 2058100.0
+        },
+        {
+          "serial": 1073,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "37",
+          "unit": "19",
+          "price": 2086900.0
+        },
+        {
+          "serial": 1074,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "37",
+          "unit": "07",
+          "price": 2070100.0
+        },
+        {
+          "serial": 1075,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "7",
+          "unit": "12",
+          "price": 1961500.0
+        },
+        {
+          "serial": 1076,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "9",
+          "unit": "12",
+          "price": 1978500.0
         }
       ],
-      "transaction_count": 1049,
+      "transaction_count": 1076,
       "transactions_verified": false,
       "warnings": []
     },
     {
       "id": "LongFung",
       "name": "朗風苑",
-      "remaining": 437,
+      "remaining": 377,
       "verified": true,
       "blocks": [
         {
           "block": "A",
-          "updated": "2026年12月07日 19時41分",
-          "remaining": 184,
+          "updated": "2026年12月08日 14時27分",
+          "remaining": 173,
           "units": [
             {
               "floor": "2",
@@ -42495,10 +42765,6 @@
             },
             {
               "floor": "5",
-              "unit": "10"
-            },
-            {
-              "floor": "5",
               "unit": "11"
             },
             {
@@ -42550,10 +42816,6 @@
               "unit": "08"
             },
             {
-              "floor": "7",
-              "unit": "11"
-            },
-            {
               "floor": "8",
               "unit": "02"
             },
@@ -42775,10 +43037,6 @@
             },
             {
               "floor": "20",
-              "unit": "02"
-            },
-            {
-              "floor": "20",
               "unit": "06"
             },
             {
@@ -42802,16 +43060,8 @@
               "unit": "08"
             },
             {
-              "floor": "21",
-              "unit": "09"
-            },
-            {
               "floor": "22",
               "unit": "01"
-            },
-            {
-              "floor": "22",
-              "unit": "02"
             },
             {
               "floor": "22",
@@ -42919,10 +43169,6 @@
             },
             {
               "floor": "28",
-              "unit": "02"
-            },
-            {
-              "floor": "28",
               "unit": "06"
             },
             {
@@ -42944,14 +43190,6 @@
             {
               "floor": "29",
               "unit": "07"
-            },
-            {
-              "floor": "29",
-              "unit": "09"
-            },
-            {
-              "floor": "29",
-              "unit": "12"
             },
             {
               "floor": "30",
@@ -42974,10 +43212,6 @@
               "unit": "07"
             },
             {
-              "floor": "31",
-              "unit": "08"
-            },
-            {
               "floor": "32",
               "unit": "02"
             },
@@ -43052,14 +43286,6 @@
             {
               "floor": "35",
               "unit": "07"
-            },
-            {
-              "floor": "35",
-              "unit": "08"
-            },
-            {
-              "floor": "36",
-              "unit": "02"
             },
             {
               "floor": "36",
@@ -43126,10 +43352,18 @@
               "unit": "08"
             }
           ],
-          "available_count": 184,
-          "selected_count": 3,
+          "available_count": 173,
+          "selected_count": 14,
           "sold_count": 230,
           "selected_units": [
+            {
+              "floor": "5",
+              "unit": "10"
+            },
+            {
+              "floor": "7",
+              "unit": "11"
+            },
             {
               "floor": "7",
               "unit": "12"
@@ -43141,6 +43375,42 @@
             {
               "floor": "9",
               "unit": "12"
+            },
+            {
+              "floor": "20",
+              "unit": "02"
+            },
+            {
+              "floor": "21",
+              "unit": "09"
+            },
+            {
+              "floor": "22",
+              "unit": "02"
+            },
+            {
+              "floor": "28",
+              "unit": "02"
+            },
+            {
+              "floor": "29",
+              "unit": "09"
+            },
+            {
+              "floor": "29",
+              "unit": "12"
+            },
+            {
+              "floor": "31",
+              "unit": "08"
+            },
+            {
+              "floor": "35",
+              "unit": "08"
+            },
+            {
+              "floor": "36",
+              "unit": "02"
             }
           ],
           "sold_units": [
@@ -44072,8 +44342,8 @@
         },
         {
           "block": "B",
-          "updated": "2026年12月07日 19時41分",
-          "remaining": 122,
+          "updated": "2026年12月08日 14時27分",
+          "remaining": 103,
           "units": [
             {
               "floor": "3",
@@ -44109,14 +44379,6 @@
             },
             {
               "floor": "4",
-              "unit": "03"
-            },
-            {
-              "floor": "4",
-              "unit": "04"
-            },
-            {
-              "floor": "4",
               "unit": "10"
             },
             {
@@ -44269,15 +44531,7 @@
             },
             {
               "floor": "14",
-              "unit": "11"
-            },
-            {
-              "floor": "14",
               "unit": "16"
-            },
-            {
-              "floor": "15",
-              "unit": "02"
             },
             {
               "floor": "15",
@@ -44294,10 +44548,6 @@
             {
               "floor": "16",
               "unit": "10"
-            },
-            {
-              "floor": "16",
-              "unit": "11"
             },
             {
               "floor": "17",
@@ -44353,10 +44603,6 @@
             },
             {
               "floor": "22",
-              "unit": "10"
-            },
-            {
-              "floor": "22",
               "unit": "16"
             },
             {
@@ -44366,10 +44612,6 @@
             {
               "floor": "23",
               "unit": "16"
-            },
-            {
-              "floor": "24",
-              "unit": "01"
             },
             {
               "floor": "24",
@@ -44385,10 +44627,6 @@
             },
             {
               "floor": "25",
-              "unit": "10"
-            },
-            {
-              "floor": "25",
               "unit": "16"
             },
             {
@@ -44397,10 +44635,6 @@
             },
             {
               "floor": "26",
-              "unit": "10"
-            },
-            {
-              "floor": "27",
               "unit": "10"
             },
             {
@@ -44417,10 +44651,6 @@
             },
             {
               "floor": "29",
-              "unit": "11"
-            },
-            {
-              "floor": "29",
               "unit": "16"
             },
             {
@@ -44438,10 +44668,6 @@
             {
               "floor": "31",
               "unit": "01"
-            },
-            {
-              "floor": "31",
-              "unit": "10"
             },
             {
               "floor": "31",
@@ -44452,20 +44678,8 @@
               "unit": "01"
             },
             {
-              "floor": "32",
-              "unit": "11"
-            },
-            {
               "floor": "33",
               "unit": "01"
-            },
-            {
-              "floor": "33",
-              "unit": "10"
-            },
-            {
-              "floor": "33",
-              "unit": "11"
             },
             {
               "floor": "34",
@@ -44482,10 +44696,6 @@
             {
               "floor": "35",
               "unit": "01"
-            },
-            {
-              "floor": "35",
-              "unit": "10"
             },
             {
               "floor": "35",
@@ -44513,10 +44723,6 @@
             },
             {
               "floor": "37",
-              "unit": "10"
-            },
-            {
-              "floor": "37",
               "unit": "11"
             },
             {
@@ -44525,19 +44731,7 @@
             },
             {
               "floor": "38",
-              "unit": "01"
-            },
-            {
-              "floor": "38",
-              "unit": "11"
-            },
-            {
-              "floor": "38",
               "unit": "16"
-            },
-            {
-              "floor": "39",
-              "unit": "10"
             },
             {
               "floor": "39",
@@ -44564,17 +44758,93 @@
               "unit": "16"
             }
           ],
-          "available_count": 122,
-          "selected_count": 2,
+          "available_count": 103,
+          "selected_count": 21,
           "sold_count": 379,
           "selected_units": [
+            {
+              "floor": "4",
+              "unit": "03"
+            },
+            {
+              "floor": "4",
+              "unit": "04"
+            },
+            {
+              "floor": "14",
+              "unit": "11"
+            },
+            {
+              "floor": "15",
+              "unit": "02"
+            },
+            {
+              "floor": "16",
+              "unit": "11"
+            },
             {
               "floor": "17",
               "unit": "02"
             },
             {
+              "floor": "22",
+              "unit": "10"
+            },
+            {
               "floor": "23",
               "unit": "02"
+            },
+            {
+              "floor": "24",
+              "unit": "01"
+            },
+            {
+              "floor": "25",
+              "unit": "10"
+            },
+            {
+              "floor": "27",
+              "unit": "10"
+            },
+            {
+              "floor": "29",
+              "unit": "11"
+            },
+            {
+              "floor": "31",
+              "unit": "10"
+            },
+            {
+              "floor": "32",
+              "unit": "11"
+            },
+            {
+              "floor": "33",
+              "unit": "10"
+            },
+            {
+              "floor": "33",
+              "unit": "11"
+            },
+            {
+              "floor": "35",
+              "unit": "10"
+            },
+            {
+              "floor": "37",
+              "unit": "10"
+            },
+            {
+              "floor": "38",
+              "unit": "01"
+            },
+            {
+              "floor": "38",
+              "unit": "11"
+            },
+            {
+              "floor": "39",
+              "unit": "10"
             }
           ],
           "sold_units": [
@@ -46102,8 +46372,8 @@
         },
         {
           "block": "C",
-          "updated": "2026年12月07日 19時41分",
-          "remaining": 45,
+          "updated": "2026年12月08日 14時27分",
+          "remaining": 25,
           "units": [
             {
               "floor": "3",
@@ -46171,10 +46441,6 @@
             },
             {
               "floor": "9",
-              "unit": "02"
-            },
-            {
-              "floor": "9",
               "unit": "06"
             },
             {
@@ -46183,18 +46449,6 @@
             },
             {
               "floor": "10",
-              "unit": "06"
-            },
-            {
-              "floor": "10",
-              "unit": "11"
-            },
-            {
-              "floor": "11",
-              "unit": "06"
-            },
-            {
-              "floor": "11",
               "unit": "11"
             },
             {
@@ -46203,10 +46457,6 @@
             },
             {
               "floor": "13",
-              "unit": "02"
-            },
-            {
-              "floor": "13",
               "unit": "11"
             },
             {
@@ -46222,6 +46472,39 @@
               "unit": "11"
             },
             {
+              "floor": "17",
+              "unit": "11"
+            }
+          ],
+          "available_count": 25,
+          "selected_count": 24,
+          "sold_count": 294,
+          "selected_units": [
+            {
+              "floor": "9",
+              "unit": "02"
+            },
+            {
+              "floor": "10",
+              "unit": "06"
+            },
+            {
+              "floor": "11",
+              "unit": "06"
+            },
+            {
+              "floor": "11",
+              "unit": "11"
+            },
+            {
+              "floor": "13",
+              "unit": "02"
+            },
+            {
+              "floor": "13",
+              "unit": "06"
+            },
+            {
               "floor": "15",
               "unit": "02"
             },
@@ -46230,15 +46513,19 @@
               "unit": "11"
             },
             {
-              "floor": "17",
+              "floor": "16",
               "unit": "02"
             },
             {
               "floor": "17",
-              "unit": "11"
+              "unit": "02"
             },
             {
               "floor": "18",
+              "unit": "11"
+            },
+            {
+              "floor": "20",
               "unit": "11"
             },
             {
@@ -46282,29 +46569,12 @@
               "unit": "11"
             },
             {
-              "floor": "40",
-              "unit": "11"
-            }
-          ],
-          "available_count": 45,
-          "selected_count": 4,
-          "sold_count": 294,
-          "selected_units": [
-            {
-              "floor": "13",
-              "unit": "06"
-            },
-            {
-              "floor": "16",
-              "unit": "02"
-            },
-            {
-              "floor": "20",
-              "unit": "11"
-            },
-            {
               "floor": "37",
               "unit": "02"
+            },
+            {
+              "floor": "40",
+              "unit": "11"
             }
           ],
           "sold_units": [
@@ -47492,8 +47762,8 @@
         },
         {
           "block": "D",
-          "updated": "2026年12月07日 19時41分",
-          "remaining": 86,
+          "updated": "2026年12月08日 14時27分",
+          "remaining": 76,
           "units": [
             {
               "floor": "3",
@@ -47521,10 +47791,6 @@
             },
             {
               "floor": "4",
-              "unit": "05"
-            },
-            {
-              "floor": "4",
               "unit": "06"
             },
             {
@@ -47548,14 +47814,6 @@
               "unit": "04"
             },
             {
-              "floor": "5",
-              "unit": "05"
-            },
-            {
-              "floor": "5",
-              "unit": "09"
-            },
-            {
               "floor": "6",
               "unit": "01"
             },
@@ -47594,10 +47852,6 @@
             {
               "floor": "9",
               "unit": "01"
-            },
-            {
-              "floor": "9",
-              "unit": "04"
             },
             {
               "floor": "9",
@@ -47605,15 +47859,7 @@
             },
             {
               "floor": "10",
-              "unit": "04"
-            },
-            {
-              "floor": "10",
               "unit": "14"
-            },
-            {
-              "floor": "11",
-              "unit": "04"
             },
             {
               "floor": "11",
@@ -47622,10 +47868,6 @@
             {
               "floor": "12",
               "unit": "01"
-            },
-            {
-              "floor": "12",
-              "unit": "04"
             },
             {
               "floor": "12",
@@ -47634,10 +47876,6 @@
             {
               "floor": "13",
               "unit": "01"
-            },
-            {
-              "floor": "13",
-              "unit": "04"
             },
             {
               "floor": "13",
@@ -47646,10 +47884,6 @@
             {
               "floor": "14",
               "unit": "01"
-            },
-            {
-              "floor": "14",
-              "unit": "04"
             },
             {
               "floor": "14",
@@ -47833,17 +48067,49 @@
             },
             {
               "floor": "40",
-              "unit": "09"
-            },
-            {
-              "floor": "40",
               "unit": "14"
             }
           ],
-          "available_count": 86,
-          "selected_count": 3,
+          "available_count": 76,
+          "selected_count": 13,
           "sold_count": 378,
           "selected_units": [
+            {
+              "floor": "4",
+              "unit": "05"
+            },
+            {
+              "floor": "5",
+              "unit": "05"
+            },
+            {
+              "floor": "5",
+              "unit": "09"
+            },
+            {
+              "floor": "9",
+              "unit": "04"
+            },
+            {
+              "floor": "10",
+              "unit": "04"
+            },
+            {
+              "floor": "11",
+              "unit": "04"
+            },
+            {
+              "floor": "12",
+              "unit": "04"
+            },
+            {
+              "floor": "13",
+              "unit": "04"
+            },
+            {
+              "floor": "14",
+              "unit": "04"
+            },
             {
               "floor": "24",
               "unit": "04"
@@ -47855,6 +48121,10 @@
             {
               "floor": "30",
               "unit": "04"
+            },
+            {
+              "floor": "40",
+              "unit": "09"
             }
           ],
           "sold_units": [
@@ -61014,21 +61284,417 @@
           "floor": "9",
           "unit": "13",
           "price": 2491600.0
+        },
+        {
+          "serial": 1294,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "20",
+          "unit": "02",
+          "price": 2408000.0
+        },
+        {
+          "serial": 1295,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "28",
+          "unit": "02",
+          "price": 2456800.0
+        },
+        {
+          "serial": 1296,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "29",
+          "unit": "12",
+          "price": 2538900.0
+        },
+        {
+          "serial": 1297,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "29",
+          "unit": "09",
+          "price": 1916400.0
+        },
+        {
+          "serial": 1298,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "31",
+          "unit": "08",
+          "price": 2553800.0
+        },
+        {
+          "serial": 1299,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "7",
+          "unit": "12",
+          "price": 2357100.0
+        },
+        {
+          "serial": 1300,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "9",
+          "unit": "11",
+          "price": 2377500.0
+        },
+        {
+          "serial": 1301,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "9",
+          "unit": "12",
+          "price": 2379600.0
+        },
+        {
+          "serial": 1302,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "22",
+          "unit": "10",
+          "price": 2461600.0
+        },
+        {
+          "serial": 1303,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "23",
+          "unit": "02",
+          "price": 2613300.0
+        },
+        {
+          "serial": 1304,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "25",
+          "unit": "10",
+          "price": 2481700.0
+        },
+        {
+          "serial": 1305,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "29",
+          "unit": "11",
+          "price": 2513300.0
+        },
+        {
+          "serial": 1306,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "32",
+          "unit": "11",
+          "price": 2528000.0
+        },
+        {
+          "serial": 1307,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "33",
+          "unit": "10",
+          "price": 2525300.0
+        },
+        {
+          "serial": 1308,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "33",
+          "unit": "11",
+          "price": 2532200.0
+        },
+        {
+          "serial": 1309,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "35",
+          "unit": "10",
+          "price": 2533700.0
+        },
+        {
+          "serial": 1310,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "38",
+          "unit": "11",
+          "price": 2553200.0
+        },
+        {
+          "serial": 1311,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "39",
+          "unit": "10",
+          "price": 2550500.0
+        },
+        {
+          "serial": 1312,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "4",
+          "unit": "03",
+          "price": 2448900.0
+        },
+        {
+          "serial": 1313,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "10",
+          "unit": "06",
+          "price": 2511300.0
+        },
+        {
+          "serial": 1314,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "11",
+          "unit": "11",
+          "price": 2405600.0
+        },
+        {
+          "serial": 1315,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "11",
+          "unit": "06",
+          "price": 2521700.0
+        },
+        {
+          "serial": 1316,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "13",
+          "unit": "02",
+          "price": 2527900.0
+        },
+        {
+          "serial": 1317,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "13",
+          "unit": "06",
+          "price": 2538300.0
+        },
+        {
+          "serial": 1318,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "15",
+          "unit": "02",
+          "price": 2544500.0
+        },
+        {
+          "serial": 1319,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "16",
+          "unit": "02",
+          "price": 2552800.0
+        },
+        {
+          "serial": 1320,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "17",
+          "unit": "02",
+          "price": 2561100.0
+        },
+        {
+          "serial": 1321,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "18",
+          "unit": "11",
+          "price": 2463700.0
+        },
+        {
+          "serial": 1322,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "20",
+          "unit": "11",
+          "price": 2480300.0
+        },
+        {
+          "serial": 1323,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "21",
+          "unit": "11",
+          "price": 2486500.0
+        },
+        {
+          "serial": 1324,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "23",
+          "unit": "11",
+          "price": 2498900.0
+        },
+        {
+          "serial": 1325,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "24",
+          "unit": "02",
+          "price": 2611200.0
+        },
+        {
+          "serial": 1326,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "27",
+          "unit": "11",
+          "price": 2523700.0
+        },
+        {
+          "serial": 1327,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "31",
+          "unit": "02",
+          "price": 2653200.0
+        },
+        {
+          "serial": 1328,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "32",
+          "unit": "11",
+          "price": 2550500.0
+        },
+        {
+          "serial": 1329,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "35",
+          "unit": "11",
+          "price": 2562800.0
+        },
+        {
+          "serial": 1330,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "9",
+          "unit": "02",
+          "price": 2475900.0
+        },
+        {
+          "serial": 1331,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "11",
+          "unit": "04",
+          "price": 2482000.0
+        },
+        {
+          "serial": 1332,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "12",
+          "unit": "04",
+          "price": 2490300.0
+        },
+        {
+          "serial": 1333,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "24",
+          "unit": "04",
+          "price": 2581500.0
+        },
+        {
+          "serial": 1334,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "26",
+          "unit": "04",
+          "price": 2593900.0
+        },
+        {
+          "serial": 1335,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "30",
+          "unit": "04",
+          "price": 2618700.0
+        },
+        {
+          "serial": 1336,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "4",
+          "unit": "05",
+          "price": 2374100.0
+        },
+        {
+          "serial": 1337,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "40",
+          "unit": "09",
+          "price": 2492800.0
         }
       ],
-      "transaction_count": 1293,
+      "transaction_count": 1337,
       "transactions_verified": false,
       "warnings": []
     },
     {
       "id": "YuFung",
       "name": "裕豐苑",
-      "remaining": 609,
+      "remaining": 542,
       "verified": true,
       "blocks": [
         {
           "block": "A",
-          "updated": "2026年12月07日 19時41分",
+          "updated": "2026年12月08日 14時27分",
           "remaining": 17,
           "units": [
             {
@@ -61666,8 +62332,8 @@
         },
         {
           "block": "B",
-          "updated": "2026年12月07日 19時41分",
-          "remaining": 140,
+          "updated": "2026年12月08日 14時27分",
+          "remaining": 113,
           "units": [
             {
               "floor": "2",
@@ -61759,10 +62425,6 @@
             },
             {
               "floor": "4",
-              "unit": "07"
-            },
-            {
-              "floor": "4",
               "unit": "08"
             },
             {
@@ -61819,10 +62481,6 @@
             },
             {
               "floor": "5",
-              "unit": "15"
-            },
-            {
-              "floor": "5",
               "unit": "17"
             },
             {
@@ -61840,10 +62498,6 @@
             {
               "floor": "6",
               "unit": "10"
-            },
-            {
-              "floor": "6",
-              "unit": "13"
             },
             {
               "floor": "6",
@@ -61871,10 +62525,6 @@
             },
             {
               "floor": "7",
-              "unit": "14"
-            },
-            {
-              "floor": "7",
               "unit": "17"
             },
             {
@@ -61884,14 +62534,6 @@
             {
               "floor": "8",
               "unit": "02"
-            },
-            {
-              "floor": "8",
-              "unit": "10"
-            },
-            {
-              "floor": "8",
-              "unit": "14"
             },
             {
               "floor": "8",
@@ -61908,22 +62550,10 @@
             {
               "floor": "9",
               "unit": "09"
-            },
-            {
-              "floor": "9",
-              "unit": "10"
-            },
-            {
-              "floor": "9",
-              "unit": "17"
             },
             {
               "floor": "10",
               "unit": "01"
-            },
-            {
-              "floor": "10",
-              "unit": "02"
             },
             {
               "floor": "10",
@@ -61940,10 +62570,6 @@
             {
               "floor": "11",
               "unit": "02"
-            },
-            {
-              "floor": "11",
-              "unit": "17"
             },
             {
               "floor": "12",
@@ -62024,10 +62650,6 @@
             {
               "floor": "17",
               "unit": "02"
-            },
-            {
-              "floor": "17",
-              "unit": "03"
             },
             {
               "floor": "18",
@@ -62042,16 +62664,8 @@
               "unit": "01"
             },
             {
-              "floor": "19",
-              "unit": "03"
-            },
-            {
               "floor": "20",
               "unit": "02"
-            },
-            {
-              "floor": "20",
-              "unit": "03"
             },
             {
               "floor": "21",
@@ -62072,10 +62686,6 @@
             {
               "floor": "23",
               "unit": "02"
-            },
-            {
-              "floor": "23",
-              "unit": "03"
             },
             {
               "floor": "23",
@@ -62107,19 +62717,7 @@
             },
             {
               "floor": "27",
-              "unit": "01"
-            },
-            {
-              "floor": "27",
               "unit": "02"
-            },
-            {
-              "floor": "27",
-              "unit": "03"
-            },
-            {
-              "floor": "28",
-              "unit": "01"
             },
             {
               "floor": "28",
@@ -62127,27 +62725,11 @@
             },
             {
               "floor": "29",
-              "unit": "01"
-            },
-            {
-              "floor": "29",
               "unit": "02"
             },
             {
               "floor": "30",
-              "unit": "01"
-            },
-            {
-              "floor": "30",
               "unit": "02"
-            },
-            {
-              "floor": "30",
-              "unit": "09"
-            },
-            {
-              "floor": "31",
-              "unit": "01"
             },
             {
               "floor": "31",
@@ -62167,23 +62749,11 @@
             },
             {
               "floor": "33",
-              "unit": "01"
-            },
-            {
-              "floor": "33",
               "unit": "02"
             },
             {
               "floor": "34",
-              "unit": "01"
-            },
-            {
-              "floor": "34",
               "unit": "02"
-            },
-            {
-              "floor": "34",
-              "unit": "03"
             },
             {
               "floor": "34",
@@ -62191,15 +62761,7 @@
             },
             {
               "floor": "35",
-              "unit": "01"
-            },
-            {
-              "floor": "35",
               "unit": "02"
-            },
-            {
-              "floor": "35",
-              "unit": "03"
             },
             {
               "floor": "35",
@@ -62219,10 +62781,6 @@
             },
             {
               "floor": "38",
-              "unit": "01"
-            },
-            {
-              "floor": "38",
               "unit": "02"
             },
             {
@@ -62230,16 +62788,80 @@
               "unit": "09"
             }
           ],
-          "available_count": 140,
-          "selected_count": 5,
+          "available_count": 113,
+          "selected_count": 32,
           "sold_count": 439,
           "selected_units": [
+            {
+              "floor": "4",
+              "unit": "07"
+            },
+            {
+              "floor": "5",
+              "unit": "15"
+            },
+            {
+              "floor": "6",
+              "unit": "13"
+            },
+            {
+              "floor": "7",
+              "unit": "14"
+            },
+            {
+              "floor": "8",
+              "unit": "10"
+            },
+            {
+              "floor": "8",
+              "unit": "14"
+            },
+            {
+              "floor": "9",
+              "unit": "10"
+            },
+            {
+              "floor": "9",
+              "unit": "17"
+            },
+            {
+              "floor": "10",
+              "unit": "02"
+            },
             {
               "floor": "10",
               "unit": "10"
             },
             {
+              "floor": "11",
+              "unit": "17"
+            },
+            {
+              "floor": "17",
+              "unit": "03"
+            },
+            {
               "floor": "18",
+              "unit": "03"
+            },
+            {
+              "floor": "19",
+              "unit": "03"
+            },
+            {
+              "floor": "20",
+              "unit": "03"
+            },
+            {
+              "floor": "23",
+              "unit": "03"
+            },
+            {
+              "floor": "27",
+              "unit": "01"
+            },
+            {
+              "floor": "27",
               "unit": "03"
             },
             {
@@ -62247,8 +62869,52 @@
               "unit": "17"
             },
             {
+              "floor": "28",
+              "unit": "01"
+            },
+            {
+              "floor": "29",
+              "unit": "01"
+            },
+            {
+              "floor": "30",
+              "unit": "01"
+            },
+            {
+              "floor": "30",
+              "unit": "09"
+            },
+            {
               "floor": "30",
               "unit": "17"
+            },
+            {
+              "floor": "31",
+              "unit": "01"
+            },
+            {
+              "floor": "33",
+              "unit": "01"
+            },
+            {
+              "floor": "34",
+              "unit": "01"
+            },
+            {
+              "floor": "34",
+              "unit": "03"
+            },
+            {
+              "floor": "35",
+              "unit": "01"
+            },
+            {
+              "floor": "35",
+              "unit": "03"
+            },
+            {
+              "floor": "38",
+              "unit": "01"
             },
             {
               "floor": "38",
@@ -64020,8 +64686,8 @@
         },
         {
           "block": "C",
-          "updated": "2026年12月07日 19時41分",
-          "remaining": 218,
+          "updated": "2026年12月08日 14時27分",
+          "remaining": 186,
           "units": [
             {
               "floor": "2",
@@ -64185,10 +64851,6 @@
             },
             {
               "floor": "4",
-              "unit": "15"
-            },
-            {
-              "floor": "4",
               "unit": "16"
             },
             {
@@ -64245,10 +64907,6 @@
             },
             {
               "floor": "6",
-              "unit": "09"
-            },
-            {
-              "floor": "6",
               "unit": "10"
             },
             {
@@ -64288,14 +64946,6 @@
               "unit": "12"
             },
             {
-              "floor": "7",
-              "unit": "13"
-            },
-            {
-              "floor": "7",
-              "unit": "16"
-            },
-            {
               "floor": "8",
               "unit": "01"
             },
@@ -64318,6 +64968,499 @@
             {
               "floor": "8",
               "unit": "12"
+            },
+            {
+              "floor": "9",
+              "unit": "01"
+            },
+            {
+              "floor": "9",
+              "unit": "02"
+            },
+            {
+              "floor": "9",
+              "unit": "03"
+            },
+            {
+              "floor": "9",
+              "unit": "10"
+            },
+            {
+              "floor": "9",
+              "unit": "11"
+            },
+            {
+              "floor": "9",
+              "unit": "12"
+            },
+            {
+              "floor": "10",
+              "unit": "01"
+            },
+            {
+              "floor": "10",
+              "unit": "02"
+            },
+            {
+              "floor": "10",
+              "unit": "06"
+            },
+            {
+              "floor": "10",
+              "unit": "10"
+            },
+            {
+              "floor": "10",
+              "unit": "12"
+            },
+            {
+              "floor": "11",
+              "unit": "02"
+            },
+            {
+              "floor": "11",
+              "unit": "03"
+            },
+            {
+              "floor": "11",
+              "unit": "06"
+            },
+            {
+              "floor": "11",
+              "unit": "10"
+            },
+            {
+              "floor": "11",
+              "unit": "11"
+            },
+            {
+              "floor": "11",
+              "unit": "12"
+            },
+            {
+              "floor": "12",
+              "unit": "01"
+            },
+            {
+              "floor": "12",
+              "unit": "02"
+            },
+            {
+              "floor": "12",
+              "unit": "06"
+            },
+            {
+              "floor": "12",
+              "unit": "10"
+            },
+            {
+              "floor": "12",
+              "unit": "11"
+            },
+            {
+              "floor": "13",
+              "unit": "02"
+            },
+            {
+              "floor": "13",
+              "unit": "03"
+            },
+            {
+              "floor": "13",
+              "unit": "06"
+            },
+            {
+              "floor": "13",
+              "unit": "11"
+            },
+            {
+              "floor": "13",
+              "unit": "12"
+            },
+            {
+              "floor": "14",
+              "unit": "02"
+            },
+            {
+              "floor": "14",
+              "unit": "03"
+            },
+            {
+              "floor": "14",
+              "unit": "06"
+            },
+            {
+              "floor": "14",
+              "unit": "10"
+            },
+            {
+              "floor": "14",
+              "unit": "11"
+            },
+            {
+              "floor": "14",
+              "unit": "12"
+            },
+            {
+              "floor": "15",
+              "unit": "01"
+            },
+            {
+              "floor": "15",
+              "unit": "02"
+            },
+            {
+              "floor": "15",
+              "unit": "03"
+            },
+            {
+              "floor": "15",
+              "unit": "10"
+            },
+            {
+              "floor": "15",
+              "unit": "12"
+            },
+            {
+              "floor": "16",
+              "unit": "01"
+            },
+            {
+              "floor": "16",
+              "unit": "02"
+            },
+            {
+              "floor": "16",
+              "unit": "11"
+            },
+            {
+              "floor": "16",
+              "unit": "12"
+            },
+            {
+              "floor": "17",
+              "unit": "01"
+            },
+            {
+              "floor": "17",
+              "unit": "02"
+            },
+            {
+              "floor": "17",
+              "unit": "06"
+            },
+            {
+              "floor": "17",
+              "unit": "10"
+            },
+            {
+              "floor": "17",
+              "unit": "11"
+            },
+            {
+              "floor": "18",
+              "unit": "01"
+            },
+            {
+              "floor": "18",
+              "unit": "02"
+            },
+            {
+              "floor": "18",
+              "unit": "06"
+            },
+            {
+              "floor": "18",
+              "unit": "11"
+            },
+            {
+              "floor": "18",
+              "unit": "12"
+            },
+            {
+              "floor": "19",
+              "unit": "01"
+            },
+            {
+              "floor": "19",
+              "unit": "02"
+            },
+            {
+              "floor": "19",
+              "unit": "06"
+            },
+            {
+              "floor": "19",
+              "unit": "10"
+            },
+            {
+              "floor": "19",
+              "unit": "11"
+            },
+            {
+              "floor": "19",
+              "unit": "12"
+            },
+            {
+              "floor": "20",
+              "unit": "06"
+            },
+            {
+              "floor": "20",
+              "unit": "10"
+            },
+            {
+              "floor": "20",
+              "unit": "12"
+            },
+            {
+              "floor": "21",
+              "unit": "02"
+            },
+            {
+              "floor": "21",
+              "unit": "06"
+            },
+            {
+              "floor": "21",
+              "unit": "11"
+            },
+            {
+              "floor": "21",
+              "unit": "12"
+            },
+            {
+              "floor": "22",
+              "unit": "02"
+            },
+            {
+              "floor": "22",
+              "unit": "06"
+            },
+            {
+              "floor": "22",
+              "unit": "11"
+            },
+            {
+              "floor": "23",
+              "unit": "02"
+            },
+            {
+              "floor": "23",
+              "unit": "11"
+            },
+            {
+              "floor": "24",
+              "unit": "02"
+            },
+            {
+              "floor": "24",
+              "unit": "06"
+            },
+            {
+              "floor": "24",
+              "unit": "11"
+            },
+            {
+              "floor": "24",
+              "unit": "12"
+            },
+            {
+              "floor": "25",
+              "unit": "02"
+            },
+            {
+              "floor": "25",
+              "unit": "11"
+            },
+            {
+              "floor": "25",
+              "unit": "12"
+            },
+            {
+              "floor": "26",
+              "unit": "02"
+            },
+            {
+              "floor": "26",
+              "unit": "06"
+            },
+            {
+              "floor": "26",
+              "unit": "11"
+            },
+            {
+              "floor": "27",
+              "unit": "02"
+            },
+            {
+              "floor": "27",
+              "unit": "11"
+            },
+            {
+              "floor": "28",
+              "unit": "06"
+            },
+            {
+              "floor": "28",
+              "unit": "11"
+            },
+            {
+              "floor": "29",
+              "unit": "02"
+            },
+            {
+              "floor": "29",
+              "unit": "06"
+            },
+            {
+              "floor": "29",
+              "unit": "11"
+            },
+            {
+              "floor": "30",
+              "unit": "02"
+            },
+            {
+              "floor": "30",
+              "unit": "06"
+            },
+            {
+              "floor": "30",
+              "unit": "11"
+            },
+            {
+              "floor": "31",
+              "unit": "02"
+            },
+            {
+              "floor": "31",
+              "unit": "06"
+            },
+            {
+              "floor": "31",
+              "unit": "11"
+            },
+            {
+              "floor": "32",
+              "unit": "02"
+            },
+            {
+              "floor": "32",
+              "unit": "06"
+            },
+            {
+              "floor": "32",
+              "unit": "11"
+            },
+            {
+              "floor": "33",
+              "unit": "02"
+            },
+            {
+              "floor": "33",
+              "unit": "06"
+            },
+            {
+              "floor": "33",
+              "unit": "11"
+            },
+            {
+              "floor": "34",
+              "unit": "02"
+            },
+            {
+              "floor": "34",
+              "unit": "06"
+            },
+            {
+              "floor": "34",
+              "unit": "11"
+            },
+            {
+              "floor": "35",
+              "unit": "02"
+            },
+            {
+              "floor": "35",
+              "unit": "06"
+            },
+            {
+              "floor": "35",
+              "unit": "11"
+            },
+            {
+              "floor": "36",
+              "unit": "02"
+            },
+            {
+              "floor": "36",
+              "unit": "06"
+            },
+            {
+              "floor": "36",
+              "unit": "11"
+            },
+            {
+              "floor": "37",
+              "unit": "02"
+            },
+            {
+              "floor": "37",
+              "unit": "06"
+            },
+            {
+              "floor": "37",
+              "unit": "11"
+            },
+            {
+              "floor": "38",
+              "unit": "02"
+            },
+            {
+              "floor": "38",
+              "unit": "06"
+            },
+            {
+              "floor": "39",
+              "unit": "02"
+            },
+            {
+              "floor": "39",
+              "unit": "06"
+            },
+            {
+              "floor": "39",
+              "unit": "11"
+            }
+          ],
+          "available_count": 186,
+          "selected_count": 45,
+          "sold_count": 409,
+          "selected_units": [
+            {
+              "floor": "4",
+              "unit": "15"
+            },
+            {
+              "floor": "6",
+              "unit": "09"
+            },
+            {
+              "floor": "6",
+              "unit": "15"
+            },
+            {
+              "floor": "7",
+              "unit": "09"
+            },
+            {
+              "floor": "7",
+              "unit": "13"
+            },
+            {
+              "floor": "7",
+              "unit": "16"
             },
             {
               "floor": "8",
@@ -64329,584 +65472,7 @@
             },
             {
               "floor": "9",
-              "unit": "01"
-            },
-            {
-              "floor": "9",
-              "unit": "02"
-            },
-            {
-              "floor": "9",
-              "unit": "03"
-            },
-            {
-              "floor": "9",
-              "unit": "10"
-            },
-            {
-              "floor": "9",
-              "unit": "11"
-            },
-            {
-              "floor": "9",
-              "unit": "12"
-            },
-            {
-              "floor": "9",
               "unit": "13"
-            },
-            {
-              "floor": "10",
-              "unit": "01"
-            },
-            {
-              "floor": "10",
-              "unit": "02"
-            },
-            {
-              "floor": "10",
-              "unit": "04"
-            },
-            {
-              "floor": "10",
-              "unit": "06"
-            },
-            {
-              "floor": "10",
-              "unit": "10"
-            },
-            {
-              "floor": "10",
-              "unit": "12"
-            },
-            {
-              "floor": "10",
-              "unit": "13"
-            },
-            {
-              "floor": "11",
-              "unit": "02"
-            },
-            {
-              "floor": "11",
-              "unit": "03"
-            },
-            {
-              "floor": "11",
-              "unit": "04"
-            },
-            {
-              "floor": "11",
-              "unit": "06"
-            },
-            {
-              "floor": "11",
-              "unit": "10"
-            },
-            {
-              "floor": "11",
-              "unit": "11"
-            },
-            {
-              "floor": "11",
-              "unit": "12"
-            },
-            {
-              "floor": "11",
-              "unit": "13"
-            },
-            {
-              "floor": "12",
-              "unit": "01"
-            },
-            {
-              "floor": "12",
-              "unit": "02"
-            },
-            {
-              "floor": "12",
-              "unit": "06"
-            },
-            {
-              "floor": "12",
-              "unit": "10"
-            },
-            {
-              "floor": "12",
-              "unit": "11"
-            },
-            {
-              "floor": "13",
-              "unit": "02"
-            },
-            {
-              "floor": "13",
-              "unit": "03"
-            },
-            {
-              "floor": "13",
-              "unit": "04"
-            },
-            {
-              "floor": "13",
-              "unit": "06"
-            },
-            {
-              "floor": "13",
-              "unit": "11"
-            },
-            {
-              "floor": "13",
-              "unit": "12"
-            },
-            {
-              "floor": "14",
-              "unit": "02"
-            },
-            {
-              "floor": "14",
-              "unit": "03"
-            },
-            {
-              "floor": "14",
-              "unit": "04"
-            },
-            {
-              "floor": "14",
-              "unit": "06"
-            },
-            {
-              "floor": "14",
-              "unit": "10"
-            },
-            {
-              "floor": "14",
-              "unit": "11"
-            },
-            {
-              "floor": "14",
-              "unit": "12"
-            },
-            {
-              "floor": "15",
-              "unit": "01"
-            },
-            {
-              "floor": "15",
-              "unit": "02"
-            },
-            {
-              "floor": "15",
-              "unit": "03"
-            },
-            {
-              "floor": "15",
-              "unit": "04"
-            },
-            {
-              "floor": "15",
-              "unit": "10"
-            },
-            {
-              "floor": "15",
-              "unit": "12"
-            },
-            {
-              "floor": "16",
-              "unit": "01"
-            },
-            {
-              "floor": "16",
-              "unit": "02"
-            },
-            {
-              "floor": "16",
-              "unit": "03"
-            },
-            {
-              "floor": "16",
-              "unit": "11"
-            },
-            {
-              "floor": "16",
-              "unit": "12"
-            },
-            {
-              "floor": "17",
-              "unit": "01"
-            },
-            {
-              "floor": "17",
-              "unit": "02"
-            },
-            {
-              "floor": "17",
-              "unit": "04"
-            },
-            {
-              "floor": "17",
-              "unit": "06"
-            },
-            {
-              "floor": "17",
-              "unit": "10"
-            },
-            {
-              "floor": "17",
-              "unit": "11"
-            },
-            {
-              "floor": "18",
-              "unit": "01"
-            },
-            {
-              "floor": "18",
-              "unit": "02"
-            },
-            {
-              "floor": "18",
-              "unit": "06"
-            },
-            {
-              "floor": "18",
-              "unit": "11"
-            },
-            {
-              "floor": "18",
-              "unit": "12"
-            },
-            {
-              "floor": "19",
-              "unit": "01"
-            },
-            {
-              "floor": "19",
-              "unit": "02"
-            },
-            {
-              "floor": "19",
-              "unit": "06"
-            },
-            {
-              "floor": "19",
-              "unit": "10"
-            },
-            {
-              "floor": "19",
-              "unit": "11"
-            },
-            {
-              "floor": "19",
-              "unit": "12"
-            },
-            {
-              "floor": "20",
-              "unit": "06"
-            },
-            {
-              "floor": "20",
-              "unit": "10"
-            },
-            {
-              "floor": "20",
-              "unit": "12"
-            },
-            {
-              "floor": "21",
-              "unit": "01"
-            },
-            {
-              "floor": "21",
-              "unit": "02"
-            },
-            {
-              "floor": "21",
-              "unit": "06"
-            },
-            {
-              "floor": "21",
-              "unit": "10"
-            },
-            {
-              "floor": "21",
-              "unit": "11"
-            },
-            {
-              "floor": "21",
-              "unit": "12"
-            },
-            {
-              "floor": "22",
-              "unit": "02"
-            },
-            {
-              "floor": "22",
-              "unit": "06"
-            },
-            {
-              "floor": "22",
-              "unit": "10"
-            },
-            {
-              "floor": "22",
-              "unit": "11"
-            },
-            {
-              "floor": "22",
-              "unit": "12"
-            },
-            {
-              "floor": "23",
-              "unit": "02"
-            },
-            {
-              "floor": "23",
-              "unit": "10"
-            },
-            {
-              "floor": "23",
-              "unit": "11"
-            },
-            {
-              "floor": "23",
-              "unit": "12"
-            },
-            {
-              "floor": "24",
-              "unit": "02"
-            },
-            {
-              "floor": "24",
-              "unit": "06"
-            },
-            {
-              "floor": "24",
-              "unit": "10"
-            },
-            {
-              "floor": "24",
-              "unit": "11"
-            },
-            {
-              "floor": "24",
-              "unit": "12"
-            },
-            {
-              "floor": "25",
-              "unit": "02"
-            },
-            {
-              "floor": "25",
-              "unit": "10"
-            },
-            {
-              "floor": "25",
-              "unit": "11"
-            },
-            {
-              "floor": "25",
-              "unit": "12"
-            },
-            {
-              "floor": "26",
-              "unit": "02"
-            },
-            {
-              "floor": "26",
-              "unit": "06"
-            },
-            {
-              "floor": "26",
-              "unit": "11"
-            },
-            {
-              "floor": "26",
-              "unit": "12"
-            },
-            {
-              "floor": "27",
-              "unit": "02"
-            },
-            {
-              "floor": "27",
-              "unit": "10"
-            },
-            {
-              "floor": "27",
-              "unit": "11"
-            },
-            {
-              "floor": "27",
-              "unit": "12"
-            },
-            {
-              "floor": "28",
-              "unit": "06"
-            },
-            {
-              "floor": "28",
-              "unit": "10"
-            },
-            {
-              "floor": "28",
-              "unit": "11"
-            },
-            {
-              "floor": "29",
-              "unit": "02"
-            },
-            {
-              "floor": "29",
-              "unit": "06"
-            },
-            {
-              "floor": "29",
-              "unit": "11"
-            },
-            {
-              "floor": "30",
-              "unit": "02"
-            },
-            {
-              "floor": "30",
-              "unit": "06"
-            },
-            {
-              "floor": "30",
-              "unit": "11"
-            },
-            {
-              "floor": "31",
-              "unit": "02"
-            },
-            {
-              "floor": "31",
-              "unit": "06"
-            },
-            {
-              "floor": "31",
-              "unit": "11"
-            },
-            {
-              "floor": "31",
-              "unit": "12"
-            },
-            {
-              "floor": "32",
-              "unit": "02"
-            },
-            {
-              "floor": "32",
-              "unit": "06"
-            },
-            {
-              "floor": "32",
-              "unit": "11"
-            },
-            {
-              "floor": "32",
-              "unit": "12"
-            },
-            {
-              "floor": "33",
-              "unit": "02"
-            },
-            {
-              "floor": "33",
-              "unit": "06"
-            },
-            {
-              "floor": "33",
-              "unit": "11"
-            },
-            {
-              "floor": "34",
-              "unit": "02"
-            },
-            {
-              "floor": "34",
-              "unit": "06"
-            },
-            {
-              "floor": "34",
-              "unit": "11"
-            },
-            {
-              "floor": "34",
-              "unit": "12"
-            },
-            {
-              "floor": "35",
-              "unit": "02"
-            },
-            {
-              "floor": "35",
-              "unit": "06"
-            },
-            {
-              "floor": "35",
-              "unit": "11"
-            },
-            {
-              "floor": "36",
-              "unit": "02"
-            },
-            {
-              "floor": "36",
-              "unit": "06"
-            },
-            {
-              "floor": "36",
-              "unit": "11"
-            },
-            {
-              "floor": "37",
-              "unit": "02"
-            },
-            {
-              "floor": "37",
-              "unit": "06"
-            },
-            {
-              "floor": "37",
-              "unit": "11"
-            },
-            {
-              "floor": "38",
-              "unit": "02"
-            },
-            {
-              "floor": "38",
-              "unit": "06"
-            },
-            {
-              "floor": "39",
-              "unit": "02"
-            },
-            {
-              "floor": "39",
-              "unit": "06"
-            },
-            {
-              "floor": "39",
-              "unit": "11"
-            },
-            {
-              "floor": "39",
-              "unit": "12"
-            }
-          ],
-          "available_count": 218,
-          "selected_count": 13,
-          "sold_count": 409,
-          "selected_units": [
-            {
-              "floor": "6",
-              "unit": "15"
-            },
-            {
-              "floor": "7",
-              "unit": "09"
             },
             {
               "floor": "9",
@@ -64914,27 +65480,111 @@
             },
             {
               "floor": "10",
+              "unit": "04"
+            },
+            {
+              "floor": "10",
               "unit": "09"
+            },
+            {
+              "floor": "10",
+              "unit": "13"
+            },
+            {
+              "floor": "11",
+              "unit": "04"
+            },
+            {
+              "floor": "11",
+              "unit": "13"
             },
             {
               "floor": "13",
               "unit": "01"
             },
             {
+              "floor": "13",
+              "unit": "04"
+            },
+            {
+              "floor": "14",
+              "unit": "04"
+            },
+            {
+              "floor": "15",
+              "unit": "04"
+            },
+            {
               "floor": "15",
               "unit": "13"
+            },
+            {
+              "floor": "16",
+              "unit": "03"
+            },
+            {
+              "floor": "17",
+              "unit": "04"
             },
             {
               "floor": "19",
               "unit": "13"
             },
             {
+              "floor": "21",
+              "unit": "01"
+            },
+            {
+              "floor": "21",
+              "unit": "10"
+            },
+            {
+              "floor": "22",
+              "unit": "10"
+            },
+            {
+              "floor": "22",
+              "unit": "12"
+            },
+            {
               "floor": "23",
               "unit": "04"
             },
             {
+              "floor": "23",
+              "unit": "10"
+            },
+            {
+              "floor": "23",
+              "unit": "12"
+            },
+            {
+              "floor": "24",
+              "unit": "10"
+            },
+            {
+              "floor": "25",
+              "unit": "10"
+            },
+            {
+              "floor": "26",
+              "unit": "12"
+            },
+            {
               "floor": "27",
               "unit": "01"
+            },
+            {
+              "floor": "27",
+              "unit": "10"
+            },
+            {
+              "floor": "27",
+              "unit": "12"
+            },
+            {
+              "floor": "28",
+              "unit": "10"
             },
             {
               "floor": "29",
@@ -64945,11 +65595,27 @@
               "unit": "10"
             },
             {
+              "floor": "31",
+              "unit": "12"
+            },
+            {
+              "floor": "32",
+              "unit": "12"
+            },
+            {
               "floor": "34",
               "unit": "10"
             },
             {
+              "floor": "34",
+              "unit": "12"
+            },
+            {
               "floor": "36",
+              "unit": "12"
+            },
+            {
+              "floor": "39",
               "unit": "12"
             }
           ],
@@ -66598,8 +67264,8 @@
         },
         {
           "block": "D",
-          "updated": "2026年12月07日 19時41分",
-          "remaining": 234,
+          "updated": "2026年12月08日 14時27分",
+          "remaining": 226,
           "units": [
             {
               "floor": "2",
@@ -66707,10 +67373,6 @@
             },
             {
               "floor": "4",
-              "unit": "04"
-            },
-            {
-              "floor": "4",
               "unit": "05"
             },
             {
@@ -66751,10 +67413,6 @@
             },
             {
               "floor": "5",
-              "unit": "05"
-            },
-            {
-              "floor": "5",
               "unit": "09"
             },
             {
@@ -66839,14 +67497,6 @@
             },
             {
               "floor": "7",
-              "unit": "09"
-            },
-            {
-              "floor": "7",
-              "unit": "10"
-            },
-            {
-              "floor": "7",
               "unit": "11"
             },
             {
@@ -66876,10 +67526,6 @@
             {
               "floor": "8",
               "unit": "02"
-            },
-            {
-              "floor": "8",
-              "unit": "10"
             },
             {
               "floor": "8",
@@ -67047,10 +67693,6 @@
             },
             {
               "floor": "13",
-              "unit": "03"
-            },
-            {
-              "floor": "13",
               "unit": "11"
             },
             {
@@ -67080,14 +67722,6 @@
             {
               "floor": "14",
               "unit": "03"
-            },
-            {
-              "floor": "14",
-              "unit": "04"
-            },
-            {
-              "floor": "14",
-              "unit": "10"
             },
             {
               "floor": "14",
@@ -67538,10 +68172,42 @@
               "unit": "19"
             }
           ],
-          "available_count": 234,
-          "selected_count": 1,
+          "available_count": 226,
+          "selected_count": 9,
           "sold_count": 264,
           "selected_units": [
+            {
+              "floor": "4",
+              "unit": "04"
+            },
+            {
+              "floor": "5",
+              "unit": "05"
+            },
+            {
+              "floor": "7",
+              "unit": "09"
+            },
+            {
+              "floor": "7",
+              "unit": "10"
+            },
+            {
+              "floor": "8",
+              "unit": "10"
+            },
+            {
+              "floor": "13",
+              "unit": "03"
+            },
+            {
+              "floor": "14",
+              "unit": "04"
+            },
+            {
+              "floor": "14",
+              "unit": "10"
+            },
             {
               "floor": "22",
               "unit": "14"
@@ -80014,9 +80680,603 @@
           "floor": "9",
           "unit": "04",
           "price": 2375000.0
+        },
+        {
+          "serial": 1268,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "14",
+          "unit": "02",
+          "price": 2314300.0
+        },
+        {
+          "serial": 1269,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "10",
+          "unit": "10",
+          "price": 2330900.0
+        },
+        {
+          "serial": 1270,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "10",
+          "unit": "02",
+          "price": 1668900.0
+        },
+        {
+          "serial": 1271,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "11",
+          "unit": "17",
+          "price": 2420600.0
+        },
+        {
+          "serial": 1272,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "17",
+          "unit": "03",
+          "price": 2303300.0
+        },
+        {
+          "serial": 1273,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "23",
+          "unit": "03",
+          "price": 2344400.0
+        },
+        {
+          "serial": 1274,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "27",
+          "unit": "01",
+          "price": 2408800.0
+        },
+        {
+          "serial": 1275,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "28",
+          "unit": "01",
+          "price": 2414800.0
+        },
+        {
+          "serial": 1276,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "29",
+          "unit": "01",
+          "price": 2420800.0
+        },
+        {
+          "serial": 1277,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "30",
+          "unit": "17",
+          "price": 2554500.0
+        },
+        {
+          "serial": 1278,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "34",
+          "unit": "03",
+          "price": 2401300.0
+        },
+        {
+          "serial": 1279,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "35",
+          "unit": "01",
+          "price": 2446800.0
+        },
+        {
+          "serial": 1280,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "35",
+          "unit": "03",
+          "price": 2405200.0
+        },
+        {
+          "serial": 1281,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "36",
+          "unit": "12",
+          "price": 3394300.0
+        },
+        {
+          "serial": 1282,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "38",
+          "unit": "01",
+          "price": 2434700.0
+        },
+        {
+          "serial": 1283,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "38",
+          "unit": "03",
+          "price": 2393400.0
+        },
+        {
+          "serial": 1284,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "4",
+          "unit": "07",
+          "price": 2298100.0
+        },
+        {
+          "serial": 1285,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "5",
+          "unit": "15",
+          "price": 2260600.0
+        },
+        {
+          "serial": 1286,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "6",
+          "unit": "13",
+          "price": 2264700.0
+        },
+        {
+          "serial": 1287,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "7",
+          "unit": "14",
+          "price": 2244500.0
+        },
+        {
+          "serial": 1288,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "8",
+          "unit": "10",
+          "price": 2310700.0
+        },
+        {
+          "serial": 1289,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "8",
+          "unit": "14",
+          "price": 2254600.0
+        },
+        {
+          "serial": 1290,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "9",
+          "unit": "17",
+          "price": 2400200.0
+        },
+        {
+          "serial": 1291,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "10",
+          "unit": "04",
+          "price": 2309100.0
+        },
+        {
+          "serial": 1292,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "10",
+          "unit": "09",
+          "price": 2371700.0
+        },
+        {
+          "serial": 1293,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "11",
+          "unit": "13",
+          "price": 2420600.0
+        },
+        {
+          "serial": 1294,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "11",
+          "unit": "04",
+          "price": 2319200.0
+        },
+        {
+          "serial": 1295,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "13",
+          "unit": "01",
+          "price": 2317000.0
+        },
+        {
+          "serial": 1296,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "14",
+          "unit": "04",
+          "price": 2343500.0
+        },
+        {
+          "serial": 1297,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "15",
+          "unit": "04",
+          "price": 2351600.0
+        },
+        {
+          "serial": 1298,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "16",
+          "unit": "03",
+          "price": 2287700.0
+        },
+        {
+          "serial": 1299,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "17",
+          "unit": "04",
+          "price": 2367800.0
+        },
+        {
+          "serial": 1300,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "19",
+          "unit": "13",
+          "price": 2485400.0
+        },
+        {
+          "serial": 1301,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "21",
+          "unit": "10",
+          "price": 2362000.0
+        },
+        {
+          "serial": 1302,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "22",
+          "unit": "10",
+          "price": 2367900.0
+        },
+        {
+          "serial": 1303,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "23",
+          "unit": "10",
+          "price": 2373800.0
+        },
+        {
+          "serial": 1304,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "23",
+          "unit": "12",
+          "price": 2422000.0
+        },
+        {
+          "serial": 1305,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "23",
+          "unit": "04",
+          "price": 2410400.0
+        },
+        {
+          "serial": 1306,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "24",
+          "unit": "10",
+          "price": 2379700.0
+        },
+        {
+          "serial": 1307,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "25",
+          "unit": "10",
+          "price": 2385600.0
+        },
+        {
+          "serial": 1308,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "26",
+          "unit": "12",
+          "price": 2440000.0
+        },
+        {
+          "serial": 1309,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "27",
+          "unit": "01",
+          "price": 2415700.0
+        },
+        {
+          "serial": 1310,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "27",
+          "unit": "12",
+          "price": 2446000.0
+        },
+        {
+          "serial": 1311,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "28",
+          "unit": "10",
+          "price": 2403300.0
+        },
+        {
+          "serial": 1312,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "30",
+          "unit": "10",
+          "price": 2415100.0
+        },
+        {
+          "serial": 1313,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "31",
+          "unit": "12",
+          "price": 2468000.0
+        },
+        {
+          "serial": 1314,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "32",
+          "unit": "12",
+          "price": 2472000.0
+        },
+        {
+          "serial": 1315,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "34",
+          "unit": "10",
+          "price": 2430700.0
+        },
+        {
+          "serial": 1316,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "34",
+          "unit": "12",
+          "price": 2480000.0
+        },
+        {
+          "serial": 1317,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "36",
+          "unit": "12",
+          "price": 2488000.0
+        },
+        {
+          "serial": 1318,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "39",
+          "unit": "12",
+          "price": 2475900.0
+        },
+        {
+          "serial": 1319,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "4",
+          "unit": "15",
+          "price": 2250500.0
+        },
+        {
+          "serial": 1320,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "6",
+          "unit": "09",
+          "price": 2330900.0
+        },
+        {
+          "serial": 1321,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "7",
+          "unit": "16",
+          "price": 2244600.0
+        },
+        {
+          "serial": 1322,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "7",
+          "unit": "09",
+          "price": 2341100.0
+        },
+        {
+          "serial": 1323,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "8",
+          "unit": "14",
+          "price": 2419700.0
+        },
+        {
+          "serial": 1324,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "8",
+          "unit": "16",
+          "price": 2254700.0
+        },
+        {
+          "serial": 1325,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "9",
+          "unit": "13",
+          "price": 2400200.0
+        },
+        {
+          "serial": 1326,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "13",
+          "unit": "03",
+          "price": 2326500.0
+        },
+        {
+          "serial": 1327,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "14",
+          "unit": "10",
+          "price": 2310700.0
+        },
+        {
+          "serial": 1328,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "14",
+          "unit": "04",
+          "price": 2420200.0
+        },
+        {
+          "serial": 1329,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "22",
+          "unit": "14",
+          "price": 1844700.0
+        },
+        {
+          "serial": 1330,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "5",
+          "unit": "05",
+          "price": 2344100.0
+        },
+        {
+          "serial": 1331,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "7",
+          "unit": "10",
+          "price": 2247800.0
+        },
+        {
+          "serial": 1332,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "7",
+          "unit": "09",
+          "price": 2317800.0
+        },
+        {
+          "serial": 1333,
+          "date": "08-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "8",
+          "unit": "10",
+          "price": 2257600.0
         }
       ],
-      "transaction_count": 1267,
+      "transaction_count": 1333,
       "transactions_verified": false,
       "warnings": []
     }
