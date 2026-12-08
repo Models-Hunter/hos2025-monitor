@@ -1,8 +1,12 @@
-
 name: HOS2025 Daily Monitor
 
 on:
   workflow_dispatch:
+    inputs:
+      force_parse:
+        description: 'Force re-parse (仍須通過完整性核對)'
+        type: boolean
+        default: false
   schedule:
     - cron: '30 14 * * *'
 
@@ -17,7 +21,6 @@ jobs:
   fetch:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-
     steps:
       - uses: actions/checkout@v4
 
@@ -29,15 +32,28 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Download official PDFs
+        id: download
+        env:
+          FORCE_PARSE: ${{ inputs.force_parse || false }}
         run: python monitor.py
-        
+
       - name: Parse sales data
+        if: steps.download.outputs.needs_parse == 'true'
         run: python parse.py
-        
+
       - name: Save results
+        if: success()
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add data/ downloads/
-          git diff --cached --quiet || git commit -m "Daily HOS 2025 update"
-          git push
+          if git diff --cached --quiet; then
+            echo 'No file changes; no commit.' | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            git commit -m 'Update verified HOS2025 data'
+            git push
+          fi
+
+      - name: Report failure
+        if: failure()
+        run: echo '同步失敗：未完成驗證或提交；保留 GitHub 上最後已成功發布的版本。' >> "$GITHUB_STEP_SUMMARY"
