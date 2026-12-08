@@ -16,7 +16,7 @@ from io import BytesIO
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / 'data'
 PROJECTS = ('KaiYeung','WuiHei','YingFai','LongFung','YuFung')
-AUDITOR_BUILD = '2.4.3-logfix-20261208-2'
+AUDITOR_BUILD = '2.4.3-ascii-20261208-3'
 DATE = re.compile(r'\d{2}-\d{2}-\d{4}')
 AMOUNT = re.compile(r'(?:\d{1,3}(?:,\d{3})+|\d+)\.\d{2}')
 
@@ -45,7 +45,7 @@ def normalize_pdf_text(value):
     # PDF text may carry invisible directional/format marks or variation selectors.
     text = ''.join(ch for ch in text if unicodedata.category(ch) != 'Cf'
                    and not (0xFE00 <= ord(ch) <= 0xFE0F or 0xE0100 <= ord(ch) <= 0xE01EF))
-    return text.translate(str.maketrans({'ç²':'çº','ä¸º':'çº','å':'å®','é':'é¸','æ¥¼':'æ¨','ä½':'é¤','æ°':'æ¸','æ¶':'æ','å':'å¾'}))
+    return text.translate(str.maketrans({'\u7232':'\u70ba','\u4e3a':'\u70ba','\u5355':'\u55ae','\u9009':'\u9078','\u697c':'\u6a13','\u4f59':'\u9918','\u6570':'\u6578','\u65f6':'\u6642','\u540e':'\u5f8c'}))
 
 def clean(value):
     return ' '.join(normalize_pdf_text(value).split())
@@ -53,14 +53,14 @@ def clean(value):
 def block_code(value):
     label = re.sub(r'\s+', '', normalize_pdf_text(value)).upper()
     # Read the English and Chinese block labels separately, avoiding a backreference.
-    bilingual = re.fullmatch(r'([A-D])(?:[\u3400-\u9fff])?[/ï¼]?BLOCK([A-D])', label)
+    bilingual = re.fullmatch(r'([A-D])(?:[\u3400-\u9fff])?[/\uff0f]?BLOCK([A-D])', label)
     if bilingual:
         if bilingual.group(1) != bilingual.group(2):
             raise ValueError('conflicting bilingual block labels: '+label)
         return bilingual.group(2)
     english = re.fullmatch(r'BLOCK([A-D])', label)
     if english: return english.group(1)
-    chinese = re.fullmatch(r'([A-D])[åº§å]', label)
+    chinese = re.fullmatch(r'([A-D])[\u5ea7\u5750]', label)
     if chinese: return chinese.group(1)
     raise ValueError('unrecognised block cell: '+repr(label)+' codepoints='+','.join(f'U+{ord(c):04X}' for c in label))
 
@@ -68,14 +68,14 @@ def parse_cells(cells):
     # A, B, C, D (block/floor/unit), E, F, G. Only A-E are compared.
     serial, date, cancel, label, floor, unit, price = map(clean, cells[:7])
     block = block_code(label)
-    if cancel in ('','-','â','â'): cancel=None
+    if cancel in ('','-','\u2013','\u2014'): cancel=None
     if not serial.isdigit() or not floor.isdigit() or not unit.isdigit() or not AMOUNT.fullmatch(price):
         raise ValueError('invalid numeric cell')
     return canonical(dict(serial=serial,date=date,cancelled=cancel,block=block,floor=floor,unit=unit,price=price.replace(',','')))
 
 def parse_line(line):
     line=clean(line)
-    m=re.match(r'^(\d+)\s+(\d{2}-\d{2}-\d{4})\s+(?:(\d{2}-\d{2}-\d{4}|[-ââ])\s+)?(?:([A-D])\s*[\u3400-\u9fff]\s*)?BLOCK\s*([A-D])\s+(\d+)\s+(\d+)\s+((?:\d{1,3}(?:,\d{3})+|\d+)\.\d{2})(?=\s|$)',line,re.I)
+    m=re.match(r'^(\d+)\s+(\d{2}-\d{2}-\d{4})\s+(?:(\d{2}-\d{2}-\d{4}|[-\u2013\u2014])\s+)?(?:([A-D])\s*[\u3400-\u9fff]\s*)?BLOCK\s*([A-D])\s+(\d+)\s+(\d+)\s+((?:\d{1,3}(?:,\d{3})+|\d+)\.\d{2})(?=\s|$)',line,re.I)
     if not m: raise ValueError('unrecognised transaction line')
     serial,date,cancel,zh,block,floor,unit,price=m.groups()
     if zh and zh.upper()!=block.upper(): raise ValueError('inconsistent block')
@@ -169,23 +169,23 @@ BLOCKS = {'KaiYeung':2,'WuiHei':2,'YingFai':2,'LongFung':4,'YuFung':4}
 def extract_status_sections(text, block):
     text = normalize_pdf_text(text)
     # The official text may merge headings with preceding/following lines. Recognise
-    # the state label itself, rather than requiring the exact phrase "ä»¥ä¸çº".
-    heads = list(re.finditer(r'(æª\s*å®|å·²\s*é¸|å·²\s*å®)\s*å®\s*ä½\s*:', text))
-    found = {state: Counter() for state in ('æªå®','å·²é¸','å·²å®')}
+    # the state label itself, rather than requiring the exact phrase "\u4ee5\u4e0b\u70ba".
+    heads = list(re.finditer(r'(\u672a\s*\u552e|\u5df2\s*\u9078|\u5df2\s*\u552e)\s*\u55ae\s*\u4f4d\s*:', text))
+    found = {state: Counter() for state in ('\u672a\u552e','\u5df2\u9078','\u5df2\u552e')}
     if not heads:
         raise ValueError('no independent status sections; sample='+repr(text[:500])+
                          '; codepoints='+','.join(f'U+{ord(c):04X}' for c in text[:250]))
     for i, h in enumerate(heads):
         state = re.sub(r'\s+', '', h.group(1))
         section = text[h.end():heads[i+1].start() if i+1<len(heads) else len(text)]
-        for m in re.finditer(r'(\d+)\s*æ¨\s*å®\s*ä½\s*(\d+)', section):
+        for m in re.finditer(r'(\d+)\s*\u6a13\s*\u55ae\s*\u4f4d\s*(\d+)', section):
             found[state][f'{block}/{int(m[1])}/{int(m[2]):02d}'] += 1
     return found
 
 
 def status_timestamp(text):
     # Match the actual timestamp only, not the estate name/address on the same line.
-    m = re.search(r'(\d{4})\s*å¹´\s*(\d{1,2})\s*æ\s*(\d{1,2})\s*æ¥\s*(\d{1,2})\s*æ\s*(\d{1,2})\s*å', normalize_pdf_text(text))
+    m = re.search(r'(\d{4})\s*\u5e74\s*(\d{1,2})\s*\u6708\s*(\d{1,2})\s*\u65e5\s*(\d{1,2})\s*\u6642\s*(\d{1,2})\s*\u5206', normalize_pdf_text(text))
     if not m: return None
     return datetime(*map(int,m.groups())).isoformat(timespec='minutes')
 
@@ -223,13 +223,13 @@ def status_audit(key, project, manifest, price_project, master_project):
             if len(pages)!=f.get('pages') or not all(x.strip() for x in pages): raise ValueError('status page extraction incomplete '+filename)
             text=normalize_pdf_text('\n'.join(pages))
             found=extract_status_sections(text,block)
-            count_values={int(x.replace(',','')) for x in re.findall(r'å©\s*é¤\s*å®\s*ä½\s*æ¸\s*ç®\s*:\s*([\d,]+)',text)}
+            count_values={int(x.replace(',','')) for x in re.findall(r'\u5269\s*\u9918\s*\u55ae\s*\u4f4d\s*\u6578\s*\u76ee\s*:\s*([\d,]+)',text)}
             if count_values!={b['remaining']}: issues.append({'block':block,'reason':'official remaining count mismatch','pdf_counts':sorted(count_values),'dashboard':b['remaining']})
             pdf_stamp=status_timestamp(text)
             dashboard_stamp=status_timestamp(b.get('updated') or '')
             if pdf_stamp is None or dashboard_stamp is None or pdf_stamp!=dashboard_stamp:
                 issues.append({'block':block,'reason':'official update date not matched','pdf':pdf_stamp,'dashboard':dashboard_stamp,'dashboard_raw':b.get('updated')})
-            for state,field,count_field in [('æªå®','units','available_count'),('å·²é¸','selected_units','selected_count'),('å·²å®','sold_units','sold_count')]:
+            for state,field,count_field in [('\u672a\u552e','units','available_count'),('\u5df2\u9078','selected_units','selected_count'),('\u5df2\u552e','sold_units','sold_count')]:
                 pdf=found[state]; db=Counter(f'{block}/{int(x["floor"])}/{int(x["unit"]):02d}' for x in b[field]); missing=pdf-db; extra=db-pdf
                 if missing or extra or any(v!=1 for v in pdf.values()) or b.get(count_field)!=sum(db.values()): issues.append({'block':block,'state':state,'reason':'unit status mismatch','missing':list(missing.elements()),'extra':list(extra.elements())})
                 result['matched_units']+=sum((pdf&db).values())
@@ -281,25 +281,25 @@ def price_pdf_audit(key, project, blob=None):
 def regression_self_test():
     # Transcribed from GitHub Actions run #14; does not claim to verify live PDFs.
     cases = [
-        (['1','29-09-2026','','Aåº§\nBLOCK A','36','3','4,741,100.00','-','-'], 'A', '4741100.00'),
-        (['1','30-09-2026','','Aåº§\nBlock A','15','13','3,448,500.00','-','-'], 'A', '3448500.00'),
-        (['2','13-10-2026','','Båº§\nBLOCK B','36','9','4,140,500.00','-','-'], 'B', '4140500.00'),
-        (['2','07-10-2026','','C åº§\nBLOCK C','39','1','3,320,300.00','-','-'], 'C', '3320300.00'),
-        (['1','14-10-2026','','Dåº§\nBLOCK D','28','6','3,348,600.00','-','-'], 'D', '3348600.00'),
-        (['1','29-09-2026','01-10-2026','ï¼¡åº§\u200bï¼¢ï¼¬ï¼¯ï¼£ï¼« ï¼¡','36','3','4,741,100.00','-','-'], 'A', '4741100.00'),
+        (['1','29-09-2026','','A\u5ea7\nBLOCK A','36','3','4,741,100.00','-','-'], 'A', '4741100.00'),
+        (['1','30-09-2026','','A\u5ea7\nBlock A','15','13','3,448,500.00','-','-'], 'A', '3448500.00'),
+        (['2','13-10-2026','','B\u5ea7\nBLOCK B','36','9','4,140,500.00','-','-'], 'B', '4140500.00'),
+        (['2','07-10-2026','','C \u5ea7\nBLOCK C','39','1','3,320,300.00','-','-'], 'C', '3320300.00'),
+        (['1','14-10-2026','','D\u5ea7\nBLOCK D','28','6','3,348,600.00','-','-'], 'D', '3348600.00'),
+        (['1','29-09-2026','01-10-2026','\uff21\u5ea7\u200b\uff22\uff2c\uff2f\uff23\uff2b \uff21','36','3','4,741,100.00','-','-'], 'A', '4741100.00'),
     ]
     for cells, block, price in cases:
         r = parse_cells(cells)
         if r[3]!=block or r[6]!=price: raise RuntimeError('transaction parser regression')
     try:
-        block_code('Aåº§BLOCK B')
+        block_code('A\u5ea7BLOCK B')
     except ValueError:
         pass
     else:
         raise RuntimeError('conflicting block labels were accepted')
-    sample='æå¾æ´æ°æ¥æï¼2026å¹´12æ08æ¥ 19æ14åå±èï¼å¯çè Aåº§å°åï¼é¦ç¾©è·¯1èå©é¤å®ä½æ¸ç®ï¼2\nä»¥ä¸çºæªå®å®ä½ï¼\n2æ¨å®ä½5ã\n2æ¨å®ä½6ã\nä»¥ä¸ç²å·²å®å®ä½ï¼\n2æ¨å®ä½1ã2æ¨å®ä½2'
+    sample='\u6700\u5f8c\u66f4\u65b0\u65e5\u671f\uff1a2026\u5e7412\u670808\u65e5 19\u664214\u5206\u5c4b\u82d1\uff1a\u532f\u7199\u82d1 A\u5ea7\u5730\u5740\uff1a\u9326\u7fa9\u8def1\u865f\u5269\u9918\u55ae\u4f4d\u6578\u76ee\uff1a2\n\u4ee5\u4e0b\u70ba\u672a\u552e\u55ae\u4f4d\uff1a\n2\u6a13\u55ae\u4f4d5\u3001\n2\u6a13\u55ae\u4f4d6\u3002\n\u4ee5\u4e0b\u7232\u5df2\u552e\u55ae\u4f4d\uff1a\n2\u6a13\u55ae\u4f4d1\u30012\u6a13\u55ae\u4f4d2'
     actual=extract_status_sections(sample,'A')
-    if actual['æªå®']!=Counter({'A/2/05':1,'A/2/06':1}) or actual['å·²å®']!=Counter({'A/2/01':1,'A/2/02':1}) or actual['å·²é¸']:
+    if actual['\u672a\u552e']!=Counter({'A/2/05':1,'A/2/06':1}) or actual['\u5df2\u552e']!=Counter({'A/2/01':1,'A/2/02':1}) or actual['\u5df2\u9078']:
         raise RuntimeError('status parser regression')
     if status_timestamp(sample)!='2026-12-08T19:14': raise RuntimeError('timestamp regression')
     print('AUDITOR BUILD:',AUDITOR_BUILD, '| regression self-test passed',flush=True)
