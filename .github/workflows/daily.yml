@@ -20,7 +20,7 @@ concurrency:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
 
@@ -29,7 +29,7 @@ jobs:
           python-version: '3.11'
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: pip install -r requirements.txt pdfplumber==0.11.9
 
       - name: Download official PDFs
         id: download
@@ -40,6 +40,9 @@ jobs:
       - name: Parse sales data
         if: steps.download.outputs.needs_parse == 'true'
         run: python parse.py
+
+      - name: Audit transactions, sales status and prices
+        run: python verify.py
 
       - name: Save results
         if: success()
