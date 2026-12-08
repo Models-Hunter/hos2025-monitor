@@ -25,6 +25,7 @@ SESSION.headers.update({'User-Agent': 'Mozilla/5.0 HOS2025-Monitor/2.0'})
 SLUGS = {'KaiYeung':'kai-yeung','WuiHei':'wui-hei','YingFai':'ying-fai','LongFung':'long-fung','YuFung':'yu-fung'}
 BASE = 'https://hos.housingauthority.gov.hk/mini-site/hos2025/tc/'
 EXPECTED = {'KaiYeung':2,'WuiHei':2,'YingFai':2,'LongFung':4,'YuFung':4}
+EXPECTED_NORMAL = {'KaiYeung':1090,'WuiHei':820,'YingFai':1408,'LongFung':1730,'YuFung':1878}
 
 def official(url):
     host = urlparse(url).hostname or ''
@@ -74,8 +75,11 @@ def discover(url):
         for a in soup.find_all('a', href=True):
             full = urljoin(r.url, a['href'])
             name = Path(urlparse(full).path).name.lower()
-            if official(full) and name in expected:
+            if (official(full) and name in expected
+                    and urlparse(full).path.lower() == urlparse(expected[name][1]).path.lower()):
                 found[name] = full
+            elif official(full) and name in expected:
+                print('IGNORE NON-HOS2025 PATH:', full)
         print('DISCOVERY:', key, len(found), '/', len(expected), 'matched official links')
     except Exception as exc:
         print('DISCOVERY WARNING:', key, repr(exc))
@@ -112,6 +116,10 @@ def valid_hash(path, digest):
 def download_pdf(project, item, old_hashes, old_meta):
     url = item['url']
     response = fetch(url)
+    if urlparse(response.url).path.lower() != urlparse(url).path.lower():
+        raise ValueError('Unexpected PDF redirect: '+response.url)
+    if item['kind'] in ('status_text','status_table') and not urlparse(response.url).path.lower().startswith('/mini-site/hos2025/common/pdf/status/'):
+        raise ValueError('Wrong sales scheme: '+response.url)
     blob = response.content
     if not blob.startswith(b'%PDF-'):
         raise ValueError('Response is not a valid PDF; final URL=' + response.url + '; content-type=' + str(response.headers.get('Content-Type', 'unknown')))
@@ -152,6 +160,38 @@ def download_pdf(project, item, old_hashes, old_meta):
             'path':target.relative_to(ROOT).as_posix(),'text_path':text_file.relative_to(ROOT).as_posix(),
             'sha256':digest,'text_sha256':sha(text_bytes),'changed':not unchanged,'pages':pages,
             'bytes':len(blob),'text_chars':chars,'checked_at':NOW}, not cached
+
+def verify_normal_inventory(result):
+    # Fail closed: ordinary HOS2025 price list No. 1 is the current baseline.
+    # If HA officially expands/revises the sale, review and update this baseline.
+    from parse import parse_status
+    price = read_json(DATA/'price_master.json',{})
+    if price.get('unit_fields') != ['price_hkd','official_rate_hkd_sqft','area_sqft','pdf_page']:
+        raise RuntimeError('Missing/invalid normal HOS2025 price master')
+    for project in result['projects']:
+        key = project['key']
+        expected = set(price.get('projects',{}).get(key,{}).get('units',{}))
+        if len(expected) != EXPECTED_NORMAL[key]:
+            raise RuntimeError(f'{key}: invalid ordinary price inventory {len(expected)} / {EXPECTED_NORMAL[key]}')
+        observed = set()
+        for f in project['pdfs']:
+            if f['kind'] != 'status_text':
+                continue
+            if not urlparse(f['url']).path.lower().startswith('/mini-site/hos2025/common/pdf/status/'):
+                raise RuntimeError('Wrong sales scheme: '+f['url'])
+            block = parse_status(ROOT/f['text_path'])
+            if not block['verified']:
+                raise RuntimeError(f'{key} {block["block"]}: remaining count or status overlap invalid')
+            for field in ('units','selected_units','sold_units'):
+                for u in block[field]:
+                    token = f'{block["block"]}/{int(u["floor"])}/{int(u["unit"]):02d}'
+                    if token in observed:
+                        raise RuntimeError(f'{key}: duplicate status {token}')
+                    observed.add(token)
+        missing, unexpected = expected-observed, observed-expected
+        print(f'NORMAL INVENTORY {key}: {len(observed)} / {len(expected)}; missing={len(missing)}, unexpected={len(unexpected)}')
+        if missing or unexpected:
+            raise RuntimeError(f'{key}: ordinary HOS inventory mismatch; missing={len(missing)}, unexpected={len(unexpected)}. Review official status/price list before publishing.')
 
 def manifest_signature(index):
     return sorted((p['key'],f['url'],f['kind'],f['sha256'],f.get('text_sha256'))
@@ -239,6 +279,7 @@ def main():
             print('ERROR:',e)
         summary('åæ­¥å¤±æï¼å®æ¹ PDF æªè½å®æ´ä¸è¼æé©è­ï¼ä¸ç¼å¸æ°æ¸æã')
         raise SystemExit(1)
+    verify_normal_inventory(result)
     dashboard = read_json(DATA/'dashboard.json',{})
     complete = (dashboard.get('validation_version') == 1 and len(dashboard.get('projects',[])) == 5
                 and {p.get('id') for p in dashboard['projects']} == set(EXPECTED)
