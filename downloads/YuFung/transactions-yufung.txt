@@ -8941,6 +8941,77 @@ BLOCK D
 1333 08-12-2026 D座
 BLOCK D
 8 10 2,257,600.00 - -
+1334 09-12-2026 B座
+BLOCK B
+19 3 2,318,900.00 - -
+1335 09-12-2026 B座
+BLOCK B
+20 3 2,326,700.00 - -
+1336 09-12-2026 B座
+BLOCK B
+30 9 1,901,300.00 - -
+1337 09-12-2026 B座
+BLOCK B
+31 1 2,430,800.00 - -
+1338 09-12-2026 B座
+BLOCK B
+33 1 2,438,800.00 - -
+(A)
+編號
+Serial
+No.
+(B)
+買賣協議的日期
+(日-月-年)
+Date of
+Agreement for
+Sale and Purchase
+(ASP)
+(DD-MM-YYYY)
+(C)
+撤銷買賣協議的日期
+(如適用)
+(日-月-年)
+Date of cancellation of
+ASP (if applicable)
+(DD-MM-YYYY)
+(D)
+住宅物業的描述
+Description of
+Residential Property
+座
+Block
+樓層
+Floor
+單位
+Unit
+(E)
+成交金額
+Transaction
+Price
+($)
+(F)
+售價修改的
+細節及日期
+(日-月-年)
+Details and date
+(DD-MM-YYYY) of
+any revision of price
+(G)
+支付條款
+Terms of Payment
+1339 09-12-2026 B座
+BLOCK B
+34 1 2,442,800.00 - -
+1340 09-12-2026 B座
+BLOCK B
+9 10 2,320,800.00 - -
+1341 09-12-2026 C座
+BLOCK C
+10 13 2,410,400.00 - -
+1342 09-12-2026 C座
+BLOCK C
+27 10 2,397,400.00 - -
 第三部份 : 備註
 Part 3 : Remarks
 1. 在擁有人訂立買賣協議之後的1個工作日之內，賣方須在此記錄冊內記入該協議的日期。
@@ -8956,7 +9027,7 @@ The vendor should maintain this register until the first day on which the first 
 registered in the Land Registry.
 5. 下述互聯網可連結到此發展項目的價單: www.housingauthority.gov.hk/hos/2025/YuFung
 The price list of the development can be found in the following website: www.housingauthority.gov.hk/hos/2025/YuFung.
-更新日期及時間: 6PM, 08-12-2026
+更新日期及時間: 5PM, 09-12-2026
 (日-月-年)
-Date & Time of Update: 6PM, 08-12-2026
+Date & Time of Update: 5PM, 09-12-2026
 (DD-MM-YYYY)

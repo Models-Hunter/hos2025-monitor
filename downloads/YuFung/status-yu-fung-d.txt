@@ -34,7 +34,7 @@
 1301 1302 1303 1304 1305 1306 1307 1308 1309 1310 1311 1312 1313 1314 1315 1316 1317 1318 1319
 12/F
 1201 1202 1204 1205 1206 1207 1208 1209 1210 1212 1213 1214 1216 1217 1218 1219
-最後更新日期  Last Modified Date  :  2026-12-08 19:14
+最後更新日期  Last Modified Date  :  2026-12-09 17:18
 裕豐苑 D座 YU FUNG COURT BLOCK D
 匯東街12號   |   12 WUI TUNG STREET
 居屋 2025 HOS 2025  
@@ -42,7 +42,7 @@
 No. of remaining flat(s) (BLOCK D) 227
 以下申請類別*的尚餘配額/可選單位數目 (包括A座、B座、C座及D座)
 Quota / flat(s) available for following application categories* (for BLOCK A, BLOCK B, BLOCK C & BLOCK D)
-其他家庭申請者 Other Family Applicants 363
+一人申請者 One-person Applicants 555
 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19
 已售單位
 Flats Sold
@@ -86,7 +86,7 @@ Flats Available
 301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 317 318 319
 2/F
 201 202 203 204 205 206 207 208 209 210 211 212 213 214 215 216 217 218 219
-最後更新日期  Last Modified Date  :  2026-12-08 19:14
+最後更新日期  Last Modified Date  :  2026-12-09 17:18
 裕豐苑 D座 YU FUNG COURT BLOCK D
 匯東街12號   |   12 WUI TUNG STREET
 居屋 2025 HOS 2025  
@@ -94,7 +94,7 @@ Flats Available
 No. of remaining flat(s) (BLOCK D) 227
 以下申請類別*的尚餘配額/可選單位數目 (包括A座、B座、C座及D座)
 Quota / flat(s) available for following application categories* (for BLOCK A, BLOCK B, BLOCK C & BLOCK D)
-其他家庭申請者 Other Family Applicants 363
+一人申請者 One-person Applicants 555
 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19
 已售單位
 Flats Sold

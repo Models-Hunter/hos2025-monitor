@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T20:10:36.756431+08:00",
+  "generated_at": "2026-12-09T19:22:29.471135+08:00",
   "validation_version": 1,
-  "source_manifest_sha256": "269576c16cebb8f354a65bbae1df844be4718abf363d7645b2b8ed6237c56f66",
+  "source_manifest_sha256": "d6b349722c7a1ba55cde8d0eee8084f47d6168e20541dfe23a372590ed1a7c07",
   "projects": [
     {
       "id": "KaiYeung",
@@ -11,7 +11,7 @@
       "blocks": [
         {
           "block": "A",
-          "updated": "2026年12月08日 19時14分",
+          "updated": "2026年12月09日 17時18分",
           "remaining": 60,
           "units": [
             {
@@ -1636,7 +1636,7 @@
         },
         {
           "block": "B",
-          "updated": "2026年12月08日 19時14分",
+          "updated": "2026年12月09日 17時18分",
           "remaining": 50,
           "units": [
             {
@@ -17000,7 +17000,7 @@
       "blocks": [
         {
           "block": "A",
-          "updated": "2026年12月08日 19時14分",
+          "updated": "2026年12月09日 17時18分",
           "remaining": 22,
           "units": [
             {
@@ -18557,7 +18557,7 @@
         },
         {
           "block": "B",
-          "updated": "2026年12月08日 19時14分",
+          "updated": "2026年12月09日 17時18分",
           "remaining": 61,
           "units": [
             {
@@ -27293,7 +27293,7 @@
       "blocks": [
         {
           "block": "A",
-          "updated": "2026年12月08日 19時14分",
+          "updated": "2026年12月09日 17時18分",
           "remaining": 153,
           "units": [
             {
@@ -30195,7 +30195,7 @@
         },
         {
           "block": "B",
-          "updated": "2026年12月08日 19時14分",
+          "updated": "2026年12月09日 17時18分",
           "remaining": 189,
           "units": [
             {
@@ -42644,9 +42644,81 @@
           "floor": "9",
           "unit": "12",
           "price": 1978500.0
+        },
+        {
+          "serial": 1077,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "20",
+          "unit": "12",
+          "price": 2012500.0
+        },
+        {
+          "serial": 1078,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "25",
+          "unit": "06",
+          "price": 2078400.0
+        },
+        {
+          "serial": 1079,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "29",
+          "unit": "06",
+          "price": 2098400.0
+        },
+        {
+          "serial": 1080,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "31",
+          "unit": "06",
+          "price": 2106800.0
+        },
+        {
+          "serial": 1081,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "18",
+          "unit": "05",
+          "price": 1989300.0
+        },
+        {
+          "serial": 1082,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "24",
+          "unit": "09",
+          "price": 4044500.0
+        },
+        {
+          "serial": 1083,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "33",
+          "unit": "08",
+          "price": 2059800.0
+        },
+        {
+          "serial": 1084,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "34",
+          "unit": "17",
+          "price": 2017900.0
         }
       ],
-      "transaction_count": 1076,
+      "transaction_count": 1084,
       "transactions_verified": false,
       "warnings": []
     },
@@ -42658,7 +42730,7 @@
       "blocks": [
         {
           "block": "A",
-          "updated": "2026年12月08日 19時14分",
+          "updated": "2026年12月09日 17時18分",
           "remaining": 174,
           "units": [
             {
@@ -44344,7 +44416,7 @@
         },
         {
           "block": "B",
-          "updated": "2026年12月08日 19時14分",
+          "updated": "2026年12月09日 17時18分",
           "remaining": 104,
           "units": [
             {
@@ -46374,7 +46446,7 @@
         },
         {
           "block": "C",
-          "updated": "2026年12月08日 19時14分",
+          "updated": "2026年12月09日 17時18分",
           "remaining": 27,
           "units": [
             {
@@ -47764,7 +47836,7 @@
         },
         {
           "block": "D",
-          "updated": "2026年12月08日 19時14分",
+          "updated": "2026年12月09日 17時18分",
           "remaining": 77,
           "units": [
             {
@@ -61682,9 +61754,153 @@
           "floor": "40",
           "unit": "09",
           "price": 2492800.0
+        },
+        {
+          "serial": 1338,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "21",
+          "unit": "09",
+          "price": 1879600.0
+        },
+        {
+          "serial": 1339,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "35",
+          "unit": "08",
+          "price": 2569800.0
+        },
+        {
+          "serial": 1340,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "7",
+          "unit": "11",
+          "price": 2355300.0
+        },
+        {
+          "serial": 1341,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "15",
+          "unit": "02",
+          "price": 2552900.0
+        },
+        {
+          "serial": 1342,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "16",
+          "unit": "11",
+          "price": 2423400.0
+        },
+        {
+          "serial": 1343,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "27",
+          "unit": "10",
+          "price": 2494100.0
+        },
+        {
+          "serial": 1344,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "31",
+          "unit": "10",
+          "price": 2516900.0
+        },
+        {
+          "serial": 1345,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "37",
+          "unit": "10",
+          "price": 2542100.0
+        },
+        {
+          "serial": 1346,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "4",
+          "unit": "04",
+          "price": 2378800.0
+        },
+        {
+          "serial": 1347,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "15",
+          "unit": "11",
+          "price": 2438800.0
+        },
+        {
+          "serial": 1348,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "24",
+          "unit": "11",
+          "price": 2505100.0
+        },
+        {
+          "serial": 1349,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "34",
+          "unit": "11",
+          "price": 2558700.0
+        },
+        {
+          "serial": 1350,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "34",
+          "unit": "02",
+          "price": 2665800.0
+        },
+        {
+          "serial": 1351,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "10",
+          "unit": "04",
+          "price": 2471700.0
+        },
+        {
+          "serial": 1352,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "13",
+          "unit": "04",
+          "price": 2498600.0
+        },
+        {
+          "serial": 1353,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "5",
+          "unit": "09",
+          "price": 2264900.0
         }
       ],
-      "transaction_count": 1337,
+      "transaction_count": 1353,
       "transactions_verified": false,
       "warnings": []
     },
@@ -61696,7 +61912,7 @@
       "blocks": [
         {
           "block": "A",
-          "updated": "2026年12月08日 19時14分",
+          "updated": "2026年12月09日 17時18分",
           "remaining": 17,
           "units": [
             {
@@ -62333,7 +62549,7 @@
         },
         {
           "block": "B",
-          "updated": "2026年12月08日 19時14分",
+          "updated": "2026年12月09日 17時18分",
           "remaining": 117,
           "units": [
             {
@@ -64687,7 +64903,7 @@
         },
         {
           "block": "C",
-          "updated": "2026年12月08日 19時14分",
+          "updated": "2026年12月09日 17時18分",
           "remaining": 192,
           "units": [
             {
@@ -67265,7 +67481,7 @@
         },
         {
           "block": "D",
-          "updated": "2026年12月08日 19時14分",
+          "updated": "2026年12月09日 17時18分",
           "remaining": 227,
           "units": [
             {
@@ -81274,9 +81490,90 @@
           "floor": "8",
           "unit": "10",
           "price": 2257600.0
+        },
+        {
+          "serial": 1334,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "19",
+          "unit": "03",
+          "price": 2318900.0
+        },
+        {
+          "serial": 1335,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "20",
+          "unit": "03",
+          "price": 2326700.0
+        },
+        {
+          "serial": 1336,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "30",
+          "unit": "09",
+          "price": 1901300.0
+        },
+        {
+          "serial": 1337,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "31",
+          "unit": "01",
+          "price": 2430800.0
+        },
+        {
+          "serial": 1338,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "33",
+          "unit": "01",
+          "price": 2438800.0
+        },
+        {
+          "serial": 1339,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "34",
+          "unit": "01",
+          "price": 2442800.0
+        },
+        {
+          "serial": 1340,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "9",
+          "unit": "10",
+          "price": 2320800.0
+        },
+        {
+          "serial": 1341,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "10",
+          "unit": "13",
+          "price": 2410400.0
+        },
+        {
+          "serial": 1342,
+          "date": "09-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "27",
+          "unit": "10",
+          "price": 2397400.0
         }
       ],
-      "transaction_count": 1333,
+      "transaction_count": 1342,
       "transactions_verified": false,
       "warnings": []
     }

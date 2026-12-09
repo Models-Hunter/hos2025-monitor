@@ -7246,6 +7246,30 @@ BLOCK B
 1076 08-12-2026 B座
 BLOCK B
 9 12 1,978,500.00 - -
+1077 09-12-2026 A座
+BLOCK A
+20 12 2,012,500.00 - -
+1078 09-12-2026 A座
+BLOCK A
+25 6 2,078,400.00 - -
+1079 09-12-2026 A座
+BLOCK A
+29 6 2,098,400.00 - -
+1080 09-12-2026 A座
+BLOCK A
+31 6 2,106,800.00 - -
+1081 09-12-2026 B座
+BLOCK B
+18 5 1,989,300.00 - -
+1082 09-12-2026 B座
+BLOCK B
+24 9 4,044,500.00 - -
+1083 09-12-2026 B座
+BLOCK B
+33 8 2,059,800.00 - -
+1084 09-12-2026 B座
+BLOCK B
+34 17 2,017,900.00 - -
 第三部份 : 備註
 Part 3 : Remarks
 1. 在擁有人訂立買賣協議之後的1個工作日之內，賣方須在此記錄冊內記入該協議的日期。
@@ -7261,7 +7285,7 @@ The vendor should maintain this register until the first day on which the first 
 registered in the Land Registry.
 5. 下述互聯網可連結到此發展項目的價單: www.housingauthority.gov.hk/hos/2025/YingFai
 The price list of the development can be found in the following website: www.housingauthority.gov.hk/hos/2025/YingFai.
-更新日期及時間: 6PM, 08-12-2026
+更新日期及時間: 5PM, 09-12-2026
 (日-月-年)
-Date & Time of Update: 6PM, 08-12-2026
+Date & Time of Update: 5PM, 09-12-2026
 (DD-MM-YYYY)
