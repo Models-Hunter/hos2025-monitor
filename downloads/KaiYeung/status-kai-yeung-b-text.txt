@@ -1,11 +1,11 @@
 「出售居者有其屋計劃單位 2025」, 最新銷售情況: 
-最後更新日期: 2026年12月09日 17時18分
+最後更新日期: 2026年12月10日 12時13分
 屋苑: 啟陽苑 B座
 地址: 沐和街8號
-剩餘單位數目: 50
+剩餘單位數目: 0
 以下為申請類別的尚餘配額/可選單位數目: 
-一人申請者: 110
-以下為未售單位: 
+一人申請者: 0
+以下為已選單位: 
 1樓單位15, 
 1樓單位18, 
 1樓單位19, 
@@ -31,8 +31,8 @@
 9樓單位21, 
 11樓單位20, 
 11樓單位21, 
-12樓單位21, 
 
+12樓單位21, 
 14樓單位20, 
 14樓單位21, 
 15樓單位20, 
@@ -717,13 +717,13 @@
 40樓單位29.
 
 ‘Sale of Home Ownership Scheme Flats 2025’. The latest sales status is as follows: 
-Last Modified Date: December 09, 2026 at 17:18. 
+Last Modified Date: December 10, 2026 at 12:13. 
 Court: KAI YEUNG COURT BLOCK B. 
 Address: 8 Muk Wo Street. 
-Number of remaining flat(s): 50. 
+Number of remaining flat(s): 0. 
 The following are Quota / flat(s) available for application categories: 
-One-person Applicants: 110. 
-The following flats are available: 
+One-person Applicants: 0. 
+The following flats were selected: 
 Flat 15 1st Floor, 
 Flat 18 1st Floor, 
 Flat 19 1st Floor, 
@@ -749,8 +749,8 @@ Flat 20 9th Floor,
 Flat 21 9th Floor, 
 Flat 20 11th Floor, 
 Flat 21 11th Floor, 
-Flat 21 12th Floor, 
 
+Flat 21 12th Floor, 
 Flat 20 14th Floor, 
 Flat 21 14th Floor, 
 Flat 20 15th Floor, 

@@ -1,10 +1,10 @@
 「出售居者有其屋計劃單位 2025」, 最新銷售情況: 
-最後更新日期: 2026年12月09日 17時18分
+最後更新日期: 2026年12月10日 12時13分
 屋苑: 匯熙苑 B座
 地址: 錦義路1號
-剩餘單位數目: 61
+剩餘單位數目: 44
 以下為申請類別的尚餘配額/可選單位數目: 
-一人申請者: 83
+一人申請者: 65
 以下為未售單位: 
 2樓單位1, 
 2樓單位7, 
@@ -33,41 +33,42 @@
 5樓單位18, 
 5樓單位29, 
 
-5樓單位30, 
-6樓單位7, 
 6樓單位9, 
 6樓單位10, 
 6樓單位17, 
 6樓單位18, 
 6樓單位29, 
-7樓單位7, 
 7樓單位10, 
 7樓單位17, 
 7樓單位18, 
 7樓單位29, 
-8樓單位7, 
 8樓單位17, 
 8樓單位18, 
 9樓單位10, 
-9樓單位29, 
 10樓單位9, 
-10樓單位10, 
 10樓單位17, 
-10樓單位18, 
 11樓單位9, 
-11樓單位10, 
 11樓單位17, 
+14樓單位10, 
+16樓單位17.
+以下為已選單位: 
+5樓單位30, 
+6樓單位7, 
+7樓單位7, 
+8樓單位7, 
+9樓單位29, 
+10樓單位10, 
+10樓單位18, 
+11樓單位10, 
 12樓單位17, 
 13樓單位9, 
 13樓單位10, 
 13樓單位17, 
 14樓單位9, 
-14樓單位10, 
 14樓單位17, 
+
 14樓單位18, 
 16樓單位7, 
-16樓單位17, 
-
 16樓單位18.
 以下為已售單位: 
 2樓單位2, 
@@ -99,8 +100,8 @@
 3樓單位2, 
 3樓單位3, 
 3樓單位4, 
-3樓單位5, 
 
+3樓單位5, 
 3樓單位6, 
 3樓單位11, 
 3樓單位12, 
@@ -134,8 +135,8 @@
 4樓單位26, 
 4樓單位27, 
 4樓單位28, 
-4樓單位31, 
 
+4樓單位31, 
 4樓單位33, 
 4樓單位34, 
 5樓單位1, 
@@ -169,8 +170,8 @@
 6樓單位13, 
 6樓單位14, 
 6樓單位15, 
-6樓單位16, 
 
+6樓單位16, 
 6樓單位20, 
 6樓單位21, 
 6樓單位22, 
@@ -204,8 +205,8 @@
 7樓單位25, 
 7樓單位27, 
 7樓單位28, 
-7樓單位31, 
 
+7樓單位31, 
 7樓單位32, 
 7樓單位33, 
 8樓單位2, 
@@ -239,8 +240,8 @@
 9樓單位3, 
 9樓單位4, 
 9樓單位5, 
-9樓單位7, 
 
+9樓單位7, 
 9樓單位8, 
 9樓單位11, 
 9樓單位12, 
@@ -274,8 +275,8 @@
 10樓單位14, 
 10樓單位15, 
 10樓單位16, 
-10樓單位19, 
 
+10樓單位19, 
 10樓單位20, 
 10樓單位21, 
 10樓單位22, 
@@ -309,8 +310,8 @@
 11樓單位22, 
 11樓單位23, 
 11樓單位25, 
-11樓單位26, 
 
+11樓單位26, 
 11樓單位27, 
 11樓單位28, 
 11樓單位29, 
@@ -344,8 +345,8 @@
 12樓單位27, 
 12樓單位28, 
 12樓單位29, 
-12樓單位30, 
 
+12樓單位30, 
 12樓單位31, 
 12樓單位33, 
 12樓單位34, 
@@ -379,8 +380,8 @@
 14樓單位7, 
 14樓單位8, 
 14樓單位11, 
-14樓單位13, 
 
+14樓單位13, 
 14樓單位14, 
 14樓單位15, 
 14樓單位16, 
@@ -414,8 +415,8 @@
 15樓單位21, 
 15樓單位22, 
 15樓單位24, 
-15樓單位25, 
 
+15樓單位25, 
 15樓單位27, 
 15樓單位28, 
 15樓單位29, 
@@ -449,20 +450,20 @@
 16樓單位27, 
 16樓單位28, 
 16樓單位29, 
-16樓單位30, 
 
+16樓單位30, 
 16樓單位31, 
 16樓單位32, 
 16樓單位33, 
 16樓單位34.
 
 ‘Sale of Home Ownership Scheme Flats 2025’. The latest sales status is as follows: 
-Last Modified Date: December 09, 2026 at 17:18. 
+Last Modified Date: December 10, 2026 at 12:13. 
 Court: WUI HEI COURT BLOCK B. 
 Address: 1 Kam Yee Road. 
-Number of remaining flat(s): 61. 
+Number of remaining flat(s): 44. 
 The following are Quota / flat(s) available for application categories: 
-One-person Applicants: 83. 
+One-person Applicants: 65. 
 The following flats are available: 
 Flat 1 2nd Floor, 
 Flat 7 2nd Floor, 
@@ -491,41 +492,42 @@ Flat 17 5th Floor,
 Flat 18 5th Floor, 
 Flat 29 5th Floor, 
 
-Flat 30 5th Floor, 
-Flat 7 6th Floor, 
 Flat 9 6th Floor, 
 Flat 10 6th Floor, 
 Flat 17 6th Floor, 
 Flat 18 6th Floor, 
 Flat 29 6th Floor, 
-Flat 7 7th Floor, 
 Flat 10 7th Floor, 
 Flat 17 7th Floor, 
 Flat 18 7th Floor, 
 Flat 29 7th Floor, 
-Flat 7 8th Floor, 
 Flat 17 8th Floor, 
 Flat 18 8th Floor, 
 Flat 10 9th Floor, 
-Flat 29 9th Floor, 
 Flat 9 10th Floor, 
-Flat 10 10th Floor, 
 Flat 17 10th Floor, 
-Flat 18 10th Floor, 
 Flat 9 11th Floor, 
-Flat 10 11th Floor, 
 Flat 17 11th Floor, 
+Flat 10 14th Floor, 
+Flat 17 16th Floor.
+The following flats were selected: 
+Flat 30 5th Floor, 
+Flat 7 6th Floor, 
+Flat 7 7th Floor, 
+Flat 7 8th Floor, 
+Flat 29 9th Floor, 
+Flat 10 10th Floor, 
+Flat 18 10th Floor, 
+Flat 10 11th Floor, 
 Flat 17 12th Floor, 
 Flat 9 13th Floor, 
 Flat 10 13th Floor, 
 Flat 17 13th Floor, 
 Flat 9 14th Floor, 
-Flat 10 14th Floor, 
 Flat 17 14th Floor, 
+
 Flat 18 14th Floor, 
 Flat 7 16th Floor, 
-Flat 17 16th Floor, 
-
 Flat 18 16th Floor.
 The following flats were sold: 
 Flat 2 2nd Floor, 
@@ -557,8 +559,8 @@ Flat 1 3rd Floor,
 Flat 2 3rd Floor, 
 Flat 3 3rd Floor, 
 Flat 4 3rd Floor, 
-Flat 5 3rd Floor, 
 
+Flat 5 3rd Floor, 
 Flat 6 3rd Floor, 
 Flat 11 3rd Floor, 
 Flat 12 3rd Floor, 
@@ -592,8 +594,8 @@ Flat 24 4th Floor,
 Flat 26 4th Floor, 
 Flat 27 4th Floor, 
 Flat 28 4th Floor, 
-Flat 31 4th Floor, 
 
+Flat 31 4th Floor, 
 Flat 33 4th Floor, 
 Flat 34 4th Floor, 
 Flat 1 5th Floor, 
@@ -627,8 +629,8 @@ Flat 11 6th Floor,
 Flat 13 6th Floor, 
 Flat 14 6th Floor, 
 Flat 15 6th Floor, 
-Flat 16 6th Floor, 
 
+Flat 16 6th Floor, 
 Flat 20 6th Floor, 
 Flat 21 6th Floor, 
 Flat 22 6th Floor, 
@@ -662,8 +664,8 @@ Flat 24 7th Floor,
 Flat 25 7th Floor, 
 Flat 27 7th Floor, 
 Flat 28 7th Floor, 
-Flat 31 7th Floor, 
 
+Flat 31 7th Floor, 
 Flat 32 7th Floor, 
 Flat 33 7th Floor, 
 Flat 2 8th Floor, 
@@ -697,8 +699,8 @@ Flat 2 9th Floor,
 Flat 3 9th Floor, 
 Flat 4 9th Floor, 
 Flat 5 9th Floor, 
-Flat 7 9th Floor, 
 
+Flat 7 9th Floor, 
 Flat 8 9th Floor, 
 Flat 11 9th Floor, 
 Flat 12 9th Floor, 
@@ -732,8 +734,8 @@ Flat 13 10th Floor,
 Flat 14 10th Floor, 
 Flat 15 10th Floor, 
 Flat 16 10th Floor, 
-Flat 19 10th Floor, 
 
+Flat 19 10th Floor, 
 Flat 20 10th Floor, 
 Flat 21 10th Floor, 
 Flat 22 10th Floor, 
@@ -767,8 +769,8 @@ Flat 21 11th Floor,
 Flat 22 11th Floor, 
 Flat 23 11th Floor, 
 Flat 25 11th Floor, 
-Flat 26 11th Floor, 
 
+Flat 26 11th Floor, 
 Flat 27 11th Floor, 
 Flat 28 11th Floor, 
 Flat 29 11th Floor, 
@@ -802,8 +804,8 @@ Flat 26 12th Floor,
 Flat 27 12th Floor, 
 Flat 28 12th Floor, 
 Flat 29 12th Floor, 
-Flat 30 12th Floor, 
 
+Flat 30 12th Floor, 
 Flat 31 12th Floor, 
 Flat 33 12th Floor, 
 Flat 34 12th Floor, 
@@ -837,8 +839,8 @@ Flat 4 14th Floor,
 Flat 7 14th Floor, 
 Flat 8 14th Floor, 
 Flat 11 14th Floor, 
-Flat 13 14th Floor, 
 
+Flat 13 14th Floor, 
 Flat 14 14th Floor, 
 Flat 15 14th Floor, 
 Flat 16 14th Floor, 
@@ -872,8 +874,8 @@ Flat 20 15th Floor,
 Flat 21 15th Floor, 
 Flat 22 15th Floor, 
 Flat 24 15th Floor, 
-Flat 25 15th Floor, 
 
+Flat 25 15th Floor, 
 Flat 27 15th Floor, 
 Flat 28 15th Floor, 
 Flat 29 15th Floor, 
@@ -907,8 +909,8 @@ Flat 26 16th Floor,
 Flat 27 16th Floor, 
 Flat 28 16th Floor, 
 Flat 29 16th Floor, 
-Flat 30 16th Floor, 
 
+Flat 30 16th Floor, 
 Flat 31 16th Floor, 
 Flat 32 16th Floor, 
 Flat 33 16th Floor, 
