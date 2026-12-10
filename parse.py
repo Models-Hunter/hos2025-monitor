@@ -118,7 +118,45 @@ def main():
         output['projects'].append({'id':key,'name':name,'remaining':remaining,'verified':True,
                                    'blocks':blocks,'transactions':transactions,'transaction_count':len(transactions),
                                    'transactions_verified':False,'warnings':warnings})
-        print(name,'Remaining:',remaining,'Transactions parsed:',len(transactions))
+        
+        # Extract official transaction register update time
+        tx_updated = None
+
+        for pdf in manifest[key]['pdfs']:
+            if pdf['kind'] != 'transactions':
+                continue
+
+            tx_text = read_text(verified_path(key, pdf))
+
+            match = re.search(
+                r'(?:Date\s*&\s*Time\s*of\s*Update|更新日期及時間)'
+                r'\s*[:：]\s*(\d{1,2})(?::(\d{2}))?'
+                r'\s*([AP]M)\s*[,，]\s*(\d{2}-\d{2}-\d{4})',
+                tx_text,
+                re.I
+            )
+
+            if match:
+                hour, minute, period, day = match.groups()
+
+                try:
+                    dt = datetime.strptime(
+                        f'{hour}:{minute or "00"}{period.upper()}, {day}',
+                        '%I:%M%p, %d-%m-%Y'
+                    )
+
+                    tx_updated = dt.replace(
+                        tzinfo=timezone(timedelta(hours=8))
+                    ).isoformat(timespec='minutes')
+
+                except ValueError:
+                    tx_updated = None
+
+        output['projects'][-1]['transactions_updated'] = tx_updated
+
+        print(name, 'Transaction update:', tx_updated)
+        print(name, 'Remaining:', remaining, 'Transactions parsed:', len(transactions))
+
     # Ignore run timestamp when deciding whether the actual dashboard changed.
     content = lambda d:{k:v for k,v in d.items() if k!='generated_at'}
     if content(previous)==content(output):
