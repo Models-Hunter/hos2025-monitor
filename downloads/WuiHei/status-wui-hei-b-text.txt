@@ -1,10 +1,10 @@
 「出售居者有其屋計劃單位 2025」, 最新銷售情況: 
-最後更新日期: 2026年12月10日 12時13分
+最後更新日期: 2026年12月10日 13時16分
 屋苑: 匯熙苑 B座
 地址: 錦義路1號
-剩餘單位數目: 44
+剩餘單位數目: 30
 以下為申請類別的尚餘配額/可選單位數目: 
-一人申請者: 65
+一人申請者: 46
 以下為未售單位: 
 2樓單位1, 
 2樓單位7, 
@@ -18,57 +18,57 @@
 3樓單位8, 
 3樓單位10, 
 3樓單位29, 
-3樓單位30, 
-4樓單位1, 
 4樓單位7, 
 4樓單位9, 
 4樓單位10, 
 4樓單位17, 
 4樓單位18, 
 4樓單位29, 
-4樓單位30, 
 5樓單位9, 
 5樓單位10, 
 5樓單位17, 
 5樓單位18, 
 5樓單位29, 
-
-6樓單位9, 
 6樓單位10, 
 6樓單位17, 
 6樓單位18, 
+
 6樓單位29, 
-7樓單位10, 
 7樓單位17, 
-7樓單位18, 
-7樓單位29, 
 8樓單位17, 
-8樓單位18, 
-9樓單位10, 
-10樓單位9, 
-10樓單位17, 
-11樓單位9, 
-11樓單位17, 
-14樓單位10, 
-16樓單位17.
+10樓單位17.
 以下為已選單位: 
+3樓單位30, 
+4樓單位1, 
+4樓單位30, 
 5樓單位30, 
 6樓單位7, 
+6樓單位9, 
 7樓單位7, 
+7樓單位10, 
+7樓單位18, 
+7樓單位29, 
 8樓單位7, 
+8樓單位18, 
+9樓單位10, 
 9樓單位29, 
+10樓單位9, 
 10樓單位10, 
 10樓單位18, 
+11樓單位9, 
 11樓單位10, 
+11樓單位17, 
 12樓單位17, 
 13樓單位9, 
 13樓單位10, 
 13樓單位17, 
 14樓單位9, 
+14樓單位10, 
 14樓單位17, 
-
 14樓單位18, 
+
 16樓單位7, 
+16樓單位17, 
 16樓單位18.
 以下為已售單位: 
 2樓單位2, 
@@ -458,12 +458,12 @@
 16樓單位34.
 
 ‘Sale of Home Ownership Scheme Flats 2025’. The latest sales status is as follows: 
-Last Modified Date: December 10, 2026 at 12:13. 
+Last Modified Date: December 10, 2026 at 13:16. 
 Court: WUI HEI COURT BLOCK B. 
 Address: 1 Kam Yee Road. 
-Number of remaining flat(s): 44. 
+Number of remaining flat(s): 30. 
 The following are Quota / flat(s) available for application categories: 
-One-person Applicants: 65. 
+One-person Applicants: 46. 
 The following flats are available: 
 Flat 1 2nd Floor, 
 Flat 7 2nd Floor, 
@@ -477,57 +477,57 @@ Flat 7 3rd Floor,
 Flat 8 3rd Floor, 
 Flat 10 3rd Floor, 
 Flat 29 3rd Floor, 
-Flat 30 3rd Floor, 
-Flat 1 4th Floor, 
 Flat 7 4th Floor, 
 Flat 9 4th Floor, 
 Flat 10 4th Floor, 
 Flat 17 4th Floor, 
 Flat 18 4th Floor, 
 Flat 29 4th Floor, 
-Flat 30 4th Floor, 
 Flat 9 5th Floor, 
 Flat 10 5th Floor, 
 Flat 17 5th Floor, 
 Flat 18 5th Floor, 
 Flat 29 5th Floor, 
-
-Flat 9 6th Floor, 
 Flat 10 6th Floor, 
 Flat 17 6th Floor, 
 Flat 18 6th Floor, 
+
 Flat 29 6th Floor, 
-Flat 10 7th Floor, 
 Flat 17 7th Floor, 
-Flat 18 7th Floor, 
-Flat 29 7th Floor, 
 Flat 17 8th Floor, 
-Flat 18 8th Floor, 
-Flat 10 9th Floor, 
-Flat 9 10th Floor, 
-Flat 17 10th Floor, 
-Flat 9 11th Floor, 
-Flat 17 11th Floor, 
-Flat 10 14th Floor, 
-Flat 17 16th Floor.
+Flat 17 10th Floor.
 The following flats were selected: 
+Flat 30 3rd Floor, 
+Flat 1 4th Floor, 
+Flat 30 4th Floor, 
 Flat 30 5th Floor, 
 Flat 7 6th Floor, 
+Flat 9 6th Floor, 
 Flat 7 7th Floor, 
+Flat 10 7th Floor, 
+Flat 18 7th Floor, 
+Flat 29 7th Floor, 
 Flat 7 8th Floor, 
+Flat 18 8th Floor, 
+Flat 10 9th Floor, 
 Flat 29 9th Floor, 
+Flat 9 10th Floor, 
 Flat 10 10th Floor, 
 Flat 18 10th Floor, 
+Flat 9 11th Floor, 
 Flat 10 11th Floor, 
+Flat 17 11th Floor, 
 Flat 17 12th Floor, 
 Flat 9 13th Floor, 
 Flat 10 13th Floor, 
 Flat 17 13th Floor, 
 Flat 9 14th Floor, 
+Flat 10 14th Floor, 
 Flat 17 14th Floor, 
-
 Flat 18 14th Floor, 
+
 Flat 7 16th Floor, 
+Flat 17 16th Floor, 
 Flat 18 16th Floor.
 The following flats were sold: 
 Flat 2 2nd Floor, 

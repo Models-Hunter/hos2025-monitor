@@ -1,10 +1,10 @@
 「出售居者有其屋計劃單位 2025」, 最新銷售情況: 
-最後更新日期: 2026年12月10日 12時13分
+最後更新日期: 2026年12月10日 13時16分
 屋苑: 影輝苑 A座
 地址: 影業路16號
-剩餘單位數目: 144
+剩餘單位數目: 139
 以下為申請類別的尚餘配額/可選單位數目: 
-一人申請者: 329
+一人申請者: 322
 以下為未售單位: 
 2樓單位5, 
 2樓單位6, 
@@ -71,22 +71,18 @@
 14樓單位15, 
 14樓單位17, 
 15樓單位5, 
-15樓單位6, 
 15樓單位17, 
 15樓單位18, 
 16樓單位12, 
 16樓單位15, 
 16樓單位17, 
 16樓單位18, 
-17樓單位6, 
 17樓單位12, 
 17樓單位15, 
 17樓單位17, 
 17樓單位18, 
-18樓單位6, 
 18樓單位15, 
 18樓單位18, 
-19樓單位5, 
 19樓單位12, 
 19樓單位15, 
 19樓單位17, 
@@ -102,11 +98,11 @@
 22樓單位18, 
 23樓單位15, 
 23樓單位17, 
-
 23樓單位18, 
 24樓單位12, 
 24樓單位15, 
 24樓單位17, 
+
 25樓單位12, 
 25樓單位17, 
 25樓單位18, 
@@ -137,11 +133,11 @@
 34樓單位12, 
 34樓單位15, 
 35樓單位12, 
-
 35樓單位17, 
 35樓單位18, 
 36樓單位12, 
 36樓單位15, 
+
 36樓單位17, 
 36樓單位18, 
 37樓單位17, 
@@ -149,13 +145,16 @@
 38樓單位15, 
 38樓單位17, 
 38樓單位18, 
-39樓單位6, 
 39樓單位12, 
 39樓單位15, 
 39樓單位17, 
 39樓單位18.
 以下為已選單位: 
 11樓單位6, 
+15樓單位6, 
+17樓單位6, 
+18樓單位6, 
+19樓單位5, 
 19樓單位6, 
 20樓單位5, 
 20樓單位6, 
@@ -164,7 +163,8 @@
 24樓單位6, 
 30樓單位15, 
 31樓單位15, 
-34樓單位6.
+34樓單位6, 
+39樓單位6.
 以下為已售單位: 
 2樓單位1, 
 2樓單位2, 
@@ -752,12 +752,12 @@
 39樓單位22.
 
 ‘Sale of Home Ownership Scheme Flats 2025’. The latest sales status is as follows: 
-Last Modified Date: December 10, 2026 at 12:13. 
+Last Modified Date: December 10, 2026 at 13:16. 
 Court: YING FAI COURT BLOCK A. 
 Address: 16 Ying Yip Road. 
-Number of remaining flat(s): 144. 
+Number of remaining flat(s): 139. 
 The following are Quota / flat(s) available for application categories: 
-One-person Applicants: 329. 
+One-person Applicants: 322. 
 The following flats are available: 
 Flat 5 2nd Floor, 
 Flat 6 2nd Floor, 
@@ -824,22 +824,18 @@ Flat 12 14th Floor,
 Flat 15 14th Floor, 
 Flat 17 14th Floor, 
 Flat 5 15th Floor, 
-Flat 6 15th Floor, 
 Flat 17 15th Floor, 
 Flat 18 15th Floor, 
 Flat 12 16th Floor, 
 Flat 15 16th Floor, 
 Flat 17 16th Floor, 
 Flat 18 16th Floor, 
-Flat 6 17th Floor, 
 Flat 12 17th Floor, 
 Flat 15 17th Floor, 
 Flat 17 17th Floor, 
 Flat 18 17th Floor, 
-Flat 6 18th Floor, 
 Flat 15 18th Floor, 
 Flat 18 18th Floor, 
-Flat 5 19th Floor, 
 Flat 12 19th Floor, 
 Flat 15 19th Floor, 
 Flat 17 19th Floor, 
@@ -855,11 +851,11 @@ Flat 17 22nd Floor,
 Flat 18 22nd Floor, 
 Flat 15 23rd Floor, 
 Flat 17 23rd Floor, 
-
 Flat 18 23rd Floor, 
 Flat 12 24th Floor, 
 Flat 15 24th Floor, 
 Flat 17 24th Floor, 
+
 Flat 12 25th Floor, 
 Flat 17 25th Floor, 
 Flat 18 25th Floor, 
@@ -890,11 +886,11 @@ Flat 18 33rd Floor,
 Flat 12 34th Floor, 
 Flat 15 34th Floor, 
 Flat 12 35th Floor, 
-
 Flat 17 35th Floor, 
 Flat 18 35th Floor, 
 Flat 12 36th Floor, 
 Flat 15 36th Floor, 
+
 Flat 17 36th Floor, 
 Flat 18 36th Floor, 
 Flat 17 37th Floor, 
@@ -902,13 +898,16 @@ Flat 18 37th Floor,
 Flat 15 38th Floor, 
 Flat 17 38th Floor, 
 Flat 18 38th Floor, 
-Flat 6 39th Floor, 
 Flat 12 39th Floor, 
 Flat 15 39th Floor, 
 Flat 17 39th Floor, 
 Flat 18 39th Floor.
 The following flats were selected: 
 Flat 6 11th Floor, 
+Flat 6 15th Floor, 
+Flat 6 17th Floor, 
+Flat 6 18th Floor, 
+Flat 5 19th Floor, 
 Flat 6 19th Floor, 
 Flat 5 20th Floor, 
 Flat 6 20th Floor, 
@@ -917,7 +916,8 @@ Flat 5 24th Floor,
 Flat 6 24th Floor, 
 Flat 15 30th Floor, 
 Flat 15 31st Floor, 
-Flat 6 34th Floor.
+Flat 6 34th Floor, 
+Flat 6 39th Floor.
 The following flats were sold: 
 Flat 1 2nd Floor, 
 Flat 2 2nd Floor, 

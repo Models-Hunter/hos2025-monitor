@@ -1,10 +1,10 @@
 「出售居者有其屋計劃單位 2025」, 最新銷售情況: 
-最後更新日期: 2026年12月10日 12時13分
+最後更新日期: 2026年12月10日 13時16分
 屋苑: 匯熙苑 A座
 地址: 錦義路1號
-剩餘單位數目: 21
+剩餘單位數目: 16
 以下為申請類別的尚餘配額/可選單位數目: 
-一人申請者: 65
+一人申請者: 46
 以下為未售單位: 
 2樓單位5, 
 2樓單位6, 
@@ -17,18 +17,18 @@
 2樓單位20, 
 3樓單位5, 
 3樓單位6, 
-3樓單位7, 
-3樓單位8, 
 3樓單位9, 
 3樓單位17, 
 3樓單位18, 
 4樓單位5, 
-4樓單位6, 
+4樓單位6.
+以下為已選單位: 
+3樓單位7, 
+3樓單位8, 
 4樓單位7, 
 4樓單位17, 
+4樓單位19, 
 5樓單位17.
-以下為已選單位: 
-4樓單位19.
 以下為已售單位: 
 
 2樓單位1, 
@@ -406,12 +406,12 @@
 16樓單位30.
 
 ‘Sale of Home Ownership Scheme Flats 2025’. The latest sales status is as follows: 
-Last Modified Date: December 10, 2026 at 12:13. 
+Last Modified Date: December 10, 2026 at 13:16. 
 Court: WUI HEI COURT BLOCK A. 
 Address: 1 Kam Yee Road. 
-Number of remaining flat(s): 21. 
+Number of remaining flat(s): 16. 
 The following are Quota / flat(s) available for application categories: 
-One-person Applicants: 65. 
+One-person Applicants: 46. 
 The following flats are available: 
 Flat 5 2nd Floor, 
 Flat 6 2nd Floor, 
@@ -424,18 +424,18 @@ Flat 19 2nd Floor,
 Flat 20 2nd Floor, 
 Flat 5 3rd Floor, 
 Flat 6 3rd Floor, 
-Flat 7 3rd Floor, 
-Flat 8 3rd Floor, 
 Flat 9 3rd Floor, 
 Flat 17 3rd Floor, 
 Flat 18 3rd Floor, 
 Flat 5 4th Floor, 
-Flat 6 4th Floor, 
+Flat 6 4th Floor.
+The following flats were selected: 
+Flat 7 3rd Floor, 
+Flat 8 3rd Floor, 
 Flat 7 4th Floor, 
 Flat 17 4th Floor, 
+Flat 19 4th Floor, 
 Flat 17 5th Floor.
-The following flats were selected: 
-Flat 19 4th Floor.
 The following flats were sold: 
 
 Flat 1 2nd Floor, 
