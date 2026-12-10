@@ -1,9 +1,9 @@
 {
   "audit_version": 1,
   "auditor_build": "2.4.3-ascii-20261208-3",
-  "source_manifest_sha256": "59cfeefc0479067d0828d1a20cdcfeb2b7dc6610f26f213718f6a3f52f580a77",
-  "dashboard_generated_at": "2026-12-10T18:29:22.837518+08:00",
-  "dashboard_sha256": "22c8928555dfab8b32625d886671483408923f450915f57d4a3f805ae5959477",
+  "source_manifest_sha256": "791f908a1323496bef9638825e1cd3c467d7466a4fb4fd8e22612d521e9a6ec4",
+  "dashboard_generated_at": "2026-12-10T19:49:03.450990+08:00",
+  "dashboard_sha256": "0d3897716d3b96d8e11ec1b6a709524ed3924fce7d811e830892a8d46df15922",
   "projects": [
     {
       "id": "KaiYeung",
@@ -21,7 +21,7 @@
       "price_differences": [],
       "missing_from_dashboard": [],
       "extra_in_dashboard": [],
-      "pdf_sha256": "4313ee687e811e2ae1d4f098db9db9f8323990c69c067013d2bba6d02f70b357",
+      "pdf_sha256": "cfbce267af20f99facdd5e6cdf374931b85366505e250daa3f98d2748f1ce5db",
       "sales_status_audit": {
         "status": "matched",
         "matched_units": 1090,
@@ -54,7 +54,7 @@
       "price_differences": [],
       "missing_from_dashboard": [],
       "extra_in_dashboard": [],
-      "pdf_sha256": "f7c2f938f81319f2d320b34d733ac93c97b8b07ddaaf4af727f2bca1dc0d607f",
+      "pdf_sha256": "cba0de63ec14513fc7c60e7db5cc65ee9a9b797f812e8f4a398858280a27dd2d",
       "sales_status_audit": {
         "status": "matched",
         "matched_units": 820,
@@ -87,7 +87,7 @@
       "price_differences": [],
       "missing_from_dashboard": [],
       "extra_in_dashboard": [],
-      "pdf_sha256": "9afd64cae322af4d7b4836652980eada4fb3af8c3e6949c25b7b401359d4207c",
+      "pdf_sha256": "6ed1758ed00e69422a86661b7b122fbbf92175a242bad2c6b8541ab96a36d3c9",
       "sales_status_audit": {
         "status": "matched",
         "matched_units": 1408,
@@ -120,7 +120,7 @@
       "price_differences": [],
       "missing_from_dashboard": [],
       "extra_in_dashboard": [],
-      "pdf_sha256": "af445e32c7d455d59622edbc6d35e88b431b19f98f411ded20d2462f40bfbc80",
+      "pdf_sha256": "6f73c05eb3b10155c873e910343c9de60f5f324c4eaef20ee65ef7b56884ff4f",
       "sales_status_audit": {
         "status": "matched",
         "matched_units": 1730,
@@ -153,7 +153,7 @@
       "price_differences": [],
       "missing_from_dashboard": [],
       "extra_in_dashboard": [],
-      "pdf_sha256": "cd8c66296ba05dad4ebffa0b81f1e3114cd2274ec7d07131eebca981d8f50a54",
+      "pdf_sha256": "97f00cc958d224c8b050eff2f7b6390506de76884afa24d51c7c6e6b4537272f",
       "sales_status_audit": {
         "status": "matched",
         "matched_units": 1878,

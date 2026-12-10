@@ -34,15 +34,15 @@
 2402 2404 2406 2408 2410 2411 2413 2414 2415 2416 2417
 23/F
 2301 2303 2304 2305 2307 2309 2312 2314 2316
-最後更新日期  Last Modified Date  :  2026-12-10 13:16
+最後更新日期  Last Modified Date  :  2026-12-10 19:17
 啟陽苑 A座 KAI YEUNG COURT BLOCK A
 沐和街8號   |   8 Muk Wo Street
 居屋 2025 HOS 2025  
 剩餘單位數目(A座)
-No. of remaining flat(s) (BLOCK A) 0
+No. of remaining flat(s) (BLOCK A) 1
 以下申請類別*的尚餘配額/可選單位數目 (包括A座及B座)
 Quota / flat(s) available for following application categories* (for BLOCK A & BLOCK B)
-一人申請者 One-person Applicants 0
+一人申請者 One-person Applicants 1
 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17
 已售單位
 Flats Sold
@@ -102,15 +102,15 @@ Flats Available
 601 603 604 606 608 610 613 614 615 616 617
 5/F
 501 502 504 505 507 509 511 512 514 516
-最後更新日期  Last Modified Date  :  2026-12-10 13:16
+最後更新日期  Last Modified Date  :  2026-12-10 19:17
 啟陽苑 A座 KAI YEUNG COURT BLOCK A
 沐和街8號   |   8 Muk Wo Street
 居屋 2025 HOS 2025  
 剩餘單位數目(A座)
-No. of remaining flat(s) (BLOCK A) 0
+No. of remaining flat(s) (BLOCK A) 1
 以下申請類別*的尚餘配額/可選單位數目 (包括A座及B座)
 Quota / flat(s) available for following application categories* (for BLOCK A & BLOCK B)
-一人申請者 One-person Applicants 0
+一人申請者 One-person Applicants 1
 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17
 已售單位
 Flats Sold
@@ -142,15 +142,15 @@ Flats Available
 201 202 205 207 209 210 211 212 213 215 217
 1/F
 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117
-最後更新日期  Last Modified Date  :  2026-12-10 13:16
+最後更新日期  Last Modified Date  :  2026-12-10 19:17
 啟陽苑 A座 KAI YEUNG COURT BLOCK A
 沐和街8號   |   8 Muk Wo Street
 居屋 2025 HOS 2025  
 剩餘單位數目(A座)
-No. of remaining flat(s) (BLOCK A) 0
+No. of remaining flat(s) (BLOCK A) 1
 以下申請類別*的尚餘配額/可選單位數目 (包括A座及B座)
 Quota / flat(s) available for following application categories* (for BLOCK A & BLOCK B)
-一人申請者 One-person Applicants 0
+一人申請者 One-person Applicants 1
 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17
 已售單位
 Flats Sold
