@@ -1,3 +1,4 @@
+
 name: HOS2025 Daily Monitor
 
 on:
@@ -8,10 +9,12 @@ on:
         type: boolean
         default: false
   schedule:
-    - cron: '30 14 * * *'
+    - cron: '*/15 * * * *'
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: hos2025-monitor
@@ -21,6 +24,7 @@ jobs:
   fetch:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+
     steps:
       - uses: actions/checkout@v4
 
@@ -57,6 +61,39 @@ jobs:
             git push
           fi
 
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Prepare website
+        run: |
+          mkdir -p _pages
+          cp -a site _pages/
+          cp -a data _pages/
+          cp -a downloads _pages/
+          if [ -f index.html ]; then
+            cp index.html _pages/
+          fi
+          if [ -f .nojekyll ]; then
+            cp .nojekyll _pages/
+          fi
+
+      - name: Upload website
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _pages
+
       - name: Report failure
         if: failure()
-        run: echo '同步失敗：未完成驗證或提交；保留 GitHub 上最後已成功發布的版本。' >> "$GITHUB_STEP_SUMMARY"
+        run: echo '同步失敗：請檢查執行紀錄及最後成功發布版本。' >> "$GITHUB_STEP_SUMMARY"
+
+  deploy:
+    needs: fetch
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploy GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
