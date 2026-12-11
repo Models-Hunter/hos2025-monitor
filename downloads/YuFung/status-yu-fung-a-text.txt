@@ -1,17 +1,17 @@
 「出售居者有其屋計劃單位 2025」, 最新銷售情況: 
-最後更新日期: 2026年12月11日 13時26分
+最後更新日期: 2026年12月11日 15時53分
 屋苑: 裕豐苑 A座
 地址: 匯東街12號
-剩餘單位數目: 5
+剩餘單位數目: 2
 以下為申請類別的尚餘配額/可選單位數目: 
-一人申請者: 389
+一人申請者: 357
 以下為未售單位: 
 2樓單位1, 
-2樓單位2, 
+2樓單位2.
+以下為已選單位: 
 2樓單位10, 
 3樓單位1, 
-4樓單位1.
-以下為已選單位: 
+4樓單位1, 
 4樓單位2, 
 5樓單位1, 
 5樓單位2, 
@@ -169,19 +169,19 @@
 15樓單位12.
 
 ‘Sale of Home Ownership Scheme Flats 2025’. The latest sales status is as follows: 
-Last Modified Date: December 11, 2026 at 13:26. 
+Last Modified Date: December 11, 2026 at 15:53. 
 Court: YU FUNG COURT BLOCK A. 
 Address: 12 WUI TUNG STREET. 
-Number of remaining flat(s): 5. 
+Number of remaining flat(s): 2. 
 The following are Quota / flat(s) available for application categories: 
-One-person Applicants: 389. 
+One-person Applicants: 357. 
 The following flats are available: 
 Flat 1 2nd Floor, 
-Flat 2 2nd Floor, 
+Flat 2 2nd Floor.
+The following flats were selected: 
 Flat 10 2nd Floor, 
 Flat 1 3rd Floor, 
-Flat 1 4th Floor.
-The following flats were selected: 
+Flat 1 4th Floor, 
 Flat 2 4th Floor, 
 Flat 1 5th Floor, 
 Flat 2 5th Floor, 

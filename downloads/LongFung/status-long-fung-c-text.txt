@@ -1,10 +1,10 @@
 「出售居者有其屋計劃單位 2025」, 最新銷售情況: 
-最後更新日期: 2026年12月11日 13時26分
+最後更新日期: 2026年12月11日 15時53分
 屋苑: 朗風苑 C座
 地址: 朗風街18號
-剩餘單位數目: 9
+剩餘單位數目: 8
 以下為申請類別的尚餘配額/可選單位數目: 
-一人申請者: 253
+一人申請者: 223
 以下為未售單位: 
 3樓單位2, 
 3樓單位6, 
@@ -13,12 +13,12 @@
 4樓單位6, 
 5樓單位2, 
 5樓單位6, 
-5樓單位11, 
-6樓單位11.
+5樓單位11.
 以下為已選單位: 
 3樓單位3, 
 4樓單位3, 
 6樓單位2, 
+6樓單位11, 
 7樓單位6, 
 7樓單位11, 
 8樓單位11, 
@@ -363,12 +363,12 @@
 40樓單位10.
 
 ‘Sale of Home Ownership Scheme Flats 2025’. The latest sales status is as follows: 
-Last Modified Date: December 11, 2026 at 13:26. 
+Last Modified Date: December 11, 2026 at 15:53. 
 Court: LONG FUNG COURT BLOCK C. 
 Address: 18 Long Fung Street. 
-Number of remaining flat(s): 9. 
+Number of remaining flat(s): 8. 
 The following are Quota / flat(s) available for application categories: 
-One-person Applicants: 253. 
+One-person Applicants: 223. 
 The following flats are available: 
 Flat 2 3rd Floor, 
 Flat 6 3rd Floor, 
@@ -377,12 +377,12 @@ Flat 2 4th Floor,
 Flat 6 4th Floor, 
 Flat 2 5th Floor, 
 Flat 6 5th Floor, 
-Flat 11 5th Floor, 
-Flat 11 6th Floor.
+Flat 11 5th Floor.
 The following flats were selected: 
 Flat 3 3rd Floor, 
 Flat 3 4th Floor, 
 Flat 2 6th Floor, 
+Flat 11 6th Floor, 
 Flat 6 7th Floor, 
 Flat 11 7th Floor, 
 Flat 11 8th Floor, 

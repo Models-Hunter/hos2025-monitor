@@ -1,15 +1,14 @@
 「出售居者有其屋計劃單位 2025」, 最新銷售情況: 
-最後更新日期: 2026年12月11日 13時26分
+最後更新日期: 2026年12月11日 15時53分
 屋苑: 朗風苑 B座
 地址: 朗風街18號
-剩餘單位數目: 66
+剩餘單位數目: 58
 以下為申請類別的尚餘配額/可選單位數目: 
-一人申請者: 253
+一人申請者: 223
 以下為未售單位: 
 3樓單位1, 
 3樓單位2, 
 3樓單位4, 
-3樓單位6, 
 3樓單位10, 
 3樓單位11, 
 4樓單位2, 
@@ -32,20 +31,18 @@
 8樓單位10, 
 8樓單位16, 
 9樓單位1, 
-
 9樓單位2, 
+
 9樓單位10, 
 9樓單位16, 
 10樓單位1, 
 10樓單位2, 
-10樓單位10, 
 11樓單位1, 
 11樓單位16, 
 12樓單位1, 
 12樓單位16, 
 13樓單位1, 
 14樓單位1, 
-14樓單位10, 
 14樓單位16, 
 15樓單位16, 
 16樓單位1, 
@@ -61,39 +58,42 @@
 23樓單位1, 
 23樓單位16, 
 25樓單位1, 
-27樓單位16, 
 29樓單位1, 
 29樓單位16, 
-30樓單位1, 
 30樓單位16, 
-31樓單位1, 
-
 31樓單位16, 
 34樓單位16, 
-35樓單位16, 
 40樓單位10, 
-40樓單位11, 
 40樓單位16.
 以下為已選單位: 
+
 3樓單位3, 
+3樓單位6, 
 8樓單位2, 
+10樓單位10, 
 11樓單位2, 
 13樓單位10, 
+14樓單位10, 
 14樓單位11, 
 15樓單位10, 
 17樓單位10, 
 22樓單位1, 
 26樓單位1, 
+27樓單位16, 
 28樓單位16, 
+30樓單位1, 
+31樓單位1, 
 32樓單位1, 
 33樓單位1, 
 34樓單位1, 
+35樓單位16, 
 36樓單位16, 
 37樓單位1, 
 37樓單位16, 
 38樓單位1, 
 39樓單位16, 
-40樓單位1.
+40樓單位1, 
+40樓單位11.
 以下為已售單位: 
 3樓單位5, 
 3樓單位7, 
@@ -528,17 +528,16 @@
 40樓單位15.
 
 ‘Sale of Home Ownership Scheme Flats 2025’. The latest sales status is as follows: 
-Last Modified Date: December 11, 2026 at 13:26. 
+Last Modified Date: December 11, 2026 at 15:53. 
 Court: LONG FUNG COURT BLOCK B. 
 Address: 18 Long Fung Street. 
-Number of remaining flat(s): 66. 
+Number of remaining flat(s): 58. 
 The following are Quota / flat(s) available for application categories: 
-One-person Applicants: 253. 
+One-person Applicants: 223. 
 The following flats are available: 
 Flat 1 3rd Floor, 
 Flat 2 3rd Floor, 
 Flat 4 3rd Floor, 
-Flat 6 3rd Floor, 
 Flat 10 3rd Floor, 
 Flat 11 3rd Floor, 
 Flat 2 4th Floor, 
@@ -561,20 +560,18 @@ Flat 1 8th Floor,
 Flat 10 8th Floor, 
 Flat 16 8th Floor, 
 Flat 1 9th Floor, 
-
 Flat 2 9th Floor, 
+
 Flat 10 9th Floor, 
 Flat 16 9th Floor, 
 Flat 1 10th Floor, 
 Flat 2 10th Floor, 
-Flat 10 10th Floor, 
 Flat 1 11th Floor, 
 Flat 16 11th Floor, 
 Flat 1 12th Floor, 
 Flat 16 12th Floor, 
 Flat 1 13th Floor, 
 Flat 1 14th Floor, 
-Flat 10 14th Floor, 
 Flat 16 14th Floor, 
 Flat 16 15th Floor, 
 Flat 1 16th Floor, 
@@ -590,39 +587,42 @@ Flat 16 22nd Floor,
 Flat 1 23rd Floor, 
 Flat 16 23rd Floor, 
 Flat 1 25th Floor, 
-Flat 16 27th Floor, 
 Flat 1 29th Floor, 
 Flat 16 29th Floor, 
-Flat 1 30th Floor, 
 Flat 16 30th Floor, 
-Flat 1 31st Floor, 
-
 Flat 16 31st Floor, 
 Flat 16 34th Floor, 
-Flat 16 35th Floor, 
 Flat 10 40th Floor, 
-Flat 11 40th Floor, 
 Flat 16 40th Floor.
 The following flats were selected: 
+
 Flat 3 3rd Floor, 
+Flat 6 3rd Floor, 
 Flat 2 8th Floor, 
+Flat 10 10th Floor, 
 Flat 2 11th Floor, 
 Flat 10 13th Floor, 
+Flat 10 14th Floor, 
 Flat 11 14th Floor, 
 Flat 10 15th Floor, 
 Flat 10 17th Floor, 
 Flat 1 22nd Floor, 
 Flat 1 26th Floor, 
+Flat 16 27th Floor, 
 Flat 16 28th Floor, 
+Flat 1 30th Floor, 
+Flat 1 31st Floor, 
 Flat 1 32nd Floor, 
 Flat 1 33rd Floor, 
 Flat 1 34th Floor, 
+Flat 16 35th Floor, 
 Flat 16 36th Floor, 
 Flat 1 37th Floor, 
 Flat 16 37th Floor, 
 Flat 1 38th Floor, 
 Flat 16 39th Floor, 
-Flat 1 40th Floor.
+Flat 1 40th Floor, 
+Flat 11 40th Floor.
 The following flats were sold: 
 Flat 5 3rd Floor, 
 Flat 7 3rd Floor, 
