@@ -1,0 +1,87 @@
+name: Update official time display
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/update-official-times.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: hos2025-monitor
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Update display only
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          p = Path('site/index.html')
+          html = p.read_text(encoding='utf-8')
+          marker = 'HOS_OFFICIAL_TIME_DISPLAY_249'
+          if marker in html:
+              print('Display patch already installed.')
+              raise SystemExit(0)
+          if not all(re.search(r'id\s*=\s*[\"\']' + x + r'[\"\']', html) for x in ['officialTimes', 'syncSuccess']):
+              raise SystemExit('Expected display elements not found; original retained.')
+          if not re.search(r'</body\s*>', html, re.I) or 'V2.4.8' not in html:
+              raise SystemExit('Expected V2.4.8 HTML not found; original retained.')
+          script = '''
+          <!-- HOS_OFFICIAL_TIME_DISPLAY_249 -->
+          <script>
+          (() => {
+            const host = document.getElementById('officialTimes');
+            if (!host) return;
+            const css = document.createElement('style');
+            css.textContent = `
+              #officialTimes .hos-sales-time { color: #4ade80 !important; font-weight: 600; font-size: 15px; line-height: 1.6; }
+              #officialTimes .hos-tx-time { color: #94a3b8 !important; font-size: 14px; line-height: 1.6; }
+              #officialTimes .hos-time-unknown { color: #fbbf24 !important; }
+            `;
+            document.head.appendChild(css);
+            const highlight = () => {
+              for (const el of host.querySelectorAll('div, p, span')) {
+                if (el.children.length) continue;
+                const t = el.textContent.trim();
+                const sales = /^é·å®ææ³/.test(t);
+                const tx = /^æäº¤ç´é/.test(t);
+                if (!sales && !tx) continue;
+                el.classList.toggle('hos-sales-time', sales);
+                el.classList.toggle('hos-tx-time', tx);
+                el.classList.toggle('hos-time-unknown', /æªè½ç¢ºèª|æªæå®æ¹æ¥æ|æªç¥|å¾æ ¸å¯¦/.test(t));
+              }
+            };
+            highlight();
+            new MutationObserver(highlight).observe(host, {childList:true, subtree:true, characterData:true});
+          })();
+          </script>
+          '''
+          html = re.sub(r'</body\s*>', lambda m: script + '\n' + m.group(0), html, count=1, flags=re.I)
+          html = re.sub(r'(<(?:title|h1)\b[^>]*>[^<]*)V2\.4\.8', r'\g<1>V2.4.9', html, flags=re.I)
+          p.write_text(html, encoding='utf-8')
+          print('Official dates display updated; other code retained.')
+          PY
+      - name: Save display update
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add site/index.html
+          if ! git diff --cached --quiet; then
+            git commit -m 'Improve official sales and transaction date display'
+            git push origin main
+          fi
+      - name: Trigger existing monitor and deployment
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run daily.yml --ref main
