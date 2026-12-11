@@ -212,6 +212,37 @@ def verify_transaction_history(name, old_rows, new_rows):
     return sum(missing_serial.values())
 
 
+# Explicit, source-reviewed correction: Wui Hei Court register, 2026-12-11 19:00 HKT.
+# The supplied 73-page PDF contains serials 1..857; A/2/06 is absent.
+# PDF SHA256: 091037ecac966e1000ec4446bc51682aabd357b1273647b6826db346bdcdccc8
+# Only the exact reviewed normalized snapshot is eligible. Do not generalize
+# this exception to other removed rows, dates, projects or source versions.
+REVIEWED_WUIHEI_ROWS_SHA256 = 'cfb71cf4b0f7fade3a1b1e1b9076e9566cd503ae7caae4350516896bac17f8a5'
+REVIEWED_WUIHEI_REMOVAL = {
+    'serial': 841, 'date': '11-12-2026', 'cancelled': None,
+    'block': 'A', 'floor': '2', 'unit': '06', 'price': 1856900.0
+}
+
+
+def apply_reviewed_correction(project, old_rows, new_rows, updated):
+    if project != 'WuiHei' or updated != '2026-12-11T19:00+08:00':
+        return old_rows, None
+    old_match = [r for r in old_rows if business_identity(r) == business_identity(REVIEWED_WUIHEI_REMOVAL)]
+    if len(old_match) != 1 or old_match[0] != REVIEWED_WUIHEI_REMOVAL:
+        return old_rows, None
+    if len(new_rows) != 857 or [r['serial'] for r in new_rows] != list(range(1, 858)):
+        return old_rows, None
+    if any((r['block'], str(r['floor']), str(r['unit']).zfill(2)) == ('A', '2', '06') for r in new_rows):
+        return old_rows, None
+    digest = hashlib.sha256(json.dumps(new_rows, sort_keys=True, separators=(',', ':'), ensure_ascii=False).encode('utf-8')).hexdigest()
+    if digest != REVIEWED_WUIHEI_ROWS_SHA256:
+        return old_rows, None
+    emit_row('REVIEWED OFFICIAL REGISTER REMOVAL (not a cancellation)', old_match[0])
+    print('Reviewed register timestamp:', updated, 'normalized rows SHA256:', digest, flush=True)
+    return ([r for r in old_rows if r is not old_match[0]],
+            '官方成交冊修訂：2026-12-11 19:00 版本未再列出匯熙苑 A座2樓06室原成交（原編號841）；原因未載明，非已證實撤銷。')
+
+
 def main():
     DATA.mkdir(exist_ok=True)
     index = json.loads((DATA / 'index.json').read_text(encoding='utf-8'))
@@ -257,11 +288,14 @@ def main():
         unique = {json.dumps(r, sort_keys=True): r for r in transactions}
         transactions = sorted(unique.values(), key=lambda r: (r['serial'], r['date'], r['block'], r['floor'], r['unit']))
         old_rows = old_projects.get(key, {}).get('transactions', [])
-        verify_transaction_history(name, old_rows, transactions)
         remaining = sum(b['remaining'] for b in blocks)
         tx_updated = None
         if transaction_times and None not in transaction_times and len(set(transaction_times)) == 1:
             tx_updated = transaction_times[0]
+        continuity_rows, correction_warning = apply_reviewed_correction(key, old_rows, transactions, tx_updated)
+        verify_transaction_history(name, continuity_rows, transactions)
+        if correction_warning:
+            warnings.append(correction_warning)
         if tx_updated is None:
             warnings.append('未能確認成交紀錄冊官方更新日期')
         output['projects'].append({
