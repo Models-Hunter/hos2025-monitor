@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>居屋2025 智能選樓 V2.4.8｜綜合銷控與選樓</title>
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>居屋2025 智能選樓 V2.4.10｜綜合銷控與選樓</title>
 <style>
 *{box-sizing:border-box}body{background:#0f172a;color:#f1f5f9;font-family:-apple-system,BlinkMacSystemFont,sans-serif;margin:0;padding:16px}h1{font-size:25px}h2{font-size:20px}.panel{background:#1e293b;border-radius:12px;padding:16px;margin:14px 0}.filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}label{font-size:13px;color:#cbd5e1}select,input,button{width:100%;padding:10px;margin-top:5px;background:#334155;color:white;border:1px solid #475569;border-radius:8px;font-size:16px}button{cursor:pointer}.table-wrap{overflow:auto;max-height:70vh}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:13px}th,td{padding:10px 8px;text-align:left;border-bottom:1px solid #334155}th{background:#334155;position:sticky;top:0}.ok{color:#4ade80}.warn{color:#fbbf24}.error{color:#f87171}.muted{color:#94a3b8;font-size:13px}a{color:#60a5fa}.big{font-size:32px;font-weight:bold}.summary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.summary>div{background:#0f172a;padding:12px;border-radius:8px}.summary strong{font-size:20px;display:block;margin-top:6px}.note{font-size:13px;line-height:1.55}.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}@media(min-width:850px){.filters{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .multi{min-width:0;position:relative}.multi-title{font-size:13px;color:#cbd5e1;display:block}.multi details{margin-top:5px;border:1px solid #475569;border-radius:8px;background:#334155;color:#fff}.multi summary{padding:10px;cursor:pointer;font-size:16px;overflow-wrap:anywhere;list-style:none}.multi summary::-webkit-details-marker{display:none}.multi summary::after{content:' ▾';float:right}.multi details[open] summary{border-bottom:1px solid #64748b}.multi-options{padding:6px;max-height:260px;overflow:auto}.multi-options label{display:flex;align-items:center;gap:8px;padding:8px 4px;color:#fff;font-size:14px;cursor:pointer;overflow-wrap:anywhere}.multi-options input[type=checkbox]{width:19px;height:19px;margin:0;flex:0 0 19px;padding:0;accent-color:#60a5fa}.multi-clear{font-size:13px;margin:0 0 4px;padding:6px}.multi-help{grid-column:1/-1;margin:0;font-size:13px;color:#94a3b8;line-height:1.5}
@@ -9,7 +9,7 @@
 .official-group{border-bottom:1px solid #334155;padding:12px 0}.official-group:last-child{border-bottom:0}.official-group strong{display:block;color:#f1f5f9;margin-bottom:5px}.official-group div{margin:4px 0;overflow-wrap:anywhere}
 .estate-sketch svg{display:block;width:100%;max-width:790px;height:auto;margin:10px auto}.estate-label{font-size:16px;stroke:#101b28;stroke-width:4px;stroke-linejoin:round;paint-order:stroke fill}.plan-links{display:flex;flex-wrap:wrap;gap:10px}.plan-links a{display:inline-block;padding:12px;background:#0f172a;border:1px solid #475569;border-radius:8px}.plan-unit-button{display:inline-block;min-width:60px;width:auto;margin:0;padding:6px 8px}.panel#floorPlans{scroll-margin-top:12px}
 </style></head>
-<body><h1>居屋2025 智能選樓 V2.4.8</h1><p id="status">正在讀取資料…</p><p id="scopeWarning" class="error note" role="alert"></p>
+<body><h1>居屋2025 智能選樓 V2.4.10</h1><p id="status">正在讀取資料…</p><p id="scopeWarning" class="error note" role="alert"></p>
 <div class="panel" id="syncPanel"><h2>官方成交紀錄及銷控更新</h2><div class="sync-actions"><button type="button" id="refreshTop">↻ 重新載入已同步數據</button></div><p id="syncCheck" class="note muted">正在查詢最近同步紀錄…</p><p id="syncSuccess" class="note muted"></p><p class="note muted">官方PDF所載最後更新日期（香港時間）：</p><div id="officialTimes" class="note muted">待載入</div><p class="note muted">成交紀錄及銷售情況獨立更新；剩餘單位及熱力圖以銷控為準。系統檢查時間不代表官方PDF更新時間。</p></div>
 <div class="panel"><div class="muted">銷控表列出的未售單位</div><div class="big ok" id="total">—</div><div class="summary"><div><span class="muted">面積配對</span><strong id="coverage">—</strong></div><div><span class="muted">官方售價配對</span><strong id="priceCoverage">—</strong></div><div><span class="muted">景觀方向參考</span><strong id="viewCoverage">—</strong></div><div><span class="muted">面積差異</span><strong id="conflicts">—</strong></div></div><p id="updated" class="muted"></p><p id="priceSource" class="muted"></p><p id="warnings" class="warn note"></p><nav><a href="#selection">剩餘單位篩選</a>　｜　<a href="#transactions">成交紀錄</a>　｜　<a href="#heatmap">熱力圖</a></nav></div>
 <div class="panel"><h2>各屋苑未售單位概況</h2><div class="table-wrap"><table><thead><tr><th>屋苑</th><th>未售</th><th>最低價</th><th>最高價</th><th>中位呎價</th><th>售價配對</th></tr></thead><tbody id="estateSummary"></tbody></table></div><p class="muted">以目前銷控表為準，未售不等於白表單人仍有配額。</p></div>
@@ -302,4 +302,44 @@ async function init(){try{const [sales,master]=await Promise.all([fetchJSON('das
 function render(){const get=id=>$(id).value;const bound=(v,id,mult,lower)=>get(id)===''||(v!==null&&Number.isFinite(v)&&(lower?v>=Number(get(id))*mult:v<=Number(get(id))*mult));const choices=Object.fromEntries(multiIds.map(id=>[id,new Set(selected(id))]));let list=rows.filter(r=>{for(const id of multiIds)if(choices[id].size&&!choices[id].has(r[id]))return false;if(get('match')==='yes'&&r.area===null||get('match')==='no'&&r.area!==null)return false;if(get('priceMatch')==='yes'&&r.price===null||get('priceMatch')==='no'&&r.price!==null)return false;return bound(r.floorN,'floorMin',1,true)&&bound(r.floorN,'floorMax',1,false)&&bound(r.area,'areaMin',1,true)&&bound(r.area,'areaMax',1,false)&&bound(r.price,'priceMin',10000,true)&&bound(r.price,'priceMax',10000,false)&&bound(r.rate,'rateMax',1,false)});
  const sort=get('sort');const match=sort.match(/^(floor|area|price|rate)(Asc|Desc)$/);list.sort((a,b)=>{if(match){const key=match[1]==='floor'?'floorN':match[1],x=a[key],y=b[key];if(!Number.isFinite(x))return Number.isFinite(y)?1:0;if(!Number.isFinite(y))return -1;return match[2]==='Asc'?x-y:y-x}return a.project.localeCompare(b.project,'zh-Hant')||a.block.localeCompare(b.block)||a.unit.localeCompare(b.unit)||b.floorN-a.floorN});try{hmUpdate(list)}catch(e){$('hmInfo').textContent='熱力圖更新失敗：'+e.message;}const shown=list.slice(0,Number(get('limit')));$('count').textContent=`符合條件：${list.length}伙；顯示：${shown.length}伙`+(invalidScope.size?'（已排除範圍異常屋苑；非完整剩餘數）':'');const t=$('results');t.replaceChildren();for(const r of shown){const tr=document.createElement('tr');[r.project,r.block,r.floor,r.unit,r.areaText,money(r.price),rateText(r.rate),r.layout,r.direction,r.view,r.pages,r.pricePage,r.verified?'未售':'未售（待核對）'].forEach((v,i)=>cell(tr,v,i===4?(r.area!==null&&!r.conflict?'ok':'warn'):i===5?(r.price!==null?'ok':'warn'):i===12?(r.verified?'ok':'warn'):''));const diagram=document.createElement('td');diagram.append(planButton(r.project,r.block,r.floor,r.unit));tr.append(diagram);t.appendChild(tr)}}
 for(const e of $('selection').querySelectorAll('select,input[type=number]'))e.addEventListener('change',render);$('reset').addEventListener('click',()=>{for(const id of multiIds){clearMulti(id);$(id).querySelector('details').open=false}for(const e of $('selection').querySelectorAll('select,input[type=number]'))e.value='';$('sort').value='floorDesc';$('limit').value='100';render()});$('refresh').addEventListener('click',()=>location.reload());$('refreshTop').addEventListener('click',()=>location.reload());init();syncCheck();
+</script><!-- HOS_TIME_DISPLAY_V2410 --><script>
+(() => {
+  const host = document.getElementById('officialTimes');
+  const note = document.createElement('p');
+  note.className = 'note muted';
+  note.textContent = '自動更新說明：成交紀錄及銷售情況 PDF 獨立檢查，任何一類有新版本，均會重新解析及核對，成功後同步網站數據，包括剩餘單位資料。兩份文件日期不同屬正常情況，毋須擔心。剩餘伙數及熱力圖以銷控表為準，只有成交紀錄更新時，剩餘伙數未必改變。綠色為同一屋苑較新的文件日期，灰色為較早日期，黃色為日期不明。綠色不代表已即時核實官網最新版本。';
+  host.before(note);
+  function dates(s) {
+    const a = [];
+    function add(y,m,d,h,n,p) {
+      h = Number(h);
+      if (p) h = h % 12 + (/下午|PM/i.test(p) ? 12 : 0);
+      a.push(Date.UTC(+y,+m-1,+d,h,+n));
+    }
+    for (const x of s.matchAll(/(\d{4})[年/-](\d{1,2})[月/-](\d{1,2})日?\s*(上午|下午|AM|PM)?\s*(\d{1,2})[:時](\d{2})/gi)) add(x[1],x[2],x[3],x[5],x[6],x[4]);
+    for (const x of s.matchAll(/(\d{1,2})\/(\d{1,2})\/(\d{4})\s*(上午|下午|AM|PM)?\s*(\d{1,2}):(\d{2})(?::\d{2})?\s*(AM|PM)?/gi)) add(x[3],x[2],x[1],x[5],x[6],x[4]||x[7]);
+    return a;
+  }
+  function paint() {
+    const groups = new Map();
+    for (const el of host.querySelectorAll('div,p,span')) {
+      const s = el.textContent.trim();
+      if (el.children.length || !/^(銷售情況|成交紀錄)/.test(s)) continue;
+      const g = el.closest('.official-group') || el.parentElement;
+      const a = dates(s);
+      const t = a.length && !/未知|未能確認|待核實|未有官方日期|未提供/.test(s) ? Math.max(...a) : NaN;
+      if (!groups.has(g)) groups.set(g, []);
+      groups.get(g).push({el,t,sale:s.startsWith('銷售情況')});
+    }
+    for (const a of groups.values()) {
+      const ok = a.some(x=>x.sale) && a.some(x=>!x.sale) && a.every(x=>Number.isFinite(x.t));
+      const latest = Math.max(...a.map(x=>x.t));
+      for (const x of a) {
+        x.el.style.setProperty('color', !Number.isFinite(x.t) ? '#fbbf24' : !ok ? '#e2e8f0' : x.t===latest ? '#4ade80' : '#94a3b8', 'important');
+      }
+    }
+  }
+  paint();
+  new MutationObserver(paint).observe(host,{childList:true,subtree:true,characterData:true});
+})();
 </script></body></html>
