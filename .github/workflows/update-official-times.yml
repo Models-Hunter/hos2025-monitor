@@ -1,11 +1,12 @@
 name: Update official time display
 
-on:
+"on":
   push:
-    branches: [main]
+    branches:
+      - main
     paths:
-      - '.github/workflows/update-official-times.yml'
-  workflow_dispatch:
+      - .github/workflows/update-official-times.yml
+  workflow_dispatch: {}
 
 permissions:
   contents: write
@@ -22,117 +23,99 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - name: Update display only
+      - name: Patch website display
+        shell: bash
         run: |
-          python - <<'PY'
+          python3 - <<'PYTHON'
           from pathlib import Path
           import re
+          import subprocess
+          import tempfile
+
           p = Path('site/index.html')
           html = p.read_text(encoding='utf-8')
-          marker = 'HOS_OFFICIAL_TIME_DISPLAY_2410'
+          marker = 'HOS_DATE_COLORS_2410_FIXED'
           if marker in html:
-              print('Display patch already installed.')
+              print('Already updated')
               raise SystemExit(0)
-          if not all(re.search(r'id\s*=\s*["\']' + x + r'["\']', html) for x in ['officialTimes', 'syncSuccess']):
-              raise SystemExit('Expected display elements not found; original retained.')
-          if not re.search(r'</body\s*>', html, re.I) or not re.search(r'V2\.4\.(?:8|9)\b', html):
-              raise SystemExit('Expected V2.4.8 or V2.4.9 HTML not found; original retained.')
-          # Remove only our previous display patch, if already installed.
-          old = r'<!--\s*HOS_OFFICIAL_TIME_DISPLAY_249\s*-->\s*<script>.*?</script\s*>'
-          if 'HOS_OFFICIAL_TIME_DISPLAY_249' in html:
-              html, count = re.subn(old, '', html, flags=re.S|re.I)
-              if count != 1:
-                  raise SystemExit('Previous patch could not be identified safely; original retained.')
-          script = r'''<!-- HOS_OFFICIAL_TIME_DISPLAY_2410 -->
+          if not re.search(r'id=["\']officialTimes["\']', html) or not re.search(r'</body\s*>', html, re.I):
+              raise SystemExit('Unexpected HTML structure; no changes made')
+          for n in ('249', '2410'):
+              pattern = r'<!--\s*HOS_OFFICIAL_TIME_DISPLAY_' + n + r'\s*-->\s*<script\b[^>]*>.*?</script\s*>\s*(?:<!--\s*END_HOS_OFFICIAL_TIME_DISPLAY_' + n + r'\s*-->)?'
+              html = re.sub(pattern, '', html, flags=re.S|re.I)
+          script = r'''<!-- HOS_DATE_COLORS_2410_FIXED -->
           <script>
           (() => {
             const host = document.getElementById('officialTimes');
             if (!host) return;
-            const style = document.createElement('style');
-            style.textContent = `
-              #officialTimes .hos-date-newer {color:#4ade80!important;font-weight:600;line-height:1.65;}
-              #officialTimes .hos-date-earlier {color:#94a3b8!important;line-height:1.65;}
-              #officialTimes .hos-date-unknown {color:#fbbf24!important;line-height:1.65;}
-              #officialTimes .hos-date-known {color:#e2e8f0!important;line-height:1.65;}
-              #hos-sync-explanation {color:#cbd5e1;line-height:1.65;font-size:13px;border:1px solid #475569;border-radius:8px;padding:12px;margin:12px 0;}
-              #hos-sync-explanation p {margin:6px 0;}
-            `;
-            document.head.appendChild(style);
-            const note = document.createElement('div');
-            note.id = 'hos-sync-explanation';
-            const heading = document.createElement('strong');
-            heading.textContent = 'èªåæ´æ°èªªæ';
-            note.appendChild(heading);
-            const lines = [
-              'æäº¤ç´éåé·å®ææ³ PDF ç¨ç«æª¢æ¥ãä»»ä½ä¸é¡ææ°çæ¬ï¼ç³»çµ±åæéæ°è§£æåæ ¸å°ï¼æåå¾åæ­¥ç¶²ç«æ¸æï¼åæ¬å©é¤å®ä½è³æï¼å©é¡åç¡æ°çåä¿çç¾ææ¸æãå©ä»½æä»¶æ¥æä¸åå±¬æ­£å¸¸ææ³ï¼æ¯é æå¿ã',
-              'å©é¤å®ä½åç±ååä»¥å®æ¹é·æ§è¡¨çºæºï¼åªææäº¤ç´éæ´æ°æï¼å©é¤ä¼æ¸æªå¿æ¹è®ãæç¨åç¼å¸å¯è½å»¶é²ï¼ç¶ è²ä¸ä»£è¡¨å·²å³ææ ¸å¯¦å®ç¶²ææ°çæ¬ã',
-              'æ¥ææ¨ç¤ºï¼æ¯åå±èï¼ï¼ç¶ è²ï¼å©é¡æä»¶ä¸­è¼æ°ï¼ç°è²ï¼è¼æ©ï¼é»è²ï¼æ¥ææªè½ç¢ºèªãå©èç¸ååçºç¶ è²ï¼ç¡æ³æ¯è¼ææ¡ç¨æ®éæå­ã'
-            ];
-            for (const line of lines) {
-              const p = document.createElement('p');p.textContent = line;note.appendChild(p);
-            }
+            const note = document.createElement('p');
+            note.className = 'note muted';
+            note.textContent = 'èªåæ´æ°èªªæï¼æäº¤ç´éåé·å®ææ³ PDF ç¨ç«æª¢æ¥ï¼ä»»ä½ä¸é¡ææ°çæ¬ï¼ç³»çµ±åæéæ°è§£æåæ ¸å°ï¼æåå¾åæ­¥ç¶²ç«æ¸æï¼åæ¬å©é¤å®ä½è³æãå©ä»½æä»¶æ¥æä¸åå±¬æ­£å¸¸ææ³ï¼æ¯é æå¿ãå©é¤å®ä½åç±ååä»¥é·æ§è¡¨çºæºï¼åªææäº¤ç´éæ´æ°æå©é¤ä¼æ¸æªå¿æ¹è®ãæ¯åå±èä»¥ç¶ è²æ¨ç¤ºæ¥æè¼æ°çæä»¶ï¼ç°è²çºè¼æ©ï¼é»è²çºæ¥æä¸æï¼å©èç¸ååçºç¶ è²ãç¶ è²ä¸ä»£è¡¨å·²å³ææ ¸å¯¦å®ç¶²ææ°çæ¬ï¼æç¨å¯è½å»¶é²ã';
             host.before(note);
-            function key(y,mo,d,h,m,s=0,period='') {
-              y=+y;mo=+mo;d=+d;h=+h;m=+m;s=+s;
-              if(y<2000||y>2100||mo<1||mo>12||d<1||d>31||m>59||s>59||h>23) return NaN;
-              if(period) { if(h<1||h>12)return NaN;h=h%12+(/ä¸å|PM/i.test(period)?12:0); }
-              const t=Date.UTC(y,mo-1,d,h,m,s);
-              const dt=new Date(t);
-              if(dt.getUTCFullYear()!==y||dt.getUTCMonth()!==mo-1||dt.getUTCDate()!==d)return NaN;
-              return t;
+            function stamp(y, mo, d, h, mi, sec, period) {
+              h = Number(h);
+              if (period) h = h % 12 + (/ä¸å|PM/i.test(period) ? 12 : 0);
+              const v = Date.UTC(+y, +mo-1, +d, h, +mi, +sec || 0);
+              const dt = new Date(v);
+              return dt.getUTCFullYear() === +y && dt.getUTCMonth() === +mo-1 && dt.getUTCDate() === +d && h < 24 && +mi < 60 ? v : NaN;
             }
-            function dates(t) {
-              const out=[];
-              // The page already displays Hong Kong local dates; compare them in that same time basis.
-              for(const m of t.matchAll(/(\d{4})[å¹´/-](\d{1,2})[æ/-](\d{1,2})æ¥?\s*[T ]?\s*(ä¸å|ä¸å|AM|PM)?\s*(\d{1,2})[:æ](\d{1,2})(?:[:å](\d{1,2}))?/gi)) out.push(key(m[1],m[2],m[3],m[5],m[6],m[7]||0,m[4]||''));
-              for(const m of t.matchAll(/(\d{1,2})\/(\d{1,2})\/(\d{4})\s*(ä¸å|ä¸å|AM|PM)?\s*(\d{1,2}):(\d{2})(?::(\d{2}))?\s*(AM|PM)?/gi)) out.push(key(m[3],m[2],m[1],m[5],m[6],m[7]||0,m[4]||m[8]||''));
-              return out.filter(Number.isFinite);
+            function times(s) {
+              const a = [];
+              for (const m of s.matchAll(/(\d{4})[å¹´/-](\d{1,2})[æ/-](\d{1,2})æ¥?\s*(ä¸å|ä¸å|AM|PM)?\s*(\d{1,2})[:æ](\d{1,2})(?::(\d{2}))?/gi)) a.push(stamp(m[1],m[2],m[3],m[5],m[6],m[7],m[4]));
+              for (const m of s.matchAll(/(\d{1,2})\/(\d{1,2})\/(\d{4})\s*(ä¸å|ä¸å|AM|PM)?\s*(\d{1,2}):(\d{2})(?::(\d{2}))?\s*(AM|PM)?/gi)) a.push(stamp(m[3],m[2],m[1],m[5],m[6],m[7],m[4]||m[8]));
+              return a.filter(Number.isFinite);
             }
-            const unknown = /æªè½ç¢ºèª|æªæå®æ¹æ¥æ|æªç¥|å¾æ ¸å¯¦|æªæä¾|æªè½åå¾/;
-            const classes = ['hos-date-newer','hos-date-earlier','hos-date-unknown','hos-date-known','hos-sales-time','hos-tx-time','hos-time-unknown'];
-            function highlight() {
-              const nodes=[...host.querySelectorAll('div,p,span')].filter(el=>!el.children.length&&/^(é·å®ææ³|æäº¤ç´é)/.test(el.textContent.trim()));
+            function paint() {
               const groups = new Map();
-              for(const el of nodes){
-                const group=el.closest('.official-group')||el.parentElement;
-                if(!groups.has(group))groups.set(group,[]);
-                const t=el.textContent.trim(),ds=dates(t);
-                groups.get(group).push({el,type:t.startsWith('é·å®ææ³')?'sales':'tx',ts:ds.length?Math.max(...ds):NaN,invalid:unknown.test(t)||!ds.length});
+              for (const el of host.querySelectorAll('div,p,span')) {
+                const s = el.textContent.trim();
+                if (el.children.length || !/^(é·å®ææ³|æäº¤ç´é)/.test(s)) continue;
+                const parent = el.closest('.official-group') || el.parentElement;
+                const a = times(s);
+                const valid = a.length && !/æªç¥|æªè½ç¢ºèª|æªæå®æ¹æ¥æ|å¾æ ¸å¯¦|æªæä¾/.test(s);
+                if (!groups.has(parent)) groups.set(parent, []);
+                groups.get(parent).push({el, sale:s.startsWith('é·å®ææ³'), t:valid ? Math.max(...a) : NaN});
               }
-              for(const items of groups.values()){
-                const sales=items.filter(x=>x.type==='sales'&&!x.invalid),tx=items.filter(x=>x.type==='tx'&&!x.invalid);
-                const comparable=sales.length>0&&tx.length>0&&!items.some(x=>x.invalid);
-                // A combined sales line can contain multiple blocks; compare its most recent date.
-                const newest=comparable?Math.max(...items.map(x=>x.ts)):NaN;
-                for(const x of items){
-                  x.el.classList.remove(...classes);
-                  x.el.classList.add(x.invalid?'hos-date-unknown':!comparable?'hos-date-known':x.ts===newest?'hos-date-newer':'hos-date-earlier');
+              for (const a of groups.values()) {
+                const compare = a.some(x=>x.sale) && a.some(x=>!x.sale) && a.every(x=>Number.isFinite(x.t));
+                const latest = Math.max(...a.map(x=>x.t));
+                for (const x of a) {
+                  const color = !Number.isFinite(x.t) ? '#fbbf24' : !compare ? '#e2e8f0' : x.t===latest ? '#4ade80' : '#94a3b8';
+                  x.el.style.setProperty('color',color,'important');
+                  x.el.style.fontWeight = compare && x.t===latest ? '600' : '400';
                 }
               }
             }
-            highlight();
-            new MutationObserver(highlight).observe(host,{childList:true,subtree:true,characterData:true});
+            paint();
+            new MutationObserver(paint).observe(host,{childList:true,subtree:true,characterData:true});
           })();
           </script>
-          <!-- END_HOS_OFFICIAL_TIME_DISPLAY_2410 -->
           '''
-          html = re.sub(r'</body\s*>', lambda m: script + '\n' + m.group(0), html, count=1, flags=re.I)
-          html, count = re.subn(r'(<(?:title|h1)\b[^>]*>[^<]*)V2\.4\.(?:8|9)\b', r'\g<1>V2.4.10', html, flags=re.I)
+          html, count = re.subn(r'(<(?:title|h1)\b[^>]*>[^<]*?)V2\.4\.(?:8|9|10)\b', r'\g<1>V2.4.10', html, flags=re.I)
           if count == 0:
-              raise SystemExit('Version heading not found; original retained.')
+              raise SystemExit('Expected V2.4.8/9/10 heading not found; no changes made')
+          html = re.sub(r'</body\s*>', lambda m: script + '\n' + m.group(0), html, count=1, flags=re.I)
+          with tempfile.TemporaryDirectory() as tmp:
+              for i, js in enumerate(re.findall(r'<script\b[^>]*>(.*?)</script\s*>', html, re.S|re.I)):
+                  if not js.strip():
+                      continue
+                  f = Path(tmp) / (str(i) + '.js')
+                  f.write_text(js, encoding='utf-8')
+                  subprocess.run(['node', '--check', str(f)], check=True)
           p.write_text(html, encoding='utf-8')
-          print('Official date colors and explanatory note updated; other code retained.')
-          PY
-      - name: Save display update
+          print('Updated display to V2.4.10; JavaScript syntax checked')
+          PYTHON
+      - name: Save website display
+        shell: bash
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add site/index.html
           if ! git diff --cached --quiet; then
-            git commit -m 'Improve independent official date colors and update explanation'
+            git commit -m 'Update official time display V2.4.10'
             git push origin main
           fi
-      - name: Trigger existing monitor and deployment
+      - name: Trigger monitor deployment
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run daily.yml --ref main
