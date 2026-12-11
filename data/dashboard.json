@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T16:04:27.366836+08:00",
+  "generated_at": "2026-12-11T19:06:09.160239+08:00",
   "validation_version": 1,
-  "source_manifest_sha256": "62c1b15f282025c807a0758fc97a6051b3ddaa8f4a7c29ad3bc5426134a2190f",
+  "source_manifest_sha256": "1166a206e77e822cb752afcde0136c469f70df5a0870cd8166337b2cc606e676",
   "projects": [
     {
       "id": "KaiYeung",
@@ -17975,11 +17975,47 @@
           "floor": "9",
           "unit": "21",
           "price": 2484600.0
+        },
+        {
+          "serial": 1509,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "6",
+          "unit": "08",
+          "price": 2487500.0
+        },
+        {
+          "serial": 1510,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "1",
+          "unit": "02",
+          "price": 3912100.0
+        },
+        {
+          "serial": 1511,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "12",
+          "unit": "08",
+          "price": 3634400.0
+        },
+        {
+          "serial": 1512,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "15",
+          "unit": "08",
+          "price": 3669500.0
         }
       ],
-      "transaction_count": 1508,
+      "transaction_count": 1512,
       "transactions_verified": false,
-      "transactions_updated": "2026-12-10T19:00+08:00",
+      "transactions_updated": "2026-12-11T17:00+08:00",
       "warnings": []
     },
     {
@@ -28827,11 +28863,209 @@
           "floor": "9",
           "unit": "29",
           "price": 2031000.0
+        },
+        {
+          "serial": 837,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "2",
+          "unit": "17",
+          "price": 1832300.0
+        },
+        {
+          "serial": 838,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "2",
+          "unit": "18",
+          "price": 1955200.0
+        },
+        {
+          "serial": 839,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "2",
+          "unit": "20",
+          "price": 1892100.0
+        },
+        {
+          "serial": 840,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "2",
+          "unit": "05",
+          "price": 1920900.0
+        },
+        {
+          "serial": 841,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "2",
+          "unit": "06",
+          "price": 1856900.0
+        },
+        {
+          "serial": 842,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "2",
+          "unit": "07",
+          "price": 1888500.0
+        },
+        {
+          "serial": 843,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "2",
+          "unit": "08",
+          "price": 1876200.0
+        },
+        {
+          "serial": 844,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "2",
+          "unit": "09",
+          "price": 1797600.0
+        },
+        {
+          "serial": 845,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "3",
+          "unit": "05",
+          "price": 1993000.0
+        },
+        {
+          "serial": 846,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "3",
+          "unit": "06",
+          "price": 1926600.0
+        },
+        {
+          "serial": 847,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "4",
+          "unit": "06",
+          "price": 1951000.0
+        },
+        {
+          "serial": 848,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "10",
+          "unit": "17",
+          "price": 1991500.0
+        },
+        {
+          "serial": 849,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "2",
+          "unit": "17",
+          "price": 1840800.0
+        },
+        {
+          "serial": 850,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "2",
+          "unit": "18",
+          "price": 1834200.0
+        },
+        {
+          "serial": 851,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "2",
+          "unit": "29",
+          "price": 1901200.0
+        },
+        {
+          "serial": 852,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "2",
+          "unit": "30",
+          "price": 1945600.0
+        },
+        {
+          "serial": 853,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "2",
+          "unit": "07",
+          "price": 1847800.0
+        },
+        {
+          "serial": 854,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "2",
+          "unit": "08",
+          "price": 1902900.0
+        },
+        {
+          "serial": 855,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "2",
+          "unit": "09",
+          "price": 1804700.0
+        },
+        {
+          "serial": 856,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "3",
+          "unit": "10",
+          "price": 1930700.0
+        },
+        {
+          "serial": 857,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "4",
+          "unit": "09",
+          "price": 1972400.0
+        },
+        {
+          "serial": 858,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "5",
+          "unit": "10",
+          "price": 1979400.0
         }
       ],
-      "transaction_count": 836,
+      "transaction_count": 858,
       "transactions_verified": false,
-      "transactions_updated": "2026-12-10T19:00+08:00",
+      "transactions_updated": "2026-12-11T17:00+08:00",
       "warnings": []
     },
     {
@@ -44598,11 +44832,533 @@
           "floor": "6",
           "unit": "17",
           "price": 1855700.0
+        },
+        {
+          "serial": 1122,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "10",
+          "unit": "05",
+          "price": 1991500.0
+        },
+        {
+          "serial": 1123,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "10",
+          "unit": "06",
+          "price": 1984700.0
+        },
+        {
+          "serial": 1124,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "15",
+          "unit": "05",
+          "price": 2026700.0
+        },
+        {
+          "serial": 1125,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "15",
+          "unit": "06",
+          "price": 2019900.0
+        },
+        {
+          "serial": 1126,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "28",
+          "unit": "17",
+          "price": 2007600.0
+        },
+        {
+          "serial": 1127,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "29",
+          "unit": "15",
+          "price": 1999500.0
+        },
+        {
+          "serial": 1128,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "30",
+          "unit": "12",
+          "price": 2062500.0
+        },
+        {
+          "serial": 1129,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "33",
+          "unit": "12",
+          "price": 2072400.0
+        },
+        {
+          "serial": 1130,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "33",
+          "unit": "15",
+          "price": 2014400.0
+        },
+        {
+          "serial": 1131,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "34",
+          "unit": "12",
+          "price": 2075700.0
+        },
+        {
+          "serial": 1132,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "34",
+          "unit": "15",
+          "price": 2017700.0
+        },
+        {
+          "serial": 1133,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "36",
+          "unit": "15",
+          "price": 2024300.0
+        },
+        {
+          "serial": 1134,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "39",
+          "unit": "12",
+          "price": 2072300.0
+        },
+        {
+          "serial": 1135,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "5",
+          "unit": "05",
+          "price": 1949500.0
+        },
+        {
+          "serial": 1136,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "5",
+          "unit": "06",
+          "price": 1942700.0
+        },
+        {
+          "serial": 1137,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "7",
+          "unit": "05",
+          "price": 1966300.0
+        },
+        {
+          "serial": 1138,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "7",
+          "unit": "06",
+          "price": 1959500.0
+        },
+        {
+          "serial": 1139,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "8",
+          "unit": "05",
+          "price": 1974700.0
+        },
+        {
+          "serial": 1140,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "9",
+          "unit": "06",
+          "price": 1976300.0
+        },
+        {
+          "serial": 1141,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "10",
+          "unit": "05",
+          "price": 1931500.0
+        },
+        {
+          "serial": 1142,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "12",
+          "unit": "05",
+          "price": 1946400.0
+        },
+        {
+          "serial": 1143,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "15",
+          "unit": "08",
+          "price": 1955900.0
+        },
+        {
+          "serial": 1144,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "16",
+          "unit": "08",
+          "price": 1962600.0
+        },
+        {
+          "serial": 1145,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "17",
+          "unit": "07",
+          "price": 1966000.0
+        },
+        {
+          "serial": 1146,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "18",
+          "unit": "08",
+          "price": 1976000.0
+        },
+        {
+          "serial": 1147,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "19",
+          "unit": "08",
+          "price": 1982700.0
+        },
+        {
+          "serial": 1148,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "20",
+          "unit": "19",
+          "price": 2009700.0
+        },
+        {
+          "serial": 1149,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "20",
+          "unit": "08",
+          "price": 1989400.0
+        },
+        {
+          "serial": 1150,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "21",
+          "unit": "08",
+          "price": 1994400.0
+        },
+        {
+          "serial": 1151,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "22",
+          "unit": "08",
+          "price": 1999400.0
+        },
+        {
+          "serial": 1152,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "23",
+          "unit": "08",
+          "price": 2006100.0
+        },
+        {
+          "serial": 1153,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "24",
+          "unit": "08",
+          "price": 2014500.0
+        },
+        {
+          "serial": 1154,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "25",
+          "unit": "19",
+          "price": 2038100.0
+        },
+        {
+          "serial": 1155,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "25",
+          "unit": "07",
+          "price": 2021300.0
+        },
+        {
+          "serial": 1156,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "25",
+          "unit": "08",
+          "price": 2024600.0
+        },
+        {
+          "serial": 1157,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "26",
+          "unit": "19",
+          "price": 2043100.0
+        },
+        {
+          "serial": 1158,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "27",
+          "unit": "19",
+          "price": 2048100.0
+        },
+        {
+          "serial": 1159,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "27",
+          "unit": "07",
+          "price": 2031300.0
+        },
+        {
+          "serial": 1160,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "28",
+          "unit": "19",
+          "price": 2053100.0
+        },
+        {
+          "serial": 1161,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "28",
+          "unit": "07",
+          "price": 2036300.0
+        },
+        {
+          "serial": 1162,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "29",
+          "unit": "07",
+          "price": 2041300.0
+        },
+        {
+          "serial": 1163,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "30",
+          "unit": "19",
+          "price": 2063100.0
+        },
+        {
+          "serial": 1164,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "30",
+          "unit": "07",
+          "price": 2046300.0
+        },
+        {
+          "serial": 1165,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "31",
+          "unit": "19",
+          "price": 2066500.0
+        },
+        {
+          "serial": 1166,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "31",
+          "unit": "07",
+          "price": 2049700.0
+        },
+        {
+          "serial": 1167,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "32",
+          "unit": "07",
+          "price": 2053100.0
+        },
+        {
+          "serial": 1168,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "33",
+          "unit": "07",
+          "price": 2056500.0
+        },
+        {
+          "serial": 1169,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "35",
+          "unit": "19",
+          "price": 2080100.0
+        },
+        {
+          "serial": 1170,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "35",
+          "unit": "20",
+          "price": 2063200.0
+        },
+        {
+          "serial": 1171,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "35",
+          "unit": "07",
+          "price": 2063300.0
+        },
+        {
+          "serial": 1172,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "36",
+          "unit": "17",
+          "price": 2024500.0
+        },
+        {
+          "serial": 1173,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "37",
+          "unit": "17",
+          "price": 2027800.0
+        },
+        {
+          "serial": 1174,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "38",
+          "unit": "19",
+          "price": 2070100.0
+        },
+        {
+          "serial": 1175,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "38",
+          "unit": "07",
+          "price": 2023000.0
+        },
+        {
+          "serial": 1176,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "38",
+          "unit": "08",
+          "price": 2026300.0
+        },
+        {
+          "serial": 1177,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "5",
+          "unit": "12",
+          "price": 1944500.0
+        },
+        {
+          "serial": 1178,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "7",
+          "unit": "05",
+          "price": 1906600.0
+        },
+        {
+          "serial": 1179,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "9",
+          "unit": "05",
+          "price": 1923200.0
         }
       ],
-      "transaction_count": 1121,
+      "transaction_count": 1179,
       "transactions_verified": false,
-      "transactions_updated": "2026-12-10T19:00+08:00",
+      "transactions_updated": "2026-12-11T17:00+08:00",
       "warnings": []
     },
     {
@@ -64321,11 +65077,803 @@
           "floor": "9",
           "unit": "04",
           "price": 2451000.0
+        },
+        {
+          "serial": 1414,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "11",
+          "unit": "01",
+          "price": 2334600.0
+        },
+        {
+          "serial": 1415,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "16",
+          "unit": "07",
+          "price": 2450300.0
+        },
+        {
+          "serial": 1416,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "16",
+          "unit": "08",
+          "price": 2456400.0
+        },
+        {
+          "serial": 1417,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "17",
+          "unit": "08",
+          "price": 2464500.0
+        },
+        {
+          "serial": 1418,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "18",
+          "unit": "07",
+          "price": 2466500.0
+        },
+        {
+          "serial": 1419,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "19",
+          "unit": "02",
+          "price": 2399900.0
+        },
+        {
+          "serial": 1420,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "19",
+          "unit": "08",
+          "price": 2480700.0
+        },
+        {
+          "serial": 1421,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "21",
+          "unit": "06",
+          "price": 2500300.0
+        },
+        {
+          "serial": 1422,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "22",
+          "unit": "01",
+          "price": 2420600.0
+        },
+        {
+          "serial": 1423,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "22",
+          "unit": "07",
+          "price": 2494900.0
+        },
+        {
+          "serial": 1424,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "23",
+          "unit": "07",
+          "price": 2501000.0
+        },
+        {
+          "serial": 1425,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "24",
+          "unit": "08",
+          "price": 2513200.0
+        },
+        {
+          "serial": 1426,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "25",
+          "unit": "06",
+          "price": 2524700.0
+        },
+        {
+          "serial": 1427,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "25",
+          "unit": "07",
+          "price": 2513200.0
+        },
+        {
+          "serial": 1428,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "26",
+          "unit": "02",
+          "price": 2444600.0
+        },
+        {
+          "serial": 1429,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "26",
+          "unit": "06",
+          "price": 2530800.0
+        },
+        {
+          "serial": 1430,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "26",
+          "unit": "07",
+          "price": 2519300.0
+        },
+        {
+          "serial": 1431,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "27",
+          "unit": "07",
+          "price": 2525400.0
+        },
+        {
+          "serial": 1432,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "28",
+          "unit": "01",
+          "price": 2457200.0
+        },
+        {
+          "serial": 1433,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "28",
+          "unit": "07",
+          "price": 2531500.0
+        },
+        {
+          "serial": 1434,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "29",
+          "unit": "06",
+          "price": 2549100.0
+        },
+        {
+          "serial": 1435,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "29",
+          "unit": "07",
+          "price": 2537600.0
+        },
+        {
+          "serial": 1436,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "30",
+          "unit": "07",
+          "price": 2543700.0
+        },
+        {
+          "serial": 1437,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "31",
+          "unit": "06",
+          "price": 2559300.0
+        },
+        {
+          "serial": 1438,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "32",
+          "unit": "06",
+          "price": 2563400.0
+        },
+        {
+          "serial": 1439,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "32",
+          "unit": "09",
+          "price": 1927200.0
+        },
+        {
+          "serial": 1440,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "33",
+          "unit": "02",
+          "price": 2481000.0
+        },
+        {
+          "serial": 1441,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "33",
+          "unit": "06",
+          "price": 2567500.0
+        },
+        {
+          "serial": 1442,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "34",
+          "unit": "06",
+          "price": 2571600.0
+        },
+        {
+          "serial": 1443,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "35",
+          "unit": "01",
+          "price": 2489900.0
+        },
+        {
+          "serial": 1444,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "35",
+          "unit": "06",
+          "price": 2575700.0
+        },
+        {
+          "serial": 1445,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "36",
+          "unit": "06",
+          "price": 2579800.0
+        },
+        {
+          "serial": 1446,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "37",
+          "unit": "02",
+          "price": 2497000.0
+        },
+        {
+          "serial": 1447,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "37",
+          "unit": "06",
+          "price": 2583900.0
+        },
+        {
+          "serial": 1448,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "38",
+          "unit": "06",
+          "price": 2588000.0
+        },
+        {
+          "serial": 1449,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "6",
+          "unit": "11",
+          "price": 2343200.0
+        },
+        {
+          "serial": 1450,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "6",
+          "unit": "12",
+          "price": 2344800.0
+        },
+        {
+          "serial": 1451,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "11",
+          "unit": "02",
+          "price": 2519700.0
+        },
+        {
+          "serial": 1452,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "13",
+          "unit": "10",
+          "price": 2391100.0
+        },
+        {
+          "serial": 1453,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "14",
+          "unit": "11",
+          "price": 2406800.0
+        },
+        {
+          "serial": 1454,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "15",
+          "unit": "10",
+          "price": 2407700.0
+        },
+        {
+          "serial": 1455,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "17",
+          "unit": "10",
+          "price": 2424300.0
+        },
+        {
+          "serial": 1456,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "22",
+          "unit": "01",
+          "price": 2529800.0
+        },
+        {
+          "serial": 1457,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "26",
+          "unit": "01",
+          "price": 2554600.0
+        },
+        {
+          "serial": 1458,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "28",
+          "unit": "16",
+          "price": 2508200.0
+        },
+        {
+          "serial": 1459,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "3",
+          "unit": "03",
+          "price": 2388400.0
+        },
+        {
+          "serial": 1460,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "30",
+          "unit": "01",
+          "price": 2579400.0
+        },
+        {
+          "serial": 1461,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "31",
+          "unit": "01",
+          "price": 2583500.0
+        },
+        {
+          "serial": 1462,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "32",
+          "unit": "01",
+          "price": 2587600.0
+        },
+        {
+          "serial": 1463,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "33",
+          "unit": "01",
+          "price": 2591700.0
+        },
+        {
+          "serial": 1464,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "34",
+          "unit": "01",
+          "price": 2595800.0
+        },
+        {
+          "serial": 1465,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "35",
+          "unit": "16",
+          "price": 2540900.0
+        },
+        {
+          "serial": 1466,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "36",
+          "unit": "16",
+          "price": 2545000.0
+        },
+        {
+          "serial": 1467,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "37",
+          "unit": "01",
+          "price": 2608100.0
+        },
+        {
+          "serial": 1468,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "37",
+          "unit": "16",
+          "price": 2549100.0
+        },
+        {
+          "serial": 1469,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "38",
+          "unit": "01",
+          "price": 2612200.0
+        },
+        {
+          "serial": 1470,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "39",
+          "unit": "16",
+          "price": 2557300.0
+        },
+        {
+          "serial": 1471,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "40",
+          "unit": "01",
+          "price": 2575000.0
+        },
+        {
+          "serial": 1472,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "8",
+          "unit": "02",
+          "price": 2488500.0
+        },
+        {
+          "serial": 1473,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "10",
+          "unit": "11",
+          "price": 2395300.0
+        },
+        {
+          "serial": 1474,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "12",
+          "unit": "11",
+          "price": 2413900.0
+        },
+        {
+          "serial": 1475,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "14",
+          "unit": "11",
+          "price": 2430500.0
+        },
+        {
+          "serial": 1476,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "14",
+          "unit": "02",
+          "price": 2536200.0
+        },
+        {
+          "serial": 1477,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "3",
+          "unit": "03",
+          "price": 2286100.0
+        },
+        {
+          "serial": 1478,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "4",
+          "unit": "03",
+          "price": 2363300.0
+        },
+        {
+          "serial": 1479,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "40",
+          "unit": "11",
+          "price": 2537900.0
+        },
+        {
+          "serial": 1480,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "6",
+          "unit": "02",
+          "price": 2427900.0
+        },
+        {
+          "serial": 1481,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "7",
+          "unit": "11",
+          "price": 2354000.0
+        },
+        {
+          "serial": 1482,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "7",
+          "unit": "06",
+          "price": 2480100.0
+        },
+        {
+          "serial": 1483,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "8",
+          "unit": "11",
+          "price": 2364300.0
+        },
+        {
+          "serial": 1484,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "9",
+          "unit": "11",
+          "price": 2374600.0
+        },
+        {
+          "serial": 1485,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "22",
+          "unit": "14",
+          "price": 2539100.0
+        },
+        {
+          "serial": 1486,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "26",
+          "unit": "01",
+          "price": 2465800.0
+        },
+        {
+          "serial": 1487,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "26",
+          "unit": "14",
+          "price": 2563900.0
+        },
+        {
+          "serial": 1488,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "28",
+          "unit": "14",
+          "price": 2576300.0
+        },
+        {
+          "serial": 1489,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "29",
+          "unit": "14",
+          "price": 2582500.0
+        },
+        {
+          "serial": 1490,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "3",
+          "unit": "04",
+          "price": 2312600.0
+        },
+        {
+          "serial": 1491,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "3",
+          "unit": "06",
+          "price": 2309900.0
+        },
+        {
+          "serial": 1492,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "30",
+          "unit": "14",
+          "price": 2588700.0
+        },
+        {
+          "serial": 1493,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "33",
+          "unit": "14",
+          "price": 2601000.0
+        },
+        {
+          "serial": 1494,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "35",
+          "unit": "14",
+          "price": 2609200.0
+        },
+        {
+          "serial": 1495,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "36",
+          "unit": "01",
+          "price": 2515200.0
+        },
+        {
+          "serial": 1496,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "39",
+          "unit": "01",
+          "price": 2527500.0
+        },
+        {
+          "serial": 1497,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "5",
+          "unit": "04",
+          "price": 2399400.0
+        },
+        {
+          "serial": 1498,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "6",
+          "unit": "04",
+          "price": 2420100.0
+        },
+        {
+          "serial": 1499,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "7",
+          "unit": "04",
+          "price": 2430400.0
+        },
+        {
+          "serial": 1500,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "8",
+          "unit": "04",
+          "price": 2440700.0
+        },
+        {
+          "serial": 1501,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "9",
+          "unit": "14",
+          "price": 2417900.0
         }
       ],
-      "transaction_count": 1413,
+      "transaction_count": 1501,
       "transactions_verified": false,
-      "transactions_updated": "2026-12-10T19:00+08:00",
+      "transactions_updated": "2026-12-11T17:00+08:00",
       "warnings": []
     },
     {
@@ -84537,11 +86085,1100 @@
           "floor": "5",
           "unit": "09",
           "price": 2297600.0
+        },
+        {
+          "serial": 1403,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "10",
+          "unit": "01",
+          "price": 2258000.0
+        },
+        {
+          "serial": 1404,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "11",
+          "unit": "01",
+          "price": 2268000.0
+        },
+        {
+          "serial": 1405,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "12",
+          "unit": "01",
+          "price": 2276000.0
+        },
+        {
+          "serial": 1406,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "4",
+          "unit": "02",
+          "price": 2221300.0
+        },
+        {
+          "serial": 1407,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "5",
+          "unit": "01",
+          "price": 2208000.0
+        },
+        {
+          "serial": 1408,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "5",
+          "unit": "02",
+          "price": 2231200.0
+        },
+        {
+          "serial": 1409,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "6",
+          "unit": "01",
+          "price": 2218000.0
+        },
+        {
+          "serial": 1410,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "7",
+          "unit": "01",
+          "price": 2228000.0
+        },
+        {
+          "serial": 1411,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "A",
+          "floor": "9",
+          "unit": "01",
+          "price": 2248000.0
+        },
+        {
+          "serial": 1412,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "10",
+          "unit": "01",
+          "price": 2284800.0
+        },
+        {
+          "serial": 1413,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "10",
+          "unit": "03",
+          "price": 2246700.0
+        },
+        {
+          "serial": 1414,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "11",
+          "unit": "01",
+          "price": 2294800.0
+        },
+        {
+          "serial": 1415,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "12",
+          "unit": "01",
+          "price": 2302800.0
+        },
+        {
+          "serial": 1416,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "12",
+          "unit": "09",
+          "price": 1707100.0
+        },
+        {
+          "serial": 1417,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "13",
+          "unit": "01",
+          "price": 2310800.0
+        },
+        {
+          "serial": 1418,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "14",
+          "unit": "01",
+          "price": 2318800.0
+        },
+        {
+          "serial": 1419,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "14",
+          "unit": "03",
+          "price": 2279900.0
+        },
+        {
+          "serial": 1420,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "16",
+          "unit": "01",
+          "price": 2334800.0
+        },
+        {
+          "serial": 1421,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "17",
+          "unit": "01",
+          "price": 2342800.0
+        },
+        {
+          "serial": 1422,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "19",
+          "unit": "01",
+          "price": 2358800.0
+        },
+        {
+          "serial": 1423,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "2",
+          "unit": "07",
+          "price": 2194200.0
+        },
+        {
+          "serial": 1424,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "21",
+          "unit": "01",
+          "price": 2372800.0
+        },
+        {
+          "serial": 1425,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "26",
+          "unit": "09",
+          "price": 1883700.0
+        },
+        {
+          "serial": 1426,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "27",
+          "unit": "03",
+          "price": 2368000.0
+        },
+        {
+          "serial": 1427,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "28",
+          "unit": "02",
+          "price": 1764600.0
+        },
+        {
+          "serial": 1428,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "3",
+          "unit": "16",
+          "price": 2330200.0
+        },
+        {
+          "serial": 1429,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "3",
+          "unit": "17",
+          "price": 2300300.0
+        },
+        {
+          "serial": 1430,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "3",
+          "unit": "08",
+          "price": 2158600.0
+        },
+        {
+          "serial": 1431,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "35",
+          "unit": "09",
+          "price": 1924800.0
+        },
+        {
+          "serial": 1432,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "37",
+          "unit": "09",
+          "price": 1936600.0
+        },
+        {
+          "serial": 1433,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "4",
+          "unit": "01",
+          "price": 2220700.0
+        },
+        {
+          "serial": 1434,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "4",
+          "unit": "10",
+          "price": 2266300.0
+        },
+        {
+          "serial": 1435,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "4",
+          "unit": "13",
+          "price": 2244500.0
+        },
+        {
+          "serial": 1436,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "4",
+          "unit": "15",
+          "price": 2250500.0
+        },
+        {
+          "serial": 1437,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "4",
+          "unit": "17",
+          "price": 2345100.0
+        },
+        {
+          "serial": 1438,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "4",
+          "unit": "03",
+          "price": 2184000.0
+        },
+        {
+          "serial": 1439,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "4",
+          "unit": "08",
+          "price": 2209500.0
+        },
+        {
+          "serial": 1440,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "5",
+          "unit": "01",
+          "price": 2234800.0
+        },
+        {
+          "serial": 1441,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "5",
+          "unit": "10",
+          "price": 2280400.0
+        },
+        {
+          "serial": 1442,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "5",
+          "unit": "17",
+          "price": 2359400.0
+        },
+        {
+          "serial": 1443,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "5",
+          "unit": "03",
+          "price": 2197700.0
+        },
+        {
+          "serial": 1444,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "6",
+          "unit": "01",
+          "price": 2244800.0
+        },
+        {
+          "serial": 1445,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "6",
+          "unit": "10",
+          "price": 2290500.0
+        },
+        {
+          "serial": 1446,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "6",
+          "unit": "14",
+          "price": 2234400.0
+        },
+        {
+          "serial": 1447,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "6",
+          "unit": "17",
+          "price": 2369600.0
+        },
+        {
+          "serial": 1448,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "7",
+          "unit": "01",
+          "price": 2254800.0
+        },
+        {
+          "serial": 1449,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "7",
+          "unit": "10",
+          "price": 2300600.0
+        },
+        {
+          "serial": 1450,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "7",
+          "unit": "17",
+          "price": 2379800.0
+        },
+        {
+          "serial": 1451,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "8",
+          "unit": "01",
+          "price": 2264800.0
+        },
+        {
+          "serial": 1452,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "B",
+          "floor": "9",
+          "unit": "01",
+          "price": 2274800.0
+        },
+        {
+          "serial": 1453,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "10",
+          "unit": "01",
+          "price": 2290700.0
+        },
+        {
+          "serial": 1454,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "10",
+          "unit": "10",
+          "price": 2276100.0
+        },
+        {
+          "serial": 1455,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "10",
+          "unit": "12",
+          "price": 2321000.0
+        },
+        {
+          "serial": 1456,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "12",
+          "unit": "01",
+          "price": 2308900.0
+        },
+        {
+          "serial": 1457,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "13",
+          "unit": "12",
+          "price": 2347300.0
+        },
+        {
+          "serial": 1458,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "14",
+          "unit": "12",
+          "price": 2355400.0
+        },
+        {
+          "serial": 1459,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "14",
+          "unit": "03",
+          "price": 2272100.0
+        },
+        {
+          "serial": 1460,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "15",
+          "unit": "01",
+          "price": 2333200.0
+        },
+        {
+          "serial": 1461,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "15",
+          "unit": "18",
+          "price": 2981600.0
+        },
+        {
+          "serial": 1462,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "16",
+          "unit": "01",
+          "price": 2341300.0
+        },
+        {
+          "serial": 1463,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "16",
+          "unit": "12",
+          "price": 2371600.0
+        },
+        {
+          "serial": 1464,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "17",
+          "unit": "06",
+          "price": 1808400.0
+        },
+        {
+          "serial": 1465,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "19",
+          "unit": "12",
+          "price": 2395900.0
+        },
+        {
+          "serial": 1466,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "3",
+          "unit": "01",
+          "price": 2181800.0
+        },
+        {
+          "serial": 1467,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "3",
+          "unit": "13",
+          "price": 2300300.0
+        },
+        {
+          "serial": 1468,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "3",
+          "unit": "14",
+          "price": 2330200.0
+        },
+        {
+          "serial": 1469,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "3",
+          "unit": "15",
+          "price": 2226300.0
+        },
+        {
+          "serial": 1470,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "3",
+          "unit": "04",
+          "price": 2200100.0
+        },
+        {
+          "serial": 1471,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "33",
+          "unit": "02",
+          "price": 1832200.0
+        },
+        {
+          "serial": 1472,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "34",
+          "unit": "06",
+          "price": 1916200.0
+        },
+        {
+          "serial": 1473,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "35",
+          "unit": "06",
+          "price": 1934700.0
+        },
+        {
+          "serial": 1474,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "36",
+          "unit": "06",
+          "price": 1953200.0
+        },
+        {
+          "serial": 1475,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "37",
+          "unit": "06",
+          "price": 1971700.0
+        },
+        {
+          "serial": 1476,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "38",
+          "unit": "02",
+          "price": 1899800.0
+        },
+        {
+          "serial": 1477,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "4",
+          "unit": "01",
+          "price": 2226100.0
+        },
+        {
+          "serial": 1478,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "4",
+          "unit": "10",
+          "price": 2213400.0
+        },
+        {
+          "serial": 1479,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "4",
+          "unit": "14",
+          "price": 2374900.0
+        },
+        {
+          "serial": 1480,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "4",
+          "unit": "16",
+          "price": 2214300.0
+        },
+        {
+          "serial": 1481,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "4",
+          "unit": "17",
+          "price": 2238400.0
+        },
+        {
+          "serial": 1482,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "4",
+          "unit": "03",
+          "price": 2176200.0
+        },
+        {
+          "serial": 1483,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "4",
+          "unit": "04",
+          "price": 2244500.0
+        },
+        {
+          "serial": 1484,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "4",
+          "unit": "08",
+          "price": 2314500.0
+        },
+        {
+          "serial": 1485,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "4",
+          "unit": "09",
+          "price": 2306400.0
+        },
+        {
+          "serial": 1486,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "5",
+          "unit": "01",
+          "price": 2240200.0
+        },
+        {
+          "serial": 1487,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "5",
+          "unit": "13",
+          "price": 2359400.0
+        },
+        {
+          "serial": 1488,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "5",
+          "unit": "16",
+          "price": 2224400.0
+        },
+        {
+          "serial": 1489,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "5",
+          "unit": "03",
+          "price": 2189900.0
+        },
+        {
+          "serial": 1490,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "5",
+          "unit": "09",
+          "price": 2320700.0
+        },
+        {
+          "serial": 1491,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "6",
+          "unit": "01",
+          "price": 2250300.0
+        },
+        {
+          "serial": 1492,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "6",
+          "unit": "10",
+          "price": 2236900.0
+        },
+        {
+          "serial": 1493,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "6",
+          "unit": "12",
+          "price": 2280600.0
+        },
+        {
+          "serial": 1494,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "6",
+          "unit": "13",
+          "price": 2369600.0
+        },
+        {
+          "serial": 1495,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "7",
+          "unit": "01",
+          "price": 2260400.0
+        },
+        {
+          "serial": 1496,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "7",
+          "unit": "10",
+          "price": 2246700.0
+        },
+        {
+          "serial": 1497,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "7",
+          "unit": "12",
+          "price": 2290700.0
+        },
+        {
+          "serial": 1498,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "7",
+          "unit": "03",
+          "price": 2209500.0
+        },
+        {
+          "serial": 1499,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "7",
+          "unit": "04",
+          "price": 2278800.0
+        },
+        {
+          "serial": 1500,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "8",
+          "unit": "01",
+          "price": 2270500.0
+        },
+        {
+          "serial": 1501,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "8",
+          "unit": "10",
+          "price": 2256500.0
+        },
+        {
+          "serial": 1502,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "8",
+          "unit": "12",
+          "price": 2300800.0
+        },
+        {
+          "serial": 1503,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "8",
+          "unit": "04",
+          "price": 2288900.0
+        },
+        {
+          "serial": 1504,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "9",
+          "unit": "01",
+          "price": 2280600.0
+        },
+        {
+          "serial": 1505,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "9",
+          "unit": "10",
+          "price": 2266300.0
+        },
+        {
+          "serial": 1506,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "9",
+          "unit": "12",
+          "price": 2310900.0
+        },
+        {
+          "serial": 1507,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "C",
+          "floor": "9",
+          "unit": "03",
+          "price": 2229100.0
+        },
+        {
+          "serial": 1508,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "10",
+          "unit": "11",
+          "price": 1678600.0
+        },
+        {
+          "serial": 1509,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "10",
+          "unit": "03",
+          "price": 2300800.0
+        },
+        {
+          "serial": 1510,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "19",
+          "unit": "13",
+          "price": 1890500.0
+        },
+        {
+          "serial": 1511,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "26",
+          "unit": "13",
+          "price": 1939200.0
+        },
+        {
+          "serial": 1512,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "3",
+          "unit": "05",
+          "price": 2288500.0
+        },
+        {
+          "serial": 1513,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "3",
+          "unit": "09",
+          "price": 2259100.0
+        },
+        {
+          "serial": 1514,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "4",
+          "unit": "03",
+          "price": 2237400.0
+        },
+        {
+          "serial": 1515,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "4",
+          "unit": "04",
+          "price": 2319400.0
+        },
+        {
+          "serial": 1516,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "4",
+          "unit": "05",
+          "price": 2333800.0
+        },
+        {
+          "serial": 1517,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "5",
+          "unit": "10",
+          "price": 2228200.0
+        },
+        {
+          "serial": 1518,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "5",
+          "unit": "03",
+          "price": 2251300.0
+        },
+        {
+          "serial": 1519,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "6",
+          "unit": "10",
+          "price": 2238000.0
+        },
+        {
+          "serial": 1520,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "6",
+          "unit": "03",
+          "price": 2261200.0
+        },
+        {
+          "serial": 1521,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "7",
+          "unit": "03",
+          "price": 2271100.0
+        },
+        {
+          "serial": 1522,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "8",
+          "unit": "11",
+          "price": 1664000.0
+        },
+        {
+          "serial": 1523,
+          "date": "11-12-2026",
+          "cancelled": null,
+          "block": "D",
+          "floor": "9",
+          "unit": "03",
+          "price": 2290900.0
         }
       ],
-      "transaction_count": 1402,
+      "transaction_count": 1523,
       "transactions_verified": false,
-      "transactions_updated": "2026-12-10T19:00+08:00",
+      "transactions_updated": "2026-12-11T17:00+08:00",
       "warnings": []
     }
   ]
