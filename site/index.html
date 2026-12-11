@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>居屋2025 智能選樓 V2.5.3｜綜合銷控與選樓</title>
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>居屋2025 智能選樓 V2.5.4｜綜合銷控與選樓</title>
 <style>
 *{box-sizing:border-box}body{background:#0f172a;color:#f1f5f9;font-family:-apple-system,BlinkMacSystemFont,sans-serif;margin:0;padding:16px}h1{font-size:25px}h2{font-size:20px}.panel{background:#1e293b;border-radius:12px;padding:16px;margin:14px 0}.filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}label{font-size:13px;color:#cbd5e1}select,input,button{width:100%;padding:10px;margin-top:5px;background:#334155;color:white;border:1px solid #475569;border-radius:8px;font-size:16px}button{cursor:pointer}.table-wrap{overflow:auto;max-height:70vh}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:13px}th,td{padding:10px 8px;text-align:left;border-bottom:1px solid #334155}th{background:#334155;position:sticky;top:0}.ok{color:#4ade80}.warn{color:#fbbf24}.error{color:#f87171}.muted{color:#94a3b8;font-size:13px}a{color:#60a5fa}.big{font-size:32px;font-weight:bold}.summary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.summary>div{background:#0f172a;padding:12px;border-radius:8px}.summary strong{font-size:20px;display:block;margin-top:6px}.note{font-size:13px;line-height:1.55}.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}@media(min-width:850px){.filters{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .multi{min-width:0;position:relative}.multi-title{font-size:13px;color:#cbd5e1;display:block}.multi details{margin-top:5px;border:1px solid #475569;border-radius:8px;background:#334155;color:#fff}.multi summary{padding:10px;cursor:pointer;font-size:16px;overflow-wrap:anywhere;list-style:none}.multi summary::-webkit-details-marker{display:none}.multi summary::after{content:' ▾';float:right}.multi details[open] summary{border-bottom:1px solid #64748b}.multi-options{padding:6px;max-height:260px;overflow:auto}.multi-options label{display:flex;align-items:center;gap:8px;padding:8px 4px;color:#fff;font-size:14px;cursor:pointer;overflow-wrap:anywhere}.multi-options input[type=checkbox]{width:19px;height:19px;margin:0;flex:0 0 19px;padding:0;accent-color:#60a5fa}.multi-clear{font-size:13px;margin:0 0 4px;padding:6px}.multi-help{grid-column:1/-1;margin:0;font-size:13px;color:#94a3b8;line-height:1.5}
@@ -10,10 +10,12 @@
 .panel#floorPlans{scroll-margin-top:12px}.plan-unit-button{width:auto;min-width:65px;margin:0;padding:6px 8px}.official-group div{margin:4px 0;overflow-wrap:anywhere}
 
 #officialPlanHost{margin-top:12px}.map-tools{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.map-tools button{width:auto;min-width:56px;margin:0;font-size:14px}.map-frame{overflow:auto;border:1px solid #475569;border-radius:10px;background:#eef3f5;max-height:68vh;overscroll-behavior:contain}.map-frame svg{display:block;max-width:none;height:auto}.map-data{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}.map-data div{background:#0f172a;border-radius:8px;padding:10px}.map-data strong{display:block;margin-top:3px}.map-legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;margin:9px 0;color:#cbd5e1}.map-legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:middle}.map-pdf{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}.map-pdf a{padding:10px 12px;border:1px solid #475569;border-radius:8px;background:#0f172a;text-decoration:none}.map-source{font-size:12px;color:#94a3b8}.map-label{paint-order:stroke;stroke:#f5f8fa;stroke-width:3;stroke-linejoin:round}.map-unit-label{font-variant-numeric:tabular-nums;font-weight:650}.map-block-label{font-weight:800;paint-order:stroke;stroke:#edf4f7;stroke-width:3;stroke-linejoin:round}
+
+.daily-presets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:8px 0}.daily-presets button{font-size:13px;padding:8px 3px;white-space:normal}.daily-sub{font-size:15px;margin:16px 0 8px}.daily-chart{display:grid;gap:6px;padding:12px;background:#0f172a;border-radius:8px;margin-bottom:14px}.daily-bar-row{display:grid;grid-template-columns:45px minmax(0,1fr) 40px;align-items:center;gap:8px;font-size:12px;color:#cbd5e1}.daily-bar-row strong{text-align:right;font-variant-numeric:tabular-nums}.daily-bar-track{height:12px;background:#26364b;border-radius:4px;overflow:hidden}.daily-bar-fill{height:100%;background:#60a5fa;border-radius:4px}.daily-table{max-height:52vh}.daily-table th:first-child,.daily-table td:first-child{position:sticky;left:0;background:#1e293b;z-index:1}.daily-table th:first-child{background:#334155;z-index:2}#dailySales{scroll-margin-top:12px}#dailySales input[type=date]{min-width:0;width:100%;color-scheme:dark}
 </style></head>
-<body><h1>居屋2025 智能選樓 V2.5.3</h1><p id="status">正在讀取資料…</p><p id="scopeWarning" class="error note" role="alert"></p>
+<body><h1>居屋2025 智能選樓 V2.5.4</h1><p id="status">正在讀取資料…</p><p id="scopeWarning" class="error note" role="alert"></p>
 <div class="panel" id="syncPanel"><h2>官方成交紀錄及銷控更新</h2><div class="sync-actions"><button type="button" id="refreshTop">↻ 重新載入已同步數據</button></div><p id="syncCheck" class="note muted">正在查詢最近同步紀錄…</p><p id="syncSuccess" class="note muted"></p><p class="note muted">官方PDF所載最後更新日期（香港時間）：</p><p class="note muted">自動更新說明：成交紀錄及銷售情況 PDF 獨立檢查。任何一類有新版本，均會重新解析及核對，成功後同步網站數據，包括剩餘單位資料；只有成交紀錄更新時，剩餘伙數未必改變，因為以官方銷控為準。兩份文件日期不同屬正常情況。綠色代表同一屋苑日期較新，灰色代表較早，黃色代表日期不明；綠色不代表已即時核實官方最新版本。</p><div id="officialTimes" class="note muted">待載入</div><p class="note muted">成交紀錄及銷售情況獨立更新；剩餘單位及熱力圖以銷控為準。系統檢查時間不代表官方PDF更新時間。</p></div>
-<div class="panel"><div class="muted">銷控表列出的未售單位</div><div class="big ok" id="total">—</div><div class="summary"><div><span class="muted">面積配對</span><strong id="coverage">—</strong></div><div><span class="muted">官方售價配對</span><strong id="priceCoverage">—</strong></div><div><span class="muted">景觀方向參考</span><strong id="viewCoverage">—</strong></div><div><span class="muted">面積差異</span><strong id="conflicts">—</strong></div></div><p id="updated" class="muted"></p><p id="priceSource" class="muted"></p><p id="warnings" class="warn note"></p><nav><a href="#floorPlans">屋苑方位圖</a>　｜　<a href="#selection">剩餘單位篩選</a>　｜　<a href="#transactions">成交紀錄</a>　｜　<a href="#heatmap">熱力圖</a></nav></div>
+<div class="panel"><div class="muted">銷控表列出的未售單位</div><div class="big ok" id="total">—</div><div class="summary"><div><span class="muted">面積配對</span><strong id="coverage">—</strong></div><div><span class="muted">官方售價配對</span><strong id="priceCoverage">—</strong></div><div><span class="muted">景觀方向參考</span><strong id="viewCoverage">—</strong></div><div><span class="muted">面積差異</span><strong id="conflicts">—</strong></div></div><p id="updated" class="muted"></p><p id="priceSource" class="muted"></p><p id="warnings" class="warn note"></p><nav><a href="#floorPlans">屋苑方位圖</a>　｜　<a href="#selection">剩餘單位篩選</a>　｜　<a href="#dailySales">每日成交統計</a>　｜　<a href="#transactions">成交紀錄</a>　｜　<a href="#heatmap">熱力圖</a></nav></div>
 <div class="panel"><h2>各屋苑未售單位概況</h2><div class="table-wrap"><table><thead><tr><th>屋苑</th><th>未售</th><th>最低價</th><th>最高價</th><th>中位呎價</th><th>售價配對</th></tr></thead><tbody id="estateSummary"></tbody></table></div><p class="muted">以目前銷控表為準，未售不等於白表單人仍有配額。</p></div>
 <div class="panel" id="floorPlans">
 <h2>比例式屋苑布局及單位方位圖</h2>
@@ -37,6 +39,21 @@
 </div><div class="actions"><button id="reset">重設篩選</button><button id="refresh">重新載入已同步數據</button></div></div>
 <div class="panel"><h2>可選購單位</h2><p id="count"></p><div class="table-wrap"><table><thead><tr><th>屋苑</th><th>座</th><th>樓</th><th>室</th><th>面積</th><th>售價</th><th>官方呎價</th><th>戶型</th><th>坐向</th><th>景觀方向參考</th><th>售樓書頁</th><th>價單頁</th><th>狀態</th><th>圖則</th></tr></thead><tbody id="results"></tbody></table></div><p id="viewNote" class="note muted"></p><p class="note muted">一房大廳／細廳為原有面積推算，不是實測客飯廳。售價來自價單第1號；價單頁為 PDF 頁碼，售樓書頁為印刷頁碼。如價單與售樓書面積不一致，該單位會標示差異。未核實資料不作猜測。</p></div>
 <div class="panel" id="heatmap"><h2>樓層銷控熱力圖</h2><label>屋苑／座數<select id="hmBlock"></select></label><label class="hm-check"><input type="checkbox" id="hmFilter" checked>突出顯示符合現有篩選的單位</label><div class="hm-legend"><span class="hm-available">未售</span><span class="hm-selected">已選</span><span class="hm-sold">已售</span><span class="hm-unknown">待核實</span><span style="background:#1e293b;border:1px solid #64748b">— 無格位資料</span></div><p id="hmInfo" class="note muted">正在讀取資料…</p><div id="hmGrid" class="table-wrap"></div><div id="hmDetail" class="hm-detail" aria-live="polite">撳選任何單位查看詳情。</div><p class="note muted">不在未售名單內不等於已售；只有可核對的明確狀態才會標色。待核實包含狀態缺失或衝突。格位並非實際平面圖；未售不等於白表單人尚有配額。</p></div>
+<div class="panel" id="dailySales">
+<h2>每日成交統計</h2>
+<p class="note muted">按官方成交冊的買賣協議日期統計，不以銷控減少量估算成交。五苑總數包含全部五個屋苑，不受單苑篩選影響。</p>
+<div class="filters">
+<label>開始日期<input type="date" id="dailyStart"></label><label>結束日期<input type="date" id="dailyEnd"></label>
+<label>屋苑<select id="dailyEstate"><option value="">全部五個屋苑</option></select></label>
+<label>統計口徑<select id="dailyMode"><option value="gross">簽約紀錄（包括其後撤銷）</option><option value="active">仍未撤銷的簽約</option><option value="cancelledAgreement">其後撤銷的簽約（按簽約日）</option><option value="cancel">撤銷紀錄（按撤銷日）</option></select></label>
+</div>
+<div class="daily-presets"><button type="button" data-daily-days="1">最新資料日</button><button type="button" data-daily-days="7">最近7日</button><button type="button" data-daily-days="14">最近14日</button><button type="button" data-daily-days="30">最近30日</button></div>
+<p class="note muted" id="dailyRangeLabel"></p><div class="summary"><div><span class="muted" id="dailyTotalLabel">所選期間成交</span><strong class="ok" id="dailyTotal">—</strong></div><div><span class="muted">五苑所選期間總數</span><strong id="dailyAllTotal">—</strong></div></div>
+<p class="note muted" id="dailySource">正在讀取成交冊…</p><p class="note warn" id="dailyWarn" aria-live="polite"></p>
+<h3 class="daily-sub" id="dailyChartLabel">每日成交趨勢</h3><div id="dailyChart" class="daily-chart"></div>
+<div class="table-wrap daily-table"><table><thead id="dailyHead"></thead><tbody id="dailyBody"></tbody></table></div>
+<p class="note muted">單位為紀錄筆數，而非不重複單位數。0 只表示已載入的成交冊在該日未列出符合口徑的紀錄；不代表沒有選樓或日後不會補錄。超出已知官方日期且沒有紀錄的日子顯示待更新／核實。已撤銷及待核實紀錄仍計入簽約紀錄（如簽約日期有效）。成交冊或包含其他銷售計劃，統計未限定普通居屋2025價單範圍。</p>
+</div>
 <div class="panel" id="transactions"><h2>銷控及成交紀錄</h2><p id="txHealth" class="note muted"></p><p id="txAuditHealth" class="note muted">正在讀取獨立核對報告…</p><details><summary>成交核對報告及差異</summary><div id="txAuditDetails" class="note"></div><p class="note muted">已成交指官方買賣協議有日期且無撤銷日期，不代表完成轉讓。價單範圍外不等於已取消；成交冊可能包含其他銷售計劃。</p></details><div class="table-wrap"><table><thead><tr><th>屋苑</th><th>未售</th><th>已選</th><th>已售</th><th>成交紀錄筆數</th><th>紀錄核對</th></tr></thead><tbody id="txSummary"></tbody></table></div><p class="note muted">已選、已售採用銷控表欄位，不以成交紀錄筆數代替；成交紀錄可能包含取消交易，不等於已售伙數。</p><div class="filters"><label>成交屋苑<select id="txProject"><option value="">全部屋苑</option></select></label><label>成交狀態<select id="txState"><option value="">全部狀態</option><option value="active">已成交</option><option value="cancelled">已取消</option><option value="unknown">待核實</option></select></label><label>搜尋樓層、室號、日期<input id="txSearch" type="search" placeholder="例如 12/07 或 08"></label><label>顯示數量<select id="txLimit"><option value="100">100筆</option><option value="300">300筆</option><option value="99999">全部</option></select></label></div><p id="txCount"></p><div class="table-wrap"><table><thead><tr><th>屋苑</th><th>成交日期</th><th>座</th><th>樓</th><th>室</th><th>成交價</th><th>狀態</th><th>撤銷日期</th><th>編號</th></tr></thead><tbody id="txResults"></tbody></table></div><p class="note muted">成交價取自成交紀錄，與正式價單分開顯示。成交冊可能涵蓋不同銷售計劃，未按普通居屋單獨核實；缺失欄位以待核實標示。</p></div>
 
 <script>
@@ -248,7 +265,7 @@ async function syncCheck(){
   }
  }catch(e){el.className='note warn';el.textContent='暫時未能查詢最近同步紀錄；已載入的資料仍可查閱。';}
 }
-/* V2.5.3: show official source dates independently. */
+/* V2.5.4: show official source dates independently. */
 function officialStatusDate(value){
  const m=String(value??'').trim().match(/^(\d{4})[年/-](\d{1,2})[月/-](\d{1,2})日?\s*(\d{1,2})[:時](\d{2})分?$/);
  if(!m)return NaN;const [,y,mo,d,h,min]=m.map(Number);const t=Date.UTC(y,mo-1,d,h,min);const a=new Date(t);
@@ -268,7 +285,91 @@ function showOfficialTimes(sales){
   host.append(group);
  }
 }
-async function init(){try{const [sales,master]=await Promise.all([fetchJSON('dashboard.json'),fetchJSON('unit_master_v2.json')]);let prices=null;let err='';try{prices=await fetchJSON('price_master.json');if(prices.unit_fields?.join(',')!=='price_hkd,official_rate_hkd_sqft,area_sqft,pdf_page')throw Error('價單資料格式不符')}catch(e){err=e.message;prices=null}
+/* V2.5.4: daily transaction statistics from the existing transaction register. */
+let dailyData=null;
+function dailyDate(v){
+ const s=String(v??'').trim();let m=s.match(/^(\d{4})[-/.年](\d{1,2})[-/.月](\d{1,2})日?$/),y,mo,d;
+ if(m){[,y,mo,d]=m.map(Number);}else{m=s.match(/^(\d{1,2})[-/.](\d{1,2})[-/.](\d{4})$/);if(!m)return '';[,d,mo,y]=m.map(Number);}
+ const t=new Date(Date.UTC(y,mo-1,d));if(t.getUTCFullYear()!==y||t.getUTCMonth()!==mo-1||t.getUTCDate()!==d)return '';
+ return t.toISOString().slice(0,10);
+}
+function dailyHKDay(t){return Number.isFinite(t)?new Date(t+8*3600000).toISOString().slice(0,10):'';}
+function dailyShift(d,n){return new Date(Date.parse(d+'T00:00:00Z')+n*86400000).toISOString().slice(0,10);}
+function dailyBuild(sales){
+ const estates=Object.keys(ordinaryNames), items=new Map(), allDays=[];
+ for(const name of estates){
+  const p=(sales.projects||[]).find(x=>x.name===name),list=p?.transactions;
+  const coverage=dailyHKDay(officialTxDate(p?.transactions_updated));
+  const info={name,coverage,available:Array.isArray(list),mismatch:false,badDate:0,unknown:0,undatedCancel:0,counts:new Map()};
+  items.set(name,info);if(!info.available)continue;
+  if(p.transaction_count!=null&&Number(p.transaction_count)!==list.length)info.mismatch=true;
+  const bucket=d=>{if(!info.counts.has(d))info.counts.set(d,{gross:0,active:0,cancelledAgreement:0,cancel:0,unknown:0});return info.counts.get(d);};
+  if(coverage)allDays.push(coverage);
+  for(const r of list){
+   const d=dailyDate(r?.date), c=dailyDate(r?.cancelled), state=txStatus(r?.cancelled,r?.date);
+   if(!d)info.badDate++;else{allDays.push(d);const b=bucket(d);b.gross++;if(state==='active')b.active++;else if(state==='cancelled')b.cancelledAgreement++;else {b.unknown++;info.unknown++;}}
+   if(c){bucket(c).cancel++;allDays.push(c);}else if(state==='cancelled')info.undatedCancel++;
+  }
+ }
+ return {estates,items,latest:allDays.sort().at(-1)||''};
+}
+function dailyValue(info,day,mode){
+ if(!info?.available||info.mismatch)return null;
+ const b=info.counts.get(day);
+ // A date outside the published register's known end is not an observed zero.
+ if(!b&&(!info.coverage||day>info.coverage))return null;
+ // For missing or unclassified records, display observed counts with warnings in the panel.
+ return b?.[mode]??0;
+}
+function dailyInit(sales){
+ dailyData=dailyBuild(sales);
+ const select=$('dailyEstate');select.replaceChildren();
+ for(const name of ['',...dailyData.estates]){const o=document.createElement('option');o.value=name;o.textContent=name||'全部五個屋苑';select.append(o);}
+ if(dailyData.latest){$('dailyEnd').value=dailyData.latest;$('dailyStart').value=dailyShift(dailyData.latest,-13);}
+ dailyRender();
+}
+function dailyRender(){
+ if(!dailyData)return;
+ const {estates,items}=dailyData, chosen=$('dailyEstate').value, mode=$('dailyMode').value;
+ const scope=chosen?[chosen]:estates, start=dailyDate($('dailyStart').value),end=dailyDate($('dailyEnd').value);
+ const body=$('dailyBody'),head=$('dailyHead'),chart=$('dailyChart');body.replaceChildren();head.replaceChildren();chart.replaceChildren();
+ $('dailyTotal').textContent='—';$('dailyAllTotal').textContent='—';$('dailyRangeLabel').textContent='';
+ const warnings=[];const limits=estates.map(n=>{const i=items.get(n);return n+'：'+(!i.available?'缺少成交明細':i.mismatch?'筆數不符':i.coverage||'官方日期不明');});
+ $('dailySource').textContent='各苑成交冊涵蓋至（香港日期）：'+limits.join('；')+'。';
+ for(const n of estates){const i=items.get(n);if(!i.available||i.mismatch)warnings.push(n+'成交明細缺失或筆數不符');if(i.badDate)warnings.push(n+'有 '+i.badDate+' 筆成交日期無法歸類');if(i.unknown)warnings.push(n+'有 '+i.unknown+' 筆成交狀態待核實');if(i.undatedCancel)warnings.push(n+'有 '+i.undatedCancel+' 筆取消紀錄缺少撤銷日期');}
+ if(!start||!end||start>end){$('dailyWarn').textContent='請選擇有效的開始及結束日期。';return;}
+ const span=Math.round((Date.parse(end)-Date.parse(start))/86400000)+1;
+ if(span>730){$('dailyWarn').textContent='請選擇不多於730日的範圍。';return;}
+ const labels={gross:'簽約紀錄',active:'仍未撤銷的簽約',cancelledAgreement:'其後撤銷的簽約',cancel:'撤銷紀錄'};
+ $('dailyRangeLabel').textContent=start+' 至 '+end+'｜'+labels[mode]+'（筆）';
+ const th=(s)=>{const t=document.createElement('th');t.textContent=s;return t;};
+ const hr=document.createElement('tr');hr.append(th('日期'));scope.forEach(n=>hr.append(th(n)));hr.append(th('五苑總數'));head.append(hr);
+ const sums=new Map(estates.map(n=>[n,0])),complete=new Map(estates.map(n=>[n,true]));const bars=[];let incomplete=false;
+ for(let day=end;day>=start;day=dailyShift(day,-1)){
+  const values=new Map(estates.map(n=>[n,dailyValue(items.get(n),day,mode)]));
+  for(const n of estates){const v=values.get(n);if(v===null)complete.set(n,false);else sums.set(n,sums.get(n)+v);}
+  const total=estates.every(n=>values.get(n)!==null)?estates.reduce((a,n)=>a+values.get(n),0):null;
+  if(total===null)incomplete=true;
+  const tr=document.createElement('tr');cell(tr,day);scope.forEach(n=>{const v=values.get(n);cell(tr,v===null?'待更新／核實':v,v===null?'warn':'');});cell(tr,total===null?'待更新／核實':total,total===null?'warn':'ok');body.append(tr);
+  bars.push({day,value:chosen?values.get(chosen):total});
+ }
+ const totalFor=names=>names.every(n=>complete.get(n))?names.reduce((a,n)=>a+sums.get(n),0):null;
+ const selectedTotal=totalFor(scope),allTotal=totalFor(estates);
+ $('dailyTotalLabel').textContent=(chosen||'五苑')+'所選期間';$('dailyTotal').textContent=selectedTotal===null?'待核實':selectedTotal.toLocaleString('en-HK');$('dailyAllTotal').textContent=allTotal===null?'待核實':allTotal.toLocaleString('en-HK');
+ if(incomplete)warnings.push('部分日期未有可確認的成交冊資料，總數不以零代替。');
+ if(estates.some(n=>items.get(n).coverage===end))warnings.push('結束日期包含成交冊最後更新日，當日數字可能仍未完整。');
+ $('dailyWarn').textContent=warnings.join('；');
+ const max=Math.max(1,...bars.map(b=>b.value??0));
+ // Keep the mobile chart compact; full selected period remains in the table.
+ for(const b of bars.slice(0,14).reverse()){
+  const r=document.createElement('div');r.className='daily-bar-row';const date=document.createElement('span');date.textContent=b.day.slice(5);const track=document.createElement('div');track.className='daily-bar-track';const bar=document.createElement('div');bar.className='daily-bar-fill';bar.style.width=(b.value===null?0:b.value/max*100)+'%';track.append(bar);const label=document.createElement('strong');label.textContent=b.value===null?'—':String(b.value);r.append(date,track,label);chart.append(r);
+ }
+ $('dailyChartLabel').textContent=(chosen||'五苑合計')+'｜所選期間最後 '+Math.min(span,14)+' 日';
+}
+for(const id of ['dailyStart','dailyEnd','dailyEstate','dailyMode'])$(id).addEventListener('change',dailyRender);
+for(const b of document.querySelectorAll('[data-daily-days]'))b.addEventListener('click',()=>{if(!dailyData?.latest)return;const end=dailyData.latest;$('dailyEnd').value=end;$('dailyStart').value=dailyShift(end,1-Number(b.dataset.dailyDays));dailyRender();});
+
+async function init(){try{const [sales,master]=await Promise.all([fetchJSON('dashboard.json'),fetchJSON('unit_master_v2.json')]);try{dailyInit(sales)}catch(e){$('dailyWarn').textContent='每日成交統計載入失敗：'+e.message;}let prices=null;let err='';try{prices=await fetchJSON('price_master.json');if(prices.unit_fields?.join(',')!=='price_hkd,official_rate_hkd_sqft,area_sqft,pdf_page')throw Error('價單資料格式不符')}catch(e){err=e.message;prices=null}
  try{planInit(prices,master)}catch(e){$('planSummary').textContent='圖則載入失敗：'+e.message;}showOfficialTimes(sales);invalidScope=checkScope(sales,prices);const safeSales={...sales,projects:(sales.projects||[]).filter(p=>!invalidScope.has(p.name))};$('scopeWarning').textContent=invalidScope.size?'警告：以下屋苑銷控未能配對普通居屋2025價單，已暫停其選樓清單及熱力圖，請同步或核對官方資料。'+[...invalidScope].map(([n,r])=>n+'：'+r).join('；'):'';rows=merge(safeSales,master,prices);try{hmInit(safeSales,master,prices)}catch(e){$('hmInfo').textContent='熱力圖載入失敗：'+e.message;}$('total').textContent=invalidScope.size?'已核對範圍 '+rows.length.toLocaleString()+' 伙（非完整）':rows.length.toLocaleString();$('coverage').textContent=pct(rows.filter(r=>r.area!==null).length,rows.length);$('priceCoverage').textContent=pct(rows.filter(r=>r.price!==null).length,rows.length);$('viewCoverage').textContent=pct(rows.filter(r=>r.view!=='待核實').length,rows.length);$('conflicts').textContent=rows.filter(r=>r.conflict).length+'伙';$('updated').textContent='銷控資料生成時間：'+(sales.generated_at||'未知');$('priceSource').textContent=prices?'官方價單：第'+prices.price_list_no+'號｜'+prices.price_list_date:'尚未載入官方價單';$('viewNote').textContent=prices?.view_note||'景觀資料尚未載入。';$('warnings').textContent=err?'價單／景觀載入失敗：'+err+'；原有銷控與面積仍可使用。':rows.some(r=>r.price===null)?'部分未售單位未配對官方售價，請核對。':'';$('status').className=invalidScope.size?'error':err?'warn':'ok';$('status').textContent=invalidScope.size?'銷控範圍未通過核對，請勿用作選樓依據':err?'銷控及面積已載入，價單待更新':'銷控、面積、官方售價與景觀參考已載入';
  for(const id of ['project','block','layout','direction','view'])addOptions(id,rows.map(r=>r[id]));summarize();render();try{initTransactions(sales);loadTxAudit(sales)}catch(e){$('txHealth').textContent='成交紀錄載入失敗：'+e.message}}catch(e){$('status').className='error';$('status').textContent='讀取失敗：'+e.message}}
 function render(){const get=id=>$(id).value;const bound=(v,id,mult,lower)=>get(id)===''||(v!==null&&Number.isFinite(v)&&(lower?v>=Number(get(id))*mult:v<=Number(get(id))*mult));const choices=Object.fromEntries(multiIds.map(id=>[id,new Set(selected(id))]));let list=rows.filter(r=>{for(const id of multiIds)if(choices[id].size&&!choices[id].has(r[id]))return false;if(get('match')==='yes'&&r.area===null||get('match')==='no'&&r.area!==null)return false;if(get('priceMatch')==='yes'&&r.price===null||get('priceMatch')==='no'&&r.price!==null)return false;return bound(r.floorN,'floorMin',1,true)&&bound(r.floorN,'floorMax',1,false)&&bound(r.area,'areaMin',1,true)&&bound(r.area,'areaMax',1,false)&&bound(r.price,'priceMin',10000,true)&&bound(r.price,'priceMax',10000,false)&&bound(r.rate,'rateMax',1,false)});
