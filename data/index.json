@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:04:59+08:00",
+  "updated_at": "2026-12-11T19:54:51+08:00",
   "projects": [
     {
       "name": "啟陽苑",
@@ -12,15 +12,15 @@
           "filename": "transactions-kaiyeung.pdf",
           "path": "downloads/KaiYeung/transactions-kaiyeung.pdf",
           "text_path": "downloads/KaiYeung/transactions-kaiyeung.txt",
-          "sha256": "8427fb260fc500d77be157e542b987735972c39028080b28a896a3c2caf2fc63",
-          "text_sha256": "02c1fcd48a4c9a17832a0f17d10307c7a53b610e593579fa609f6879676f4aae",
+          "sha256": "449ed80e799a7fac54037a44779bace5776ce145588b234c8e69820d5e378084",
+          "text_sha256": "7e257588d0fb002ddc8738589c21c9c329cc0522b98064e742edba7dc02f506b",
           "changed": true,
           "pages": 128,
-          "bytes": 2951447,
+          "bytes": 2951518,
           "text_chars": 124818,
-          "checked_at": "2026-12-11T19:04:59+08:00",
-          "last_modified": "Fri, 11 Dec 2026 09:44:55 GMT",
-          "etag": "\"2d0917-662588b5c73c0\"",
+          "checked_at": "2026-12-11T19:54:51+08:00",
+          "last_modified": "Fri, 11 Dec 2026 11:06:52 GMT",
+          "etag": "\"2d095e-66259b06feb00\"",
           "cache_age": null
         },
         {
@@ -35,7 +35,7 @@
           "pages": 3,
           "bytes": 93738,
           "text_chars": 4904,
-          "checked_at": "2026-12-11T19:04:59+08:00",
+          "checked_at": "2026-12-11T19:54:51+08:00",
           "last_modified": "Fri, 11 Dec 2026 08:32:34 GMT",
           "etag": "\"16e2a-6625788a0c5b3\"",
           "cache_age": null
@@ -52,7 +52,7 @@
           "pages": 26,
           "bytes": 74074,
           "text_chars": 12384,
-          "checked_at": "2026-12-11T19:04:59+08:00",
+          "checked_at": "2026-12-11T19:54:51+08:00",
           "last_modified": "Fri, 11 Dec 2026 08:32:34 GMT",
           "etag": "\"1215a-6625788a09ea4\"",
           "cache_age": null
@@ -69,7 +69,7 @@
           "pages": 3,
           "bytes": 111801,
           "text_chars": 6359,
-          "checked_at": "2026-12-11T19:04:59+08:00",
+          "checked_at": "2026-12-11T19:54:51+08:00",
           "last_modified": "Fri, 11 Dec 2026 08:32:34 GMT",
           "etag": "\"1b4b9-6625788a11f90\"",
           "cache_age": null
@@ -86,7 +86,7 @@
           "pages": 42,
           "bytes": 89087,
           "text_chars": 21052,
-          "checked_at": "2026-12-11T19:04:59+08:00",
+          "checked_at": "2026-12-11T19:54:51+08:00",
           "last_modified": "Fri, 11 Dec 2026 08:32:34 GMT",
           "etag": "\"15bff-6625788a0f0aa\"",
           "cache_age": null
@@ -110,15 +110,15 @@
           "filename": "transactions-wuihei.pdf",
           "path": "downloads/WuiHei/transactions-wuihei.pdf",
           "text_path": "downloads/WuiHei/transactions-wuihei.txt",
-          "sha256": "20956f0e094c055fab68bd4861f80065c063df913b2a0d8acfcb910ef558504a",
-          "text_sha256": "f9a117432cfe6a4d470e45e285312e902a495fa1f91fa0aa633c9112f07bd6e9",
+          "sha256": "091037ecac966e1000ec4446bc51682aabd357b1273647b6826db346bdcdccc8",
+          "text_sha256": "ad67088a74fd17945e42730d81dcf079a051c69f2d84b6acc453a4ad66eda423",
           "changed": true,
           "pages": 73,
-          "bytes": 1702797,
-          "text_chars": 70984,
-          "checked_at": "2026-12-11T19:04:59+08:00",
-          "last_modified": "Fri, 11 Dec 2026 09:44:55 GMT",
-          "etag": "\"19fb8d-662588b5c73c0\"",
+          "bytes": 1701594,
+          "text_chars": 70937,
+          "checked_at": "2026-12-11T19:54:51+08:00",
+          "last_modified": "Fri, 11 Dec 2026 11:06:51 GMT",
+          "etag": "\"19f6da-66259b060a8c0\"",
           "cache_age": null
         },
         {
@@ -133,7 +133,7 @@
           "pages": 1,
           "bytes": 84308,
           "text_chars": 2756,
-          "checked_at": "2026-12-11T19:04:59+08:00",
+          "checked_at": "2026-12-11T19:54:51+08:00",
           "last_modified": "Fri, 11 Dec 2026 08:32:34 GMT",
           "etag": "\"14954-6625788a57b40\"",
           "cache_age": null
@@ -150,7 +150,7 @@
           "pages": 24,
           "bytes": 73275,
           "text_chars": 11836,
-          "checked_at": "2026-12-11T19:04:59+08:00",
+          "checked_at": "2026-12-11T19:54:51+08:00",
           "last_modified": "Fri, 11 Dec 2026 08:32:34 GMT",
           "etag": "\"11e3b-6625788a55818\"",
           "cache_age": null
@@ -167,7 +167,7 @@
           "pages": 2,
           "bytes": 90256,
           "text_chars": 3953,
-          "checked_at": "2026-12-11T19:04:59+08:00",
+          "checked_at": "2026-12-11T19:54:51+08:00",
           "last_modified": "Fri, 11 Dec 2026 08:32:34 GMT",
           "etag": "\"16090-6625788a5c198\"",
           "cache_age": null
@@ -184,7 +184,7 @@
           "pages": 28,
           "bytes": 75989,
           "text_chars": 13346,
-          "checked_at": "2026-12-11T19:04:59+08:00",
+          "checked_at": "2026-12-11T19:54:51+08:00",
           "last_modified": "Fri, 11 Dec 2026 08:32:34 GMT",
           "etag": "\"128d5-6625788a59e67\"",
           "cache_age": null
@@ -208,15 +208,15 @@
           "filename": "transactions-yingfai.pdf",
           "path": "downloads/YingFai/transactions-yingfai.pdf",
           "text_path": "downloads/YingFai/transactions-yingfai.txt",
-          "sha256": "b1c80ebb78fda6b6df8d03d5dceafe9324869c16f669cf4eb89426fc9cdd02e5",
-          "text_sha256": "7d413fa8e96faaca8b1622f0c6748c4535fd15f99df935fc57d04c088d83b780",
+          "sha256": "67883d8c31c698001f7bb3a66e40e7d9af69b0efd7ae3ab5924c4c31b2ca6491",
+          "text_sha256": "ddb096ec4b1bea03ce522bd0e3a201d0d87060a3f44837107d43862bd5bcbbc2",
           "changed": true,
-          "pages": 100,
-          "bytes": 2314844,
-          "text_chars": 97416,
-          "checked_at": "2026-12-11T19:04:59+08:00",
-          "last_modified": "Fri, 11 Dec 2026 09:44:55 GMT",
-          "etag": "\"23525c-662588b5c73c0\"",
+          "pages": 101,
+          "bytes": 2329014,
+          "text_chars": 98054,
+          "checked_at": "2026-12-11T19:54:51+08:00",
+          "last_modified": "Fri, 11 Dec 2026 11:06:51 GMT",
+          "etag": "\"2389b6-66259b060a8c0\"",
           "cache_age": null
         },
         {
@@ -231,7 +231,7 @@
           "pages": 3,
           "bytes": 107347,
           "text_chars": 6743,
-          "checked_at": "2026-12-11T19:04:59+08:00",
+          "checked_at": "2026-12-11T19:54:51+08:00",
           "last_modified": "Fri, 11 Dec 2026 08:32:34 GMT",
           "etag": "\"1a353-6625788a61395\"",
           "cache_age": null
@@ -248,7 +248,7 @@
           "pages": 44,
           "bytes": 90806,
           "text_chars": 22080,
-          "checked_at": "2026-12-11T19:04:59+08:00",
+          "checked_at": "2026-12-11T19:54:51+08:00",
           "last_modified": "Fri, 11 Dec 2026 08:32:34 GMT",
           "etag": "\"162b6-6625788a5e89d\"",
           "cache_age": null
@@ -265,7 +265,7 @@
           "pages": 2,
           "bytes": 102625,
           "text_chars": 5540,
-          "checked_at": "2026-12-11T19:04:59+08:00",
+          "checked_at": "2026-12-11T19:54:51+08:00",
           "last_modified": "Fri, 11 Dec 2026 08:32:34 GMT",
           "etag": "\"190e1-6625788a661b8\"",
           "cache_age": null
@@ -282,7 +282,7 @@
           "pages": 42,
           "bytes": 88875,
           "text_chars": 21090,
-          "checked_at": "2026-12-11T19:04:59+08:00",
+          "checked_at": "2026-12-11T19:54:51+08:00",
           "last_modified": "Fri, 11 Dec 2026 08:32:34 GMT",
           "etag": "\"15b2b-6625788a636c0\"",
           "cache_age": null
@@ -306,15 +306,15 @@
           "filename": "transactions-longfung.pdf",
           "path": "downloads/LongFung/transactions-longfung.pdf",
           "text_path": "downloads/LongFung/transactions-longfung.txt",
-          "sha256": "557857fbc3c74638fc71432f9cdaff01b5bdb29f309059074d1868ef16670d27",
-          "text_sha256": "ae62226b5d00e65604ae78f51dbd2f8c6f0aa18540fa0a924558a79745eefdce",
+          "sha256": "71d650b5f7cb437f795c53ca7752e3f3a9714580df4f40846f8c13eb2a80d3a6",
+          "text_sha256": "11831c4ed0ca1e876807fdb33d19503472839c2a7ffae79b1b979985bb3276cd",
           "changed": true,
-          "pages": 127,
-          "bytes": 2930286,
-          "text_chars": 125077,
-          "checked_at": "2026-12-11T19:04:59+08:00",
-          "last_modified": "Fri, 11 Dec 2026 09:44:55 GMT",
-          "etag": "\"2cb66e-662588b5c73c0\"",
+          "pages": 129,
+          "bytes": 2968344,
+          "text_chars": 126765,
+          "checked_at": "2026-12-11T19:54:51+08:00",
+          "last_modified": "Fri, 11 Dec 2026 11:06:49 GMT",
+          "etag": "\"2d4b18-66259b0422440\"",
           "cache_age": null
         },
         {
@@ -329,7 +329,7 @@
           "pages": 3,
           "bytes": 88158,
           "text_chars": 5026,
-          "checked_at": "2026-12-11T19:04:59+08:00",
+          "checked_at": "2026-12-11T19:54:51+08:00",
           "last_modified": "Fri, 11 Dec 2026 08:32:34 GMT",
           "etag": "\"1585e-6625788a2486f\"",
           "cache_age": null
@@ -346,7 +346,7 @@
           "pages": 26,
           "bytes": 72878,
           "text_chars": 12736,
-          "checked_at": "2026-12-11T19:04:59+08:00",
+          "checked_at": "2026-12-11T19:54:51+08:00",
           "last_modified": "Fri, 11 Dec 2026 08:32:34 GMT",
           "etag": "\"11cae-6625788a22160\"",
           "cache_age": null
@@ -363,7 +363,7 @@
           "pages": 3,
           "bytes": 94063,
           "text_chars": 5222,
-          "checked_at": "2026-12-11T19:04:59+08:00",
+          "checked_at": "2026-12-11T19:54:51+08:00",
           "last_modified": "Fri, 11 Dec 2026 08:32:34 GMT",
           "etag": "\"16f6f-6625788a2968c\"",
           "cache_age": null
@@ -380,7 +380,7 @@
           "pages": 32,
           "bytes": 77647,
           "text_chars": 15490,
-          "checked_at": "2026-12-11T19:04:59+08:00",
+          "checked_at": "2026-12-11T19:54:51+08:00",
           "last_modified": "Fri, 11 Dec 2026 08:32:34 GMT",
           "etag": "\"12f4f-6625788a26f84\"",
           "cache_age": null
@@ -397,7 +397,7 @@
           "pages": 3,
           "bytes": 85291,
           "text_chars": 4407,
-          "checked_at": "2026-12-11T19:04:59+08:00",
+          "checked_at": "2026-12-11T19:54:51+08:00",
           "last_modified": "Fri, 11 Dec 2026 08:32:34 GMT",
           "etag": "\"14d2b-6625788a2e718\"",
           "cache_age": null
@@ -414,7 +414,7 @@
           "pages": 22,
           "bytes": 68844,
           "text_chars": 10550,
-          "checked_at": "2026-12-11T19:04:59+08:00",
+          "checked_at": "2026-12-11T19:54:51+08:00",
           "last_modified": "Fri, 11 Dec 2026 08:32:34 GMT",
           "etag": "\"10cec-6625788a2c009\"",
           "cache_age": null
@@ -431,7 +431,7 @@
           "pages": 3,
           "bytes": 91380,
           "text_chars": 5036,
-          "checked_at": "2026-12-11T19:04:59+08:00",
+          "checked_at": "2026-12-11T19:54:51+08:00",
           "last_modified": "Fri, 11 Dec 2026 08:32:34 GMT",
           "etag": "\"164f4-6625788a3353c\"",
           "cache_age": null
@@ -448,7 +448,7 @@
           "pages": 30,
           "bytes": 75657,
           "text_chars": 14280,
-          "checked_at": "2026-12-11T19:04:59+08:00",
+          "checked_at": "2026-12-11T19:54:51+08:00",
           "last_modified": "Fri, 11 Dec 2026 08:32:34 GMT",
           "etag": "\"12789-6625788a30e29\"",
           "cache_age": null
@@ -472,15 +472,15 @@
           "filename": "transactions-yufung.pdf",
           "path": "downloads/YuFung/transactions-yufung.pdf",
           "text_path": "downloads/YuFung/transactions-yufung.txt",
-          "sha256": "abbc5d560bc7576d7922dda34681a19a9fd9fd2c0ad82f5d6b6c212ccd0e0877",
-          "text_sha256": "7744958511daaa1ce2733219e7333bafdba77d1fa243caff674c2e8676bc0fb1",
+          "sha256": "73e962fc3dc80b6073fd874117ce798c4ac08610be131805d53f98d720bc5072",
+          "text_sha256": "925425a4d2a15ab16f035110f592c436d512e34ddca53d5b2c4817517a16fb9b",
           "changed": true,
-          "pages": 129,
-          "bytes": 2973915,
-          "text_chars": 125495,
-          "checked_at": "2026-12-11T19:04:59+08:00",
-          "last_modified": "Fri, 11 Dec 2026 09:44:55 GMT",
-          "etag": "\"2d60db-662588b5c73c0\"",
+          "pages": 130,
+          "bytes": 3003234,
+          "text_chars": 126715,
+          "checked_at": "2026-12-11T19:54:51+08:00",
+          "last_modified": "Fri, 11 Dec 2026 11:06:51 GMT",
+          "etag": "\"2dd362-66259b060a8c0\"",
           "cache_age": null
         },
         {
@@ -495,7 +495,7 @@
           "pages": 1,
           "bytes": 70773,
           "text_chars": 1607,
-          "checked_at": "2026-12-11T19:04:59+08:00",
+          "checked_at": "2026-12-11T19:54:51+08:00",
           "last_modified": "Fri, 11 Dec 2026 08:32:34 GMT",
           "etag": "\"11475-6625788a6a41f\"",
           "cache_age": null
@@ -512,7 +512,7 @@
           "pages": 10,
           "bytes": 61222,
           "text_chars": 4979,
-          "checked_at": "2026-12-11T19:04:59+08:00",
+          "checked_at": "2026-12-11T19:54:51+08:00",
           "last_modified": "Fri, 11 Dec 2026 08:32:34 GMT",
           "etag": "\"ef26-6625788a680f8\"",
           "cache_age": null
@@ -529,7 +529,7 @@
           "pages": 3,
           "bytes": 99671,
           "text_chars": 5861,
-          "checked_at": "2026-12-11T19:04:59+08:00",
+          "checked_at": "2026-12-11T19:54:51+08:00",
           "last_modified": "Fri, 11 Dec 2026 08:32:34 GMT",
           "etag": "\"18557-6625788a6ee57\"",
           "cache_age": null
@@ -546,7 +546,7 @@
           "pages": 36,
           "bytes": 84082,
           "text_chars": 17838,
-          "checked_at": "2026-12-11T19:04:59+08:00",
+          "checked_at": "2026-12-11T19:54:51+08:00",
           "last_modified": "Fri, 11 Dec 2026 08:32:34 GMT",
           "etag": "\"14872-6625788a6c748\"",
           "cache_age": null
@@ -563,7 +563,7 @@
           "pages": 3,
           "bytes": 102816,
           "text_chars": 6156,
-          "checked_at": "2026-12-11T19:04:59+08:00",
+          "checked_at": "2026-12-11T19:54:51+08:00",
           "last_modified": "Fri, 11 Dec 2026 08:32:34 GMT",
           "etag": "\"191a0-6625788a73c78\"",
           "cache_age": null
@@ -580,7 +580,7 @@
           "pages": 40,
           "bytes": 87292,
           "text_chars": 19540,
-          "checked_at": "2026-12-11T19:04:59+08:00",
+          "checked_at": "2026-12-11T19:54:51+08:00",
           "last_modified": "Fri, 11 Dec 2026 08:32:34 GMT",
           "etag": "\"154fc-6625788a71569\"",
           "cache_age": null
@@ -597,7 +597,7 @@
           "pages": 2,
           "bytes": 90630,
           "text_chars": 4427,
-          "checked_at": "2026-12-11T19:04:59+08:00",
+          "checked_at": "2026-12-11T19:54:51+08:00",
           "last_modified": "Fri, 11 Dec 2026 08:32:34 GMT",
           "etag": "\"16206-6625788a786af\"",
           "cache_age": null
@@ -614,7 +614,7 @@
           "pages": 32,
           "bytes": 79586,
           "text_chars": 15325,
-          "checked_at": "2026-12-11T19:04:59+08:00",
+          "checked_at": "2026-12-11T19:54:51+08:00",
           "last_modified": "Fri, 11 Dec 2026 08:32:34 GMT",
           "etag": "\"136e2-6625788a76385\"",
           "cache_age": null
