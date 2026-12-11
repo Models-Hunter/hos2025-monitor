@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>居屋2025 智能選樓 V2.5.2｜綜合銷控與選樓</title>
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>居屋2025 智能選樓 V2.5.3｜綜合銷控與選樓</title>
 <style>
 *{box-sizing:border-box}body{background:#0f172a;color:#f1f5f9;font-family:-apple-system,BlinkMacSystemFont,sans-serif;margin:0;padding:16px}h1{font-size:25px}h2{font-size:20px}.panel{background:#1e293b;border-radius:12px;padding:16px;margin:14px 0}.filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}label{font-size:13px;color:#cbd5e1}select,input,button{width:100%;padding:10px;margin-top:5px;background:#334155;color:white;border:1px solid #475569;border-radius:8px;font-size:16px}button{cursor:pointer}.table-wrap{overflow:auto;max-height:70vh}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:13px}th,td{padding:10px 8px;text-align:left;border-bottom:1px solid #334155}th{background:#334155;position:sticky;top:0}.ok{color:#4ade80}.warn{color:#fbbf24}.error{color:#f87171}.muted{color:#94a3b8;font-size:13px}a{color:#60a5fa}.big{font-size:32px;font-weight:bold}.summary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.summary>div{background:#0f172a;padding:12px;border-radius:8px}.summary strong{font-size:20px;display:block;margin-top:6px}.note{font-size:13px;line-height:1.55}.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}@media(min-width:850px){.filters{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .multi{min-width:0;position:relative}.multi-title{font-size:13px;color:#cbd5e1;display:block}.multi details{margin-top:5px;border:1px solid #475569;border-radius:8px;background:#334155;color:#fff}.multi summary{padding:10px;cursor:pointer;font-size:16px;overflow-wrap:anywhere;list-style:none}.multi summary::-webkit-details-marker{display:none}.multi summary::after{content:' ▾';float:right}.multi details[open] summary{border-bottom:1px solid #64748b}.multi-options{padding:6px;max-height:260px;overflow:auto}.multi-options label{display:flex;align-items:center;gap:8px;padding:8px 4px;color:#fff;font-size:14px;cursor:pointer;overflow-wrap:anywhere}.multi-options input[type=checkbox]{width:19px;height:19px;margin:0;flex:0 0 19px;padding:0;accent-color:#60a5fa}.multi-clear{font-size:13px;margin:0 0 4px;padding:6px}.multi-help{grid-column:1/-1;margin:0;font-size:13px;color:#94a3b8;line-height:1.5}
@@ -11,13 +11,13 @@
 
 #officialPlanHost{margin-top:12px}.map-tools{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.map-tools button{width:auto;min-width:56px;margin:0;font-size:14px}.map-frame{overflow:auto;border:1px solid #475569;border-radius:10px;background:#eef3f5;max-height:68vh;overscroll-behavior:contain}.map-frame svg{display:block;max-width:none;height:auto}.map-data{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}.map-data div{background:#0f172a;border-radius:8px;padding:10px}.map-data strong{display:block;margin-top:3px}.map-legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;margin:9px 0;color:#cbd5e1}.map-legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:middle}.map-pdf{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}.map-pdf a{padding:10px 12px;border:1px solid #475569;border-radius:8px;background:#0f172a;text-decoration:none}.map-source{font-size:12px;color:#94a3b8}.map-label{paint-order:stroke;stroke:#f5f8fa;stroke-width:3;stroke-linejoin:round}.map-unit-label{font-variant-numeric:tabular-nums;font-weight:650}.map-block-label{font-weight:800;paint-order:stroke;stroke:#edf4f7;stroke-width:3;stroke-linejoin:round}
 </style></head>
-<body><h1>居屋2025 智能選樓 V2.5.2</h1><p id="status">正在讀取資料…</p><p id="scopeWarning" class="error note" role="alert"></p>
+<body><h1>居屋2025 智能選樓 V2.5.3</h1><p id="status">正在讀取資料…</p><p id="scopeWarning" class="error note" role="alert"></p>
 <div class="panel" id="syncPanel"><h2>官方成交紀錄及銷控更新</h2><div class="sync-actions"><button type="button" id="refreshTop">↻ 重新載入已同步數據</button></div><p id="syncCheck" class="note muted">正在查詢最近同步紀錄…</p><p id="syncSuccess" class="note muted"></p><p class="note muted">官方PDF所載最後更新日期（香港時間）：</p><p class="note muted">自動更新說明：成交紀錄及銷售情況 PDF 獨立檢查。任何一類有新版本，均會重新解析及核對，成功後同步網站數據，包括剩餘單位資料；只有成交紀錄更新時，剩餘伙數未必改變，因為以官方銷控為準。兩份文件日期不同屬正常情況。綠色代表同一屋苑日期較新，灰色代表較早，黃色代表日期不明；綠色不代表已即時核實官方最新版本。</p><div id="officialTimes" class="note muted">待載入</div><p class="note muted">成交紀錄及銷售情況獨立更新；剩餘單位及熱力圖以銷控為準。系統檢查時間不代表官方PDF更新時間。</p></div>
-<div class="panel"><div class="muted">銷控表列出的未售單位</div><div class="big ok" id="total">—</div><div class="summary"><div><span class="muted">面積配對</span><strong id="coverage">—</strong></div><div><span class="muted">官方售價配對</span><strong id="priceCoverage">—</strong></div><div><span class="muted">景觀方向參考</span><strong id="viewCoverage">—</strong></div><div><span class="muted">面積差異</span><strong id="conflicts">—</strong></div></div><p id="updated" class="muted"></p><p id="priceSource" class="muted"></p><p id="warnings" class="warn note"></p><nav><a href="#selection">剩餘單位篩選</a>　｜　<a href="#transactions">成交紀錄</a>　｜　<a href="#heatmap">熱力圖</a></nav></div>
+<div class="panel"><div class="muted">銷控表列出的未售單位</div><div class="big ok" id="total">—</div><div class="summary"><div><span class="muted">面積配對</span><strong id="coverage">—</strong></div><div><span class="muted">官方售價配對</span><strong id="priceCoverage">—</strong></div><div><span class="muted">景觀方向參考</span><strong id="viewCoverage">—</strong></div><div><span class="muted">面積差異</span><strong id="conflicts">—</strong></div></div><p id="updated" class="muted"></p><p id="priceSource" class="muted"></p><p id="warnings" class="warn note"></p><nav><a href="#floorPlans">屋苑方位圖</a>　｜　<a href="#selection">剩餘單位篩選</a>　｜　<a href="#transactions">成交紀錄</a>　｜　<a href="#heatmap">熱力圖</a></nav></div>
 <div class="panel"><h2>各屋苑未售單位概況</h2><div class="table-wrap"><table><thead><tr><th>屋苑</th><th>未售</th><th>最低價</th><th>最高價</th><th>中位呎價</th><th>售價配對</th></tr></thead><tbody id="estateSummary"></tbody></table></div><p class="muted">以目前銷控表為準，未售不等於白表單人仍有配額。</p></div>
 <div class="panel" id="floorPlans">
 <h2>比例式屋苑布局及單位方位圖</h2>
-<p class="note muted">可查閱全部價單內單位，包括已售。選擇屋苑、座數、樓層及室號，即顯示按官方布局圖簡化重繪的平面位置及方位，毋須載入PDF。</p>
+<p class="note muted">自製屋苑布局圖獨立於銷控及價單資料載入。選擇屋苑、座數及室號即可查看；價單未載入時顯示標準布局，不代表指定樓層有該室。毋須載入PDF。</p>
 <div class="filters"><label>屋苑<select id="planEstate"></select></label><label>座數<select id="planBlock"></select></label><label>樓層<select id="planFloor"></select></label><label>單位<select id="planUnit"></select></label></div>
 <p id="planSummary" aria-live="polite"></p><div id="officialPlanHost"><p class="note muted">正在讀取單位資料…</p></div>
 <p class="note muted">比例尺按官方圖則校準，指北針按原圖近似讀取。樓宇及設施輪廓經簡化，室號標記取自布局圖，不是單位外牆或窗戶精確位置。箭嘴使用資料庫的八方位坐向，不代表實際視野；未確認坐向不畫箭嘴。</p>
@@ -92,7 +92,7 @@ function renderEstateMap(host,selection){
  const nx=maxX-42,ny=minY+45;draw('circle',{cx:nx,cy:ny,r:27,fill:'#fff',stroke:'#91a1ad','stroke-width':1});const ng=el('g',{transform:`translate(${nx} ${ny}) rotate(${g.north})`});ng.append(el('path',{d:'M0 -23 L8 9 L0 5 L-8 9 Z',fill:'#1e4057'}),el('text',{x:0,y:-28,'text-anchor':'middle','font-size':13,fill:'#1e4057','font-weight':700},'北'));svg.append(ng);
  // 20m on the original PDF scale; scale remains proportional at all zooms.
  const sx=minX+20,sy=maxY-22,seg=5*g.scale;for(let i=0;i<4;i++)draw('rect',{x:sx+i*seg,y:sy,width:seg,height:5,fill:i%2?'#fff':'#2c4559',stroke:'#2c4559','stroke-width':.7});for(let i=0;i<=4;i++)draw('text',{x:sx+i*seg,y:sy-5,'font-size':10,'text-anchor':'middle',fill:'#2c4559'},String(i*5));draw('text',{x:sx+4*seg+10,y:sy+5,'font-size':10,fill:'#2c4559'},'米');
- let zoom=1;const setZoom=()=>{svg.style.width=Math.max(620,frame.clientWidth||620)*zoom+'px';};const controls=[['−',()=>{zoom=Math.max(1,zoom-.5);setZoom();}],['＋',()=>{zoom=Math.min(4,zoom+.5);setZoom();}],['重設比例',()=>{zoom=1;setZoom();frame.scrollTo(0,0);}],['適合屏幕',()=>{zoom=1;svg.style.width='100%';frame.scrollTo(0,0);}]];for(const [t,fn] of controls){const b=make('button',t);b.type='button';b.addEventListener('click',fn);tools.append(b);}host.append(tools,frame);frame.append(svg);setZoom();
+ let zoom=1;const setZoom=()=>{svg.style.width=Math.max(1,frame.clientWidth||620)*zoom+'px';};const controls=[['−',()=>{zoom=Math.max(1,zoom-.5);setZoom();}],['＋',()=>{zoom=Math.min(4,zoom+.5);setZoom();}],['重設比例',()=>{zoom=1;setZoom();frame.scrollTo(0,0);}],['適合屏幕',()=>{zoom=1;svg.style.width='100%';frame.scrollTo(0,0);}]];for(const [t,fn] of controls){const b=make('button',t);b.type='button';b.addEventListener('click',fn);tools.append(b);}host.append(tools,frame);frame.append(svg);svg.style.width='100%';
  const legend=make('div',null,'map-legend');for(const [c,t] of [['#b7d3e9','住宅樓宇'],['#f8bf2e','所選室號／方向'],['#b9d5b8','休憩設施'],['#d5dde2','道路（簡化）']]){const s=make('span'),i=make('i');i.style.background=c;s.append(i,document.createTextNode(t));legend.append(s);}host.append(legend);
  const note=make('p',anchor?(Number.isFinite(dir)?'箭嘴及扇形為約略方向，示意長度25米，不代表視線距離。':'資料庫未有可識別的八方位坐向，暫不畫箭嘴。'):'未找到此室號的布局圖標記，暫不標示位置。','note muted');host.append(note);
  const source=make('p',`${planNames[id]}售樓說明書｜官方布局圖 PDF 第 ${g.page} 頁。依原圖比例尺及室號重繪；非測量圖。`,'map-source');host.append(source);
@@ -110,37 +110,39 @@ function planFallback(id,message){
 }
 function planRender(resetAt=4,desired=[]){
  const [e,b,f,u]=PLAN_IDS;
- if(resetAt<=0)planSelect(e,Object.keys(planInventory).map(k=>[k,planNames[k]]),desired[0]);const id=$(e).value;
- if(resetAt<=1)planSelect(b,Object.keys(planInventory[id]||{}).sort().map(k=>[k,k+'座']),desired[1]);const block=$(b).value;
- if(resetAt<=2)planSelect(f,Object.keys(planInventory[id]?.[block]||{}).sort((a,b)=>b-a).map(k=>[k,k+'樓']),desired[2]);const floor=$(f).value;
- if(resetAt<=3)planSelect(u,(planInventory[id]?.[block]?.[floor]||[]).map(k=>[k,k+'室']),desired[3]);const unit=$(u).value;
- const pages=getPlan(id,block,Number(floor));
- if(!pages.length||!unit){$('planSummary').textContent='暫未能配對官方圖則。';planFallback(id,'未有已核實的樓層圖則頁碼。');return;}
+ if(resetAt<=0)planSelect(e,Object.keys(ESTATE_GEOMETRY).map(k=>[k,planNames[k]]),desired[0]);const id=$(e).value;
+ const g=ESTATE_GEOMETRY[id];if(!g){planFallback(id,'未有屋苑布局資料。');return;}
+ if(resetAt<=1)planSelect(b,Object.keys(g.blocks).sort().map(k=>[k,k+'座']),desired[1]);const block=$(b).value;
+ const stock=planInventory[id]?.[block]||{};
+ const floors=Object.keys(stock).sort((a,b)=>+b-+a);
+ if(resetAt<=2)planSelect(f,floors.length?floors.map(k=>[k,k+'樓']):[['standard','標準布局（樓層未核實）']],desired[2]);const floor=$(f).value;
+ const units=floor==='standard'?Object.keys(g.units[block]||{}).map(unitNum).sort((a,b)=>+a-+b):stock[floor]||[];
+ if(resetAt<=3)planSelect(u,units.map(k=>[k,k+'室']),desired[3]);const unit=$(u).value;
+ const pages=floor==='standard'?[]:getPlan(id,block,Number(floor));
  const details=planMaster[id]?.blocks?.[block]?.units?.[unit]||{};
- const record=planPrices[id]?.units?.[`${block}/${Number(floor)}/${unit}`];
- $('planSummary').textContent=`${planNames[id]} ${block}座 ${floor}樓 ${unit}室`;
- 
- // Do not infer an individual flat's exact split-page location; all verified floor-plan pages are available.
- renderEstateMap($('officialPlanHost'),{id,block,floor:Number(floor),unit,pages,unitPage:null,direction:details.direction,layout:details.layout,price:record?.[0],area:record?.[2]});
+ const record=floor==='standard'?null:planPrices[id]?.units?.[`${block}/${Number(floor)}/${unit}`];
+ $('planSummary').textContent=`${planNames[id]} ${block}座 ${floor==='standard'?'標準布局（樓層未核實）':floor+'樓'} ${unit?unit+'室':'未選室號'}`;
+ renderEstateMap($('officialPlanHost'),{id,block,floor,unit,pages,direction:details.direction,layout:details.layout,price:record?.[0],area:record?.[2]});
 }
 function planInit(prices,master){
+ const prev=PLAN_IDS.map(id=>$(id).value);
  planMaster=Object.fromEntries((master?.projects||[]).map(p=>[ordinaryNames[p.name],p]));planPrices=prices?.projects||{};planInventory={};
  for(const [id,p] of Object.entries(planPrices)){
-  if(!PLAN_META[id])continue;
+  if(!ESTATE_GEOMETRY[id])continue;
   for(const key of Object.keys(p.units||{})){
-   const [b,f,u]=key.split('/');if(!getPlan(id,b,+f).length)continue;
+   const [b,f,u]=key.split('/');if(!ESTATE_GEOMETRY[id].blocks[b]||!Number.isFinite(floorNum(f))||!/^\d+$/.test(u))continue;
    (((planInventory[id]??={})[b]??={})[f]??=[]).push(unitNum(u));
   }
-  for(const b of Object.values(planInventory[id]||{}))for(const a of Object.values(b))a.sort((x,y)=>+x- +y);
+  for(const b of Object.values(planInventory[id]||{}))for(const a of Object.values(b))a.sort((x,y)=>+x-+y);
  }
- const q=new URLSearchParams(location.search);planRender(0,['estate','block','floor','unit'].map(k=>q.get(k)));
+ const q=new URLSearchParams(location.search);const requested=['estate','block','floor','unit'].map((k,i)=>q.get(k)||prev[i]);planRender(0,requested);
 }
 function planButton(project,block,floor,unit){
  const button=document.createElement('button');button.type='button';button.className='plan-unit-button';button.textContent='睇屋苑方位圖';
  button.setAttribute('aria-label',`${project} ${block}座 ${floor}樓 ${unit}室 屋苑方位圖`);
  button.addEventListener('click',()=>{const id=ordinaryNames[project],u=unitNum(unit);if(!planInventory[id]?.[block]?.[String(floor)]?.includes(u)){$('planSummary').textContent='未能配對該單位的官方圖則。';planFallback(id,'未核實單位對應資料。');}else planRender(0,[id,block,String(floor),u]);$('floorPlans').scrollIntoView({block:'start'});});return button;
 }
-PLAN_IDS.forEach((id,i)=>$(id).addEventListener('change',()=>planRender(i+1)));
+PLAN_IDS.forEach((id,i)=>$(id).addEventListener('change',()=>{try{planRender(i+1)}catch(e){planFallback($(PLAN_IDS[0]).value,'自製布局圖載入失敗：'+e.message);}}));
 
 function checkScope(sales,prices){
  const failures=new Map();const seen=new Set();
@@ -246,7 +248,7 @@ async function syncCheck(){
   }
  }catch(e){el.className='note warn';el.textContent='暫時未能查詢最近同步紀錄；已載入的資料仍可查閱。';}
 }
-/* V2.5.2: show official source dates independently. */
+/* V2.5.3: show official source dates independently. */
 function officialStatusDate(value){
  const m=String(value??'').trim().match(/^(\d{4})[年/-](\d{1,2})[月/-](\d{1,2})日?\s*(\d{1,2})[:時](\d{2})分?$/);
  if(!m)return NaN;const [,y,mo,d,h,min]=m.map(Number);const t=Date.UTC(y,mo-1,d,h,min);const a=new Date(t);
@@ -271,5 +273,5 @@ async function init(){try{const [sales,master]=await Promise.all([fetchJSON('das
  for(const id of ['project','block','layout','direction','view'])addOptions(id,rows.map(r=>r[id]));summarize();render();try{initTransactions(sales);loadTxAudit(sales)}catch(e){$('txHealth').textContent='成交紀錄載入失敗：'+e.message}}catch(e){$('status').className='error';$('status').textContent='讀取失敗：'+e.message}}
 function render(){const get=id=>$(id).value;const bound=(v,id,mult,lower)=>get(id)===''||(v!==null&&Number.isFinite(v)&&(lower?v>=Number(get(id))*mult:v<=Number(get(id))*mult));const choices=Object.fromEntries(multiIds.map(id=>[id,new Set(selected(id))]));let list=rows.filter(r=>{for(const id of multiIds)if(choices[id].size&&!choices[id].has(r[id]))return false;if(get('match')==='yes'&&r.area===null||get('match')==='no'&&r.area!==null)return false;if(get('priceMatch')==='yes'&&r.price===null||get('priceMatch')==='no'&&r.price!==null)return false;return bound(r.floorN,'floorMin',1,true)&&bound(r.floorN,'floorMax',1,false)&&bound(r.area,'areaMin',1,true)&&bound(r.area,'areaMax',1,false)&&bound(r.price,'priceMin',10000,true)&&bound(r.price,'priceMax',10000,false)&&bound(r.rate,'rateMax',1,false)});
  const sort=get('sort');const match=sort.match(/^(floor|area|price|rate)(Asc|Desc)$/);list.sort((a,b)=>{if(match){const key=match[1]==='floor'?'floorN':match[1],x=a[key],y=b[key];if(!Number.isFinite(x))return Number.isFinite(y)?1:0;if(!Number.isFinite(y))return -1;return match[2]==='Asc'?x-y:y-x}return a.project.localeCompare(b.project,'zh-Hant')||a.block.localeCompare(b.block)||a.unit.localeCompare(b.unit)||b.floorN-a.floorN});try{hmUpdate(list)}catch(e){$('hmInfo').textContent='熱力圖更新失敗：'+e.message;}const shown=list.slice(0,Number(get('limit')));$('count').textContent=`符合條件：${list.length}伙；顯示：${shown.length}伙`+(invalidScope.size?'（已排除範圍異常屋苑；非完整剩餘數）':'');const t=$('results');t.replaceChildren();for(const r of shown){const tr=document.createElement('tr');[r.project,r.block,r.floor,r.unit,r.areaText,money(r.price),rateText(r.rate),r.layout,r.direction,r.view,r.pages,r.pricePage,r.verified?'未售':'未售（待核對）'].forEach((v,i)=>cell(tr,v,i===4?(r.area!==null&&!r.conflict?'ok':'warn'):i===5?(r.price!==null?'ok':'warn'):i===12?(r.verified?'ok':'warn'):''));const diagram=document.createElement('td');diagram.append(planButton(r.project,r.block,r.floor,r.unit));tr.append(diagram);t.appendChild(tr)}}
-for(const e of $('selection').querySelectorAll('select,input[type=number]'))e.addEventListener('change',render);$('reset').addEventListener('click',()=>{for(const id of multiIds){clearMulti(id);$(id).querySelector('details').open=false}for(const e of $('selection').querySelectorAll('select,input[type=number]'))e.value='';$('sort').value='floorDesc';$('limit').value='100';render()});$('refresh').addEventListener('click',()=>location.reload());$('refreshTop').addEventListener('click',()=>location.reload());init();syncCheck();
+for(const e of $('selection').querySelectorAll('select,input[type=number]'))e.addEventListener('change',render);$('reset').addEventListener('click',()=>{for(const id of multiIds){clearMulti(id);$(id).querySelector('details').open=false}for(const e of $('selection').querySelectorAll('select,input[type=number]'))e.value='';$('sort').value='floorDesc';$('limit').value='100';render()});$('refresh').addEventListener('click',()=>location.reload());$('refreshTop').addEventListener('click',()=>location.reload());try{planInit(null,null)}catch(e){planFallback(null,"自製布局圖載入失敗："+e.message);}init();syncCheck();
 </script></body></html>
