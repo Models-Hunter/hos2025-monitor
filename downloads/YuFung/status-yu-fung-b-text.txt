@@ -1,10 +1,10 @@
 「出售居者有其屋計劃單位 2025」, 最新銷售情況: 
-最後更新日期: 2026年12月11日 10時41分
+最後更新日期: 2026年12月11日 13時26分
 屋苑: 裕豐苑 B座
 地址: 匯東街12號
-剩餘單位數目: 84
+剩餘單位數目: 63
 以下為申請類別的尚餘配額/可選單位數目: 
-一人申請者: 457
+一人申請者: 389
 以下為未售單位: 
 2樓單位2, 
 2樓單位3, 
@@ -22,43 +22,23 @@
 3樓單位10, 
 3樓單位13, 
 3樓單位14, 
-3樓單位16, 
-3樓單位17, 
 4樓單位1, 
 4樓單位2, 
-4樓單位3, 
-4樓單位8, 
 4樓單位9, 
-4樓單位10, 
-4樓單位13, 
 4樓單位14, 
-
-4樓單位15, 
-4樓單位17, 
-5樓單位1, 
 5樓單位2, 
-5樓單位3, 
 5樓單位9, 
-5樓單位10, 
-5樓單位14, 
-6樓單位1, 
 6樓單位2, 
 6樓單位9, 
-7樓單位1, 
 7樓單位2, 
 7樓單位9, 
-8樓單位1, 
+
 8樓單位2, 
-9樓單位1, 
 9樓單位2, 
-10樓單位1, 
 10樓單位9, 
-11樓單位1, 
 11樓單位2, 
-12樓單位1, 
 12樓單位2, 
 12樓單位9, 
-13樓單位1, 
 13樓單位2, 
 13樓單位9, 
 14樓單位2, 
@@ -67,7 +47,6 @@
 15樓單位9, 
 16樓單位2, 
 17樓單位2, 
-
 18樓單位2, 
 20樓單位2, 
 21樓單位2, 
@@ -88,27 +67,48 @@
 34樓單位2, 
 34樓單位9, 
 35樓單位2, 
-35樓單位9, 
+
 36樓單位2, 
 38樓單位2, 
 38樓單位9.
 以下為已選單位: 
+3樓單位16, 
+3樓單位17, 
+4樓單位3, 
+4樓單位8, 
+4樓單位10, 
+4樓單位13, 
+4樓單位15, 
+4樓單位17, 
+5樓單位1, 
+5樓單位3, 
+5樓單位10, 
+5樓單位14, 
 5樓單位17, 
+6樓單位1, 
 6樓單位10, 
 6樓單位14, 
 6樓單位17, 
+7樓單位1, 
 7樓單位10, 
 7樓單位17, 
+8樓單位1, 
+9樓單位1, 
+10樓單位1, 
 10樓單位3, 
+11樓單位1, 
+12樓單位1, 
+13樓單位1, 
 14樓單位1, 
-
 14樓單位3, 
+
 16樓單位1, 
 17樓單位1, 
 19樓單位1, 
 21樓單位1, 
 27樓單位3, 
 28樓單位2, 
+35樓單位9, 
 37樓單位9.
 以下為已售單位: 
 2樓單位1, 
@@ -611,12 +611,12 @@
 38樓單位17.
 
 ‘Sale of Home Ownership Scheme Flats 2025’. The latest sales status is as follows: 
-Last Modified Date: December 11, 2026 at 10:41. 
+Last Modified Date: December 11, 2026 at 13:26. 
 Court: YU FUNG COURT BLOCK B. 
 Address: 12 WUI TUNG STREET. 
-Number of remaining flat(s): 84. 
+Number of remaining flat(s): 63. 
 The following are Quota / flat(s) available for application categories: 
-One-person Applicants: 457. 
+One-person Applicants: 389. 
 The following flats are available: 
 Flat 2 2nd Floor, 
 Flat 3 2nd Floor, 
@@ -634,43 +634,23 @@ Flat 8 3rd Floor,
 Flat 10 3rd Floor, 
 Flat 13 3rd Floor, 
 Flat 14 3rd Floor, 
-Flat 16 3rd Floor, 
-Flat 17 3rd Floor, 
 Flat 1 4th Floor, 
 Flat 2 4th Floor, 
-Flat 3 4th Floor, 
-Flat 8 4th Floor, 
 Flat 9 4th Floor, 
-Flat 10 4th Floor, 
-Flat 13 4th Floor, 
 Flat 14 4th Floor, 
-
-Flat 15 4th Floor, 
-Flat 17 4th Floor, 
-Flat 1 5th Floor, 
 Flat 2 5th Floor, 
-Flat 3 5th Floor, 
 Flat 9 5th Floor, 
-Flat 10 5th Floor, 
-Flat 14 5th Floor, 
-Flat 1 6th Floor, 
 Flat 2 6th Floor, 
 Flat 9 6th Floor, 
-Flat 1 7th Floor, 
 Flat 2 7th Floor, 
 Flat 9 7th Floor, 
-Flat 1 8th Floor, 
+
 Flat 2 8th Floor, 
-Flat 1 9th Floor, 
 Flat 2 9th Floor, 
-Flat 1 10th Floor, 
 Flat 9 10th Floor, 
-Flat 1 11th Floor, 
 Flat 2 11th Floor, 
-Flat 1 12th Floor, 
 Flat 2 12th Floor, 
 Flat 9 12th Floor, 
-Flat 1 13th Floor, 
 Flat 2 13th Floor, 
 Flat 9 13th Floor, 
 Flat 2 14th Floor, 
@@ -679,7 +659,6 @@ Flat 2 15th Floor,
 Flat 9 15th Floor, 
 Flat 2 16th Floor, 
 Flat 2 17th Floor, 
-
 Flat 2 18th Floor, 
 Flat 2 20th Floor, 
 Flat 2 21st Floor, 
@@ -700,27 +679,48 @@ Flat 2 33rd Floor,
 Flat 2 34th Floor, 
 Flat 9 34th Floor, 
 Flat 2 35th Floor, 
-Flat 9 35th Floor, 
+
 Flat 2 36th Floor, 
 Flat 2 38th Floor, 
 Flat 9 38th Floor.
 The following flats were selected: 
+Flat 16 3rd Floor, 
+Flat 17 3rd Floor, 
+Flat 3 4th Floor, 
+Flat 8 4th Floor, 
+Flat 10 4th Floor, 
+Flat 13 4th Floor, 
+Flat 15 4th Floor, 
+Flat 17 4th Floor, 
+Flat 1 5th Floor, 
+Flat 3 5th Floor, 
+Flat 10 5th Floor, 
+Flat 14 5th Floor, 
 Flat 17 5th Floor, 
+Flat 1 6th Floor, 
 Flat 10 6th Floor, 
 Flat 14 6th Floor, 
 Flat 17 6th Floor, 
+Flat 1 7th Floor, 
 Flat 10 7th Floor, 
 Flat 17 7th Floor, 
+Flat 1 8th Floor, 
+Flat 1 9th Floor, 
+Flat 1 10th Floor, 
 Flat 3 10th Floor, 
+Flat 1 11th Floor, 
+Flat 1 12th Floor, 
+Flat 1 13th Floor, 
 Flat 1 14th Floor, 
-
 Flat 3 14th Floor, 
+
 Flat 1 16th Floor, 
 Flat 1 17th Floor, 
 Flat 1 19th Floor, 
 Flat 1 21st Floor, 
 Flat 3 27th Floor, 
 Flat 2 28th Floor, 
+Flat 9 35th Floor, 
 Flat 9 37th Floor.
 The following flats were sold: 
 Flat 1 2nd Floor, 

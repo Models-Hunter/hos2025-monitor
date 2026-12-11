@@ -1,15 +1,14 @@
 「出售居者有其屋計劃單位 2025」, 最新銷售情況: 
-最後更新日期: 2026年12月11日 10時41分
+最後更新日期: 2026年12月11日 13時26分
 屋苑: 匯熙苑 A座
 地址: 錦義路1號
-剩餘單位數目: 1
+剩餘單位數目: 0
 以下為申請類別的尚餘配額/可選單位數目: 
-一人申請者: 2
-以下為未售單位: 
-2樓單位7.
+一人申請者: 0
 以下為已選單位: 
 2樓單位5, 
 2樓單位6, 
+2樓單位7, 
 2樓單位8, 
 2樓單位9, 
 2樓單位17, 
@@ -30,8 +29,8 @@
 2樓單位14, 
 2樓單位15, 
 2樓單位16, 
-
 2樓單位19, 
+
 2樓單位21, 
 2樓單位22, 
 2樓單位23, 
@@ -65,8 +64,8 @@
 3樓單位25, 
 3樓單位26, 
 3樓單位27, 
-
 3樓單位28, 
+
 3樓單位29, 
 4樓單位1, 
 4樓單位3, 
@@ -100,8 +99,8 @@
 5樓單位7, 
 5樓單位9, 
 5樓單位10, 
-
 5樓單位12, 
+
 5樓單位14, 
 5樓單位15, 
 5樓單位16, 
@@ -135,8 +134,8 @@
 6樓單位22, 
 6樓單位23, 
 6樓單位24, 
-
 6樓單位25, 
+
 6樓單位27, 
 6樓單位28, 
 6樓單位29, 
@@ -170,8 +169,8 @@
 8樓單位3, 
 8樓單位4, 
 8樓單位6, 
-
 8樓單位7, 
+
 8樓單位8, 
 8樓單位9, 
 8樓單位11, 
@@ -205,8 +204,8 @@
 9樓單位12, 
 9樓單位13, 
 9樓單位14, 
-
 9樓單位15, 
+
 9樓單位16, 
 9樓單位17, 
 9樓單位18, 
@@ -240,8 +239,8 @@
 10樓單位19, 
 10樓單位20, 
 10樓單位21, 
-
 10樓單位22, 
+
 10樓單位23, 
 10樓單位24, 
 10樓單位25, 
@@ -275,8 +274,8 @@
 11樓單位28, 
 11樓單位30, 
 12樓單位1, 
-
 12樓單位2, 
+
 12樓單位3, 
 12樓單位4, 
 12樓單位5, 
@@ -310,8 +309,8 @@
 13樓單位10, 
 13樓單位11, 
 13樓單位12, 
-
 13樓單位13, 
+
 13樓單位14, 
 13樓單位15, 
 13樓單位16, 
@@ -345,8 +344,8 @@
 14樓單位22, 
 14樓單位24, 
 14樓單位26, 
-
 14樓單位27, 
+
 14樓單位28, 
 14樓單位29, 
 14樓單位30, 
@@ -380,8 +379,8 @@
 16樓單位5, 
 16樓單位6, 
 16樓單位7, 
-
 16樓單位8, 
+
 16樓單位9, 
 16樓單位10, 
 16樓單位11, 
@@ -406,17 +405,16 @@
 16樓單位30.
 
 ‘Sale of Home Ownership Scheme Flats 2025’. The latest sales status is as follows: 
-Last Modified Date: December 11, 2026 at 10:41. 
+Last Modified Date: December 11, 2026 at 13:26. 
 Court: WUI HEI COURT BLOCK A. 
 Address: 1 Kam Yee Road. 
-Number of remaining flat(s): 1. 
+Number of remaining flat(s): 0. 
 The following are Quota / flat(s) available for application categories: 
-One-person Applicants: 2. 
-The following flats are available: 
-Flat 7 2nd Floor.
+One-person Applicants: 0. 
 The following flats were selected: 
 Flat 5 2nd Floor, 
 Flat 6 2nd Floor, 
+Flat 7 2nd Floor, 
 Flat 8 2nd Floor, 
 Flat 9 2nd Floor, 
 Flat 17 2nd Floor, 
@@ -437,8 +435,8 @@ Flat 13 2nd Floor,
 Flat 14 2nd Floor, 
 Flat 15 2nd Floor, 
 Flat 16 2nd Floor, 
-
 Flat 19 2nd Floor, 
+
 Flat 21 2nd Floor, 
 Flat 22 2nd Floor, 
 Flat 23 2nd Floor, 
@@ -472,8 +470,8 @@ Flat 24 3rd Floor,
 Flat 25 3rd Floor, 
 Flat 26 3rd Floor, 
 Flat 27 3rd Floor, 
-
 Flat 28 3rd Floor, 
+
 Flat 29 3rd Floor, 
 Flat 1 4th Floor, 
 Flat 3 4th Floor, 
@@ -507,8 +505,8 @@ Flat 6 5th Floor,
 Flat 7 5th Floor, 
 Flat 9 5th Floor, 
 Flat 10 5th Floor, 
-
 Flat 12 5th Floor, 
+
 Flat 14 5th Floor, 
 Flat 15 5th Floor, 
 Flat 16 5th Floor, 
@@ -542,8 +540,8 @@ Flat 20 6th Floor,
 Flat 22 6th Floor, 
 Flat 23 6th Floor, 
 Flat 24 6th Floor, 
-
 Flat 25 6th Floor, 
+
 Flat 27 6th Floor, 
 Flat 28 6th Floor, 
 Flat 29 6th Floor, 
@@ -577,8 +575,8 @@ Flat 2 8th Floor,
 Flat 3 8th Floor, 
 Flat 4 8th Floor, 
 Flat 6 8th Floor, 
-
 Flat 7 8th Floor, 
+
 Flat 8 8th Floor, 
 Flat 9 8th Floor, 
 Flat 11 8th Floor, 
@@ -612,8 +610,8 @@ Flat 11 9th Floor,
 Flat 12 9th Floor, 
 Flat 13 9th Floor, 
 Flat 14 9th Floor, 
-
 Flat 15 9th Floor, 
+
 Flat 16 9th Floor, 
 Flat 17 9th Floor, 
 Flat 18 9th Floor, 
@@ -647,8 +645,8 @@ Flat 18 10th Floor,
 Flat 19 10th Floor, 
 Flat 20 10th Floor, 
 Flat 21 10th Floor, 
-
 Flat 22 10th Floor, 
+
 Flat 23 10th Floor, 
 Flat 24 10th Floor, 
 Flat 25 10th Floor, 
@@ -682,8 +680,8 @@ Flat 27 11th Floor,
 Flat 28 11th Floor, 
 Flat 30 11th Floor, 
 Flat 1 12th Floor, 
-
 Flat 2 12th Floor, 
+
 Flat 3 12th Floor, 
 Flat 4 12th Floor, 
 Flat 5 12th Floor, 
@@ -717,8 +715,8 @@ Flat 9 13th Floor,
 Flat 10 13th Floor, 
 Flat 11 13th Floor, 
 Flat 12 13th Floor, 
-
 Flat 13 13th Floor, 
+
 Flat 14 13th Floor, 
 Flat 15 13th Floor, 
 Flat 16 13th Floor, 
@@ -752,8 +750,8 @@ Flat 21 14th Floor,
 Flat 22 14th Floor, 
 Flat 24 14th Floor, 
 Flat 26 14th Floor, 
-
 Flat 27 14th Floor, 
+
 Flat 28 14th Floor, 
 Flat 29 14th Floor, 
 Flat 30 14th Floor, 
@@ -787,8 +785,8 @@ Flat 4 16th Floor,
 Flat 5 16th Floor, 
 Flat 6 16th Floor, 
 Flat 7 16th Floor, 
-
 Flat 8 16th Floor, 
+
 Flat 9 16th Floor, 
 Flat 10 16th Floor, 
 Flat 11 16th Floor, 

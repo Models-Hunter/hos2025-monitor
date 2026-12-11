@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T12:13:00.192319+08:00",
+  "generated_at": "2026-12-11T13:55:13.157689+08:00",
   "validation_version": 1,
-  "source_manifest_sha256": "efd84bdb2ff004820249e2bc7b53bb31cecd888ef8087a18fceb5bb28ccac3a5",
+  "source_manifest_sha256": "d99aba8f29e3358893d72fb4e5c1d1bf2094eb3f2cfd2018579ba7227a18a5ec",
   "projects": [
     {
       "id": "KaiYeung",
@@ -11,7 +11,7 @@
       "blocks": [
         {
           "block": "A",
-          "updated": "2026年12月11日 10時41分",
+          "updated": "2026年12月11日 13時26分",
           "remaining": 0,
           "units": [],
           "available_count": 0,
@@ -1636,7 +1636,7 @@
         },
         {
           "block": "B",
-          "updated": "2026年12月11日 10時41分",
+          "updated": "2026年12月11日 13時26分",
           "remaining": 0,
           "units": [],
           "available_count": 0,
@@ -17985,21 +17985,16 @@
     {
       "id": "WuiHei",
       "name": "匯熙苑",
-      "remaining": 2,
+      "remaining": 0,
       "verified": true,
       "blocks": [
         {
           "block": "A",
-          "updated": "2026年12月11日 10時41分",
-          "remaining": 1,
-          "units": [
-            {
-              "floor": "2",
-              "unit": "07"
-            }
-          ],
-          "available_count": 1,
-          "selected_count": 10,
+          "updated": "2026年12月11日 13時26分",
+          "remaining": 0,
+          "units": [],
+          "available_count": 0,
+          "selected_count": 11,
           "sold_count": 374,
           "selected_units": [
             {
@@ -18009,6 +18004,10 @@
             {
               "floor": "2",
               "unit": "06"
+            },
+            {
+              "floor": "2",
+              "unit": "07"
             },
             {
               "floor": "2",
@@ -19548,16 +19547,11 @@
         },
         {
           "block": "B",
-          "updated": "2026年12月11日 10時41分",
-          "remaining": 1,
-          "units": [
-            {
-              "floor": "2",
-              "unit": "29"
-            }
-          ],
-          "available_count": 1,
-          "selected_count": 10,
+          "updated": "2026年12月11日 13時26分",
+          "remaining": 0,
+          "units": [],
+          "available_count": 0,
+          "selected_count": 11,
           "sold_count": 424,
           "selected_units": [
             {
@@ -19579,6 +19573,10 @@
             {
               "floor": "2",
               "unit": "18"
+            },
+            {
+              "floor": "2",
+              "unit": "29"
             },
             {
               "floor": "2",
@@ -28839,13 +28837,13 @@
     {
       "id": "YingFai",
       "name": "影輝苑",
-      "remaining": 288,
+      "remaining": 258,
       "verified": true,
       "blocks": [
         {
           "block": "A",
-          "updated": "2026年12月11日 10時41分",
-          "remaining": 125,
+          "updated": "2026年12月11日 13時26分",
+          "remaining": 117,
           "units": [
             {
               "floor": "2",
@@ -28913,10 +28911,6 @@
             },
             {
               "floor": "5",
-              "unit": "05"
-            },
-            {
-              "floor": "5",
               "unit": "06"
             },
             {
@@ -28942,14 +28936,6 @@
             {
               "floor": "6",
               "unit": "18"
-            },
-            {
-              "floor": "7",
-              "unit": "05"
-            },
-            {
-              "floor": "7",
-              "unit": "06"
             },
             {
               "floor": "7",
@@ -29220,10 +29206,6 @@
               "unit": "18"
             },
             {
-              "floor": "28",
-              "unit": "17"
-            },
-            {
               "floor": "29",
               "unit": "15"
             },
@@ -29273,23 +29255,11 @@
             },
             {
               "floor": "33",
-              "unit": "12"
-            },
-            {
-              "floor": "33",
-              "unit": "15"
-            },
-            {
-              "floor": "33",
               "unit": "17"
             },
             {
               "floor": "33",
               "unit": "18"
-            },
-            {
-              "floor": "34",
-              "unit": "15"
             },
             {
               "floor": "35",
@@ -29330,10 +29300,6 @@
             {
               "floor": "38",
               "unit": "18"
-            },
-            {
-              "floor": "39",
-              "unit": "12"
             },
             {
               "floor": "39",
@@ -29348,10 +29314,22 @@
               "unit": "18"
             }
           ],
-          "available_count": 125,
-          "selected_count": 8,
+          "available_count": 117,
+          "selected_count": 16,
           "sold_count": 588,
           "selected_units": [
+            {
+              "floor": "5",
+              "unit": "05"
+            },
+            {
+              "floor": "7",
+              "unit": "05"
+            },
+            {
+              "floor": "7",
+              "unit": "06"
+            },
             {
               "floor": "8",
               "unit": "05"
@@ -29377,12 +29355,32 @@
               "unit": "06"
             },
             {
+              "floor": "28",
+              "unit": "17"
+            },
+            {
+              "floor": "33",
+              "unit": "12"
+            },
+            {
+              "floor": "33",
+              "unit": "15"
+            },
+            {
               "floor": "34",
               "unit": "12"
             },
             {
+              "floor": "34",
+              "unit": "15"
+            },
+            {
               "floor": "36",
               "unit": "15"
+            },
+            {
+              "floor": "39",
+              "unit": "12"
             }
           ],
           "sold_units": [
@@ -31746,8 +31744,8 @@
         },
         {
           "block": "B",
-          "updated": "2026年12月11日 10時41分",
-          "remaining": 163,
+          "updated": "2026年12月11日 13時26分",
+          "remaining": 141,
           "units": [
             {
               "floor": "3",
@@ -31847,10 +31845,6 @@
             },
             {
               "floor": "7",
-              "unit": "05"
-            },
-            {
-              "floor": "7",
               "unit": "07"
             },
             {
@@ -31888,10 +31882,6 @@
             {
               "floor": "9",
               "unit": "02"
-            },
-            {
-              "floor": "9",
-              "unit": "05"
             },
             {
               "floor": "9",
@@ -31916,10 +31906,6 @@
             {
               "floor": "10",
               "unit": "02"
-            },
-            {
-              "floor": "10",
-              "unit": "05"
             },
             {
               "floor": "10",
@@ -32047,10 +32033,6 @@
             },
             {
               "floor": "16",
-              "unit": "08"
-            },
-            {
-              "floor": "16",
               "unit": "17"
             },
             {
@@ -32131,10 +32113,6 @@
             },
             {
               "floor": "20",
-              "unit": "19"
-            },
-            {
-              "floor": "20",
               "unit": "20"
             },
             {
@@ -32144,10 +32122,6 @@
             {
               "floor": "21",
               "unit": "07"
-            },
-            {
-              "floor": "21",
-              "unit": "08"
             },
             {
               "floor": "21",
@@ -32167,10 +32141,6 @@
             },
             {
               "floor": "22",
-              "unit": "08"
-            },
-            {
-              "floor": "22",
               "unit": "20"
             },
             {
@@ -32183,10 +32153,6 @@
             },
             {
               "floor": "23",
-              "unit": "08"
-            },
-            {
-              "floor": "23",
               "unit": "17"
             },
             {
@@ -32196,10 +32162,6 @@
             {
               "floor": "23",
               "unit": "20"
-            },
-            {
-              "floor": "24",
-              "unit": "08"
             },
             {
               "floor": "24",
@@ -32219,10 +32181,6 @@
             },
             {
               "floor": "25",
-              "unit": "19"
-            },
-            {
-              "floor": "25",
               "unit": "20"
             },
             {
@@ -32232,10 +32190,6 @@
             {
               "floor": "26",
               "unit": "17"
-            },
-            {
-              "floor": "26",
-              "unit": "19"
             },
             {
               "floor": "26",
@@ -32255,10 +32209,6 @@
             },
             {
               "floor": "27",
-              "unit": "19"
-            },
-            {
-              "floor": "27",
               "unit": "20"
             },
             {
@@ -32268,10 +32218,6 @@
             {
               "floor": "28",
               "unit": "17"
-            },
-            {
-              "floor": "28",
-              "unit": "19"
             },
             {
               "floor": "29",
@@ -32303,15 +32249,7 @@
             },
             {
               "floor": "31",
-              "unit": "07"
-            },
-            {
-              "floor": "31",
               "unit": "17"
-            },
-            {
-              "floor": "31",
-              "unit": "19"
             },
             {
               "floor": "31",
@@ -32320,10 +32258,6 @@
             {
               "floor": "32",
               "unit": "02"
-            },
-            {
-              "floor": "32",
-              "unit": "07"
             },
             {
               "floor": "32",
@@ -32336,10 +32270,6 @@
             {
               "floor": "33",
               "unit": "02"
-            },
-            {
-              "floor": "33",
-              "unit": "07"
             },
             {
               "floor": "33",
@@ -32362,14 +32292,6 @@
               "unit": "02"
             },
             {
-              "floor": "35",
-              "unit": "20"
-            },
-            {
-              "floor": "36",
-              "unit": "17"
-            },
-            {
               "floor": "36",
               "unit": "20"
             },
@@ -32378,32 +32300,20 @@
               "unit": "02"
             },
             {
-              "floor": "37",
-              "unit": "17"
-            },
-            {
               "floor": "38",
               "unit": "02"
             },
             {
               "floor": "38",
-              "unit": "07"
-            },
-            {
-              "floor": "38",
               "unit": "17"
-            },
-            {
-              "floor": "38",
-              "unit": "19"
             },
             {
               "floor": "38",
               "unit": "20"
             }
           ],
-          "available_count": 163,
-          "selected_count": 11,
+          "available_count": 141,
+          "selected_count": 33,
           "sold_count": 513,
           "selected_units": [
             {
@@ -32411,8 +32321,24 @@
               "unit": "12"
             },
             {
+              "floor": "7",
+              "unit": "05"
+            },
+            {
+              "floor": "9",
+              "unit": "05"
+            },
+            {
+              "floor": "10",
+              "unit": "05"
+            },
+            {
               "floor": "12",
               "unit": "05"
+            },
+            {
+              "floor": "16",
+              "unit": "08"
             },
             {
               "floor": "17",
@@ -32423,16 +32349,68 @@
               "unit": "08"
             },
             {
+              "floor": "20",
+              "unit": "19"
+            },
+            {
+              "floor": "21",
+              "unit": "08"
+            },
+            {
+              "floor": "22",
+              "unit": "08"
+            },
+            {
+              "floor": "23",
+              "unit": "08"
+            },
+            {
+              "floor": "24",
+              "unit": "08"
+            },
+            {
               "floor": "25",
               "unit": "08"
+            },
+            {
+              "floor": "25",
+              "unit": "19"
+            },
+            {
+              "floor": "26",
+              "unit": "19"
+            },
+            {
+              "floor": "27",
+              "unit": "19"
             },
             {
               "floor": "28",
               "unit": "07"
             },
             {
+              "floor": "28",
+              "unit": "19"
+            },
+            {
               "floor": "30",
               "unit": "19"
+            },
+            {
+              "floor": "31",
+              "unit": "07"
+            },
+            {
+              "floor": "31",
+              "unit": "19"
+            },
+            {
+              "floor": "32",
+              "unit": "07"
+            },
+            {
+              "floor": "33",
+              "unit": "07"
             },
             {
               "floor": "35",
@@ -32441,14 +32419,34 @@
             {
               "floor": "35",
               "unit": "19"
+            },
+            {
+              "floor": "35",
+              "unit": "20"
             },
             {
               "floor": "36",
               "unit": "07"
             },
             {
+              "floor": "36",
+              "unit": "17"
+            },
+            {
+              "floor": "37",
+              "unit": "17"
+            },
+            {
+              "floor": "38",
+              "unit": "07"
+            },
+            {
               "floor": "38",
               "unit": "08"
+            },
+            {
+              "floor": "38",
+              "unit": "19"
             }
           ],
           "sold_units": [
@@ -44610,13 +44608,13 @@
     {
       "id": "LongFung",
       "name": "朗風苑",
-      "remaining": 310,
+      "remaining": 253,
       "verified": true,
       "blocks": [
         {
           "block": "A",
-          "updated": "2026年12月11日 10時41分",
-          "remaining": 145,
+          "updated": "2026年12月11日 13時26分",
+          "remaining": 121,
           "units": [
             {
               "floor": "2",
@@ -44747,10 +44745,6 @@
               "unit": "08"
             },
             {
-              "floor": "6",
-              "unit": "11"
-            },
-            {
               "floor": "7",
               "unit": "01"
             },
@@ -44825,10 +44819,6 @@
             {
               "floor": "10",
               "unit": "09"
-            },
-            {
-              "floor": "11",
-              "unit": "01"
             },
             {
               "floor": "11",
@@ -44921,10 +44911,6 @@
             {
               "floor": "16",
               "unit": "01"
-            },
-            {
-              "floor": "16",
-              "unit": "08"
             },
             {
               "floor": "16",
@@ -44969,10 +44955,6 @@
             {
               "floor": "19",
               "unit": "01"
-            },
-            {
-              "floor": "19",
-              "unit": "02"
             },
             {
               "floor": "19",
@@ -44995,20 +44977,8 @@
               "unit": "02"
             },
             {
-              "floor": "21",
-              "unit": "06"
-            },
-            {
-              "floor": "22",
-              "unit": "01"
-            },
-            {
               "floor": "22",
               "unit": "06"
-            },
-            {
-              "floor": "22",
-              "unit": "07"
             },
             {
               "floor": "23",
@@ -45017,10 +44987,6 @@
             {
               "floor": "23",
               "unit": "06"
-            },
-            {
-              "floor": "23",
-              "unit": "07"
             },
             {
               "floor": "24",
@@ -45047,24 +45013,12 @@
               "unit": "02"
             },
             {
-              "floor": "25",
-              "unit": "06"
-            },
-            {
               "floor": "26",
               "unit": "01"
             },
             {
               "floor": "26",
-              "unit": "02"
-            },
-            {
-              "floor": "26",
               "unit": "06"
-            },
-            {
-              "floor": "26",
-              "unit": "07"
             },
             {
               "floor": "27",
@@ -45077,10 +45031,6 @@
             {
               "floor": "27",
               "unit": "06"
-            },
-            {
-              "floor": "27",
-              "unit": "07"
             },
             {
               "floor": "28",
@@ -45093,10 +45043,6 @@
             {
               "floor": "29",
               "unit": "02"
-            },
-            {
-              "floor": "29",
-              "unit": "06"
             },
             {
               "floor": "30",
@@ -45115,24 +45061,8 @@
               "unit": "02"
             },
             {
-              "floor": "32",
-              "unit": "06"
-            },
-            {
-              "floor": "32",
-              "unit": "09"
-            },
-            {
               "floor": "33",
               "unit": "01"
-            },
-            {
-              "floor": "33",
-              "unit": "02"
-            },
-            {
-              "floor": "33",
-              "unit": "06"
             },
             {
               "floor": "33",
@@ -45147,28 +45077,12 @@
               "unit": "02"
             },
             {
-              "floor": "34",
-              "unit": "06"
-            },
-            {
-              "floor": "35",
-              "unit": "01"
-            },
-            {
               "floor": "35",
               "unit": "02"
             },
             {
-              "floor": "35",
-              "unit": "06"
-            },
-            {
               "floor": "36",
               "unit": "02"
-            },
-            {
-              "floor": "36",
-              "unit": "06"
             },
             {
               "floor": "36",
@@ -45176,19 +45090,7 @@
             },
             {
               "floor": "37",
-              "unit": "02"
-            },
-            {
-              "floor": "37",
-              "unit": "06"
-            },
-            {
-              "floor": "37",
               "unit": "09"
-            },
-            {
-              "floor": "38",
-              "unit": "06"
             },
             {
               "floor": "39",
@@ -45199,21 +45101,53 @@
               "unit": "06"
             }
           ],
-          "available_count": 145,
-          "selected_count": 8,
+          "available_count": 121,
+          "selected_count": 32,
           "sold_count": 264,
           "selected_units": [
             {
               "floor": "6",
+              "unit": "11"
+            },
+            {
+              "floor": "6",
               "unit": "12"
+            },
+            {
+              "floor": "11",
+              "unit": "01"
             },
             {
               "floor": "16",
               "unit": "07"
             },
             {
+              "floor": "16",
+              "unit": "08"
+            },
+            {
+              "floor": "19",
+              "unit": "02"
+            },
+            {
               "floor": "19",
               "unit": "08"
+            },
+            {
+              "floor": "21",
+              "unit": "06"
+            },
+            {
+              "floor": "22",
+              "unit": "01"
+            },
+            {
+              "floor": "22",
+              "unit": "07"
+            },
+            {
+              "floor": "23",
+              "unit": "07"
             },
             {
               "floor": "24",
@@ -45221,6 +45155,22 @@
             },
             {
               "floor": "25",
+              "unit": "06"
+            },
+            {
+              "floor": "25",
+              "unit": "07"
+            },
+            {
+              "floor": "26",
+              "unit": "02"
+            },
+            {
+              "floor": "26",
+              "unit": "07"
+            },
+            {
+              "floor": "27",
               "unit": "07"
             },
             {
@@ -45229,11 +45179,59 @@
             },
             {
               "floor": "29",
+              "unit": "06"
+            },
+            {
+              "floor": "29",
               "unit": "07"
             },
             {
               "floor": "30",
               "unit": "07"
+            },
+            {
+              "floor": "32",
+              "unit": "06"
+            },
+            {
+              "floor": "32",
+              "unit": "09"
+            },
+            {
+              "floor": "33",
+              "unit": "02"
+            },
+            {
+              "floor": "33",
+              "unit": "06"
+            },
+            {
+              "floor": "34",
+              "unit": "06"
+            },
+            {
+              "floor": "35",
+              "unit": "01"
+            },
+            {
+              "floor": "35",
+              "unit": "06"
+            },
+            {
+              "floor": "36",
+              "unit": "06"
+            },
+            {
+              "floor": "37",
+              "unit": "02"
+            },
+            {
+              "floor": "37",
+              "unit": "06"
+            },
+            {
+              "floor": "38",
+              "unit": "06"
             }
           ],
           "sold_units": [
@@ -46301,8 +46299,8 @@
         },
         {
           "block": "B",
-          "updated": "2026年12月11日 10時41分",
-          "remaining": 81,
+          "updated": "2026年12月11日 13時26分",
+          "remaining": 66,
           "units": [
             {
               "floor": "3",
@@ -46311,10 +46309,6 @@
             {
               "floor": "3",
               "unit": "02"
-            },
-            {
-              "floor": "3",
-              "unit": "03"
             },
             {
               "floor": "3",
@@ -46402,10 +46396,6 @@
             },
             {
               "floor": "8",
-              "unit": "02"
-            },
-            {
-              "floor": "8",
               "unit": "10"
             },
             {
@@ -46446,10 +46436,6 @@
             },
             {
               "floor": "11",
-              "unit": "02"
-            },
-            {
-              "floor": "11",
               "unit": "16"
             },
             {
@@ -46465,10 +46451,6 @@
               "unit": "01"
             },
             {
-              "floor": "13",
-              "unit": "10"
-            },
-            {
               "floor": "14",
               "unit": "01"
             },
@@ -46479,10 +46461,6 @@
             {
               "floor": "14",
               "unit": "16"
-            },
-            {
-              "floor": "15",
-              "unit": "10"
             },
             {
               "floor": "15",
@@ -46526,10 +46504,6 @@
             },
             {
               "floor": "22",
-              "unit": "01"
-            },
-            {
-              "floor": "22",
               "unit": "16"
             },
             {
@@ -46545,18 +46519,10 @@
               "unit": "01"
             },
             {
-              "floor": "26",
-              "unit": "01"
-            },
-            {
               "floor": "27",
               "unit": "16"
             },
             {
-              "floor": "28",
-              "unit": "16"
-            },
-            {
               "floor": "29",
               "unit": "01"
             },
@@ -46579,14 +46545,6 @@
             {
               "floor": "31",
               "unit": "16"
-            },
-            {
-              "floor": "32",
-              "unit": "01"
-            },
-            {
-              "floor": "34",
-              "unit": "01"
             },
             {
               "floor": "34",
@@ -46595,26 +46553,6 @@
             {
               "floor": "35",
               "unit": "16"
-            },
-            {
-              "floor": "36",
-              "unit": "16"
-            },
-            {
-              "floor": "37",
-              "unit": "01"
-            },
-            {
-              "floor": "37",
-              "unit": "16"
-            },
-            {
-              "floor": "39",
-              "unit": "16"
-            },
-            {
-              "floor": "40",
-              "unit": "01"
             },
             {
               "floor": "40",
@@ -46629,24 +46567,84 @@
               "unit": "16"
             }
           ],
-          "available_count": 81,
-          "selected_count": 4,
+          "available_count": 66,
+          "selected_count": 19,
           "sold_count": 418,
           "selected_units": [
             {
+              "floor": "3",
+              "unit": "03"
+            },
+            {
+              "floor": "8",
+              "unit": "02"
+            },
+            {
+              "floor": "11",
+              "unit": "02"
+            },
+            {
+              "floor": "13",
+              "unit": "10"
+            },
+            {
               "floor": "14",
               "unit": "11"
+            },
+            {
+              "floor": "15",
+              "unit": "10"
             },
             {
               "floor": "17",
               "unit": "10"
             },
             {
+              "floor": "22",
+              "unit": "01"
+            },
+            {
+              "floor": "26",
+              "unit": "01"
+            },
+            {
+              "floor": "28",
+              "unit": "16"
+            },
+            {
+              "floor": "32",
+              "unit": "01"
+            },
+            {
               "floor": "33",
               "unit": "01"
             },
             {
+              "floor": "34",
+              "unit": "01"
+            },
+            {
+              "floor": "36",
+              "unit": "16"
+            },
+            {
+              "floor": "37",
+              "unit": "01"
+            },
+            {
+              "floor": "37",
+              "unit": "16"
+            },
+            {
               "floor": "38",
+              "unit": "01"
+            },
+            {
+              "floor": "39",
+              "unit": "16"
+            },
+            {
+              "floor": "40",
               "unit": "01"
             }
           ],
@@ -48331,8 +48329,8 @@
         },
         {
           "block": "C",
-          "updated": "2026年12月11日 10時41分",
-          "remaining": 19,
+          "updated": "2026年12月11日 13時26分",
+          "remaining": 9,
           "units": [
             {
               "floor": "3",
@@ -48340,10 +48338,6 @@
             },
             {
               "floor": "3",
-              "unit": "03"
-            },
-            {
-              "floor": "3",
               "unit": "06"
             },
             {
@@ -48353,10 +48347,6 @@
             {
               "floor": "4",
               "unit": "02"
-            },
-            {
-              "floor": "4",
-              "unit": "03"
             },
             {
               "floor": "4",
@@ -48376,11 +48366,24 @@
             },
             {
               "floor": "6",
-              "unit": "02"
+              "unit": "11"
+            }
+          ],
+          "available_count": 9,
+          "selected_count": 12,
+          "sold_count": 322,
+          "selected_units": [
+            {
+              "floor": "3",
+              "unit": "03"
+            },
+            {
+              "floor": "4",
+              "unit": "03"
             },
             {
               "floor": "6",
-              "unit": "11"
+              "unit": "02"
             },
             {
               "floor": "7",
@@ -48403,24 +48406,19 @@
               "unit": "11"
             },
             {
-              "floor": "14",
-              "unit": "02"
-            },
-            {
-              "floor": "40",
-              "unit": "11"
-            }
-          ],
-          "available_count": 19,
-          "selected_count": 2,
-          "sold_count": 322,
-          "selected_units": [
-            {
               "floor": "12",
               "unit": "11"
             },
             {
               "floor": "14",
+              "unit": "02"
+            },
+            {
+              "floor": "14",
+              "unit": "11"
+            },
+            {
+              "floor": "40",
               "unit": "11"
             }
           ],
@@ -49721,8 +49719,8 @@
         },
         {
           "block": "D",
-          "updated": "2026年12月11日 10時41分",
-          "remaining": 65,
+          "updated": "2026年12月11日 13時26分",
+          "remaining": 57,
           "units": [
             {
               "floor": "3",
@@ -49765,16 +49763,8 @@
               "unit": "01"
             },
             {
-              "floor": "5",
-              "unit": "04"
-            },
-            {
               "floor": "6",
               "unit": "01"
-            },
-            {
-              "floor": "6",
-              "unit": "04"
             },
             {
               "floor": "6",
@@ -49783,10 +49773,6 @@
             {
               "floor": "7",
               "unit": "01"
-            },
-            {
-              "floor": "7",
-              "unit": "04"
             },
             {
               "floor": "7",
@@ -49803,10 +49789,6 @@
             {
               "floor": "9",
               "unit": "01"
-            },
-            {
-              "floor": "9",
-              "unit": "14"
             },
             {
               "floor": "10",
@@ -49933,16 +49915,8 @@
               "unit": "01"
             },
             {
-              "floor": "29",
-              "unit": "14"
-            },
-            {
               "floor": "30",
               "unit": "01"
-            },
-            {
-              "floor": "30",
-              "unit": "14"
             },
             {
               "floor": "31",
@@ -49957,20 +49931,12 @@
               "unit": "01"
             },
             {
-              "floor": "33",
-              "unit": "14"
-            },
-            {
               "floor": "34",
               "unit": "01"
             },
             {
               "floor": "35",
               "unit": "01"
-            },
-            {
-              "floor": "35",
-              "unit": "14"
             },
             {
               "floor": "37",
@@ -49985,13 +49951,29 @@
               "unit": "14"
             }
           ],
-          "available_count": 65,
-          "selected_count": 5,
+          "available_count": 57,
+          "selected_count": 13,
           "sold_count": 397,
           "selected_units": [
             {
+              "floor": "5",
+              "unit": "04"
+            },
+            {
+              "floor": "6",
+              "unit": "04"
+            },
+            {
+              "floor": "7",
+              "unit": "04"
+            },
+            {
               "floor": "8",
               "unit": "04"
+            },
+            {
+              "floor": "9",
+              "unit": "14"
             },
             {
               "floor": "26",
@@ -49999,6 +49981,22 @@
             },
             {
               "floor": "28",
+              "unit": "14"
+            },
+            {
+              "floor": "29",
+              "unit": "14"
+            },
+            {
+              "floor": "30",
+              "unit": "14"
+            },
+            {
+              "floor": "33",
+              "unit": "14"
+            },
+            {
+              "floor": "35",
               "unit": "14"
             },
             {
@@ -64333,13 +64331,13 @@
     {
       "id": "YuFung",
       "name": "裕豐苑",
-      "remaining": 457,
+      "remaining": 389,
       "verified": true,
       "blocks": [
         {
           "block": "A",
-          "updated": "2026年12月11日 10時41分",
-          "remaining": 13,
+          "updated": "2026年12月11日 13時26分",
+          "remaining": 5,
           "units": [
             {
               "floor": "2",
@@ -64360,7 +64358,12 @@
             {
               "floor": "4",
               "unit": "01"
-            },
+            }
+          ],
+          "available_count": 5,
+          "selected_count": 9,
+          "sold_count": 141,
+          "selected_units": [
             {
               "floor": "4",
               "unit": "02"
@@ -64368,6 +64371,10 @@
             {
               "floor": "5",
               "unit": "01"
+            },
+            {
+              "floor": "5",
+              "unit": "02"
             },
             {
               "floor": "6",
@@ -64392,15 +64399,6 @@
             {
               "floor": "12",
               "unit": "01"
-            }
-          ],
-          "available_count": 13,
-          "selected_count": 1,
-          "sold_count": 141,
-          "selected_units": [
-            {
-              "floor": "5",
-              "unit": "02"
             }
           ],
           "sold_units": [
@@ -64976,8 +64974,8 @@
         },
         {
           "block": "B",
-          "updated": "2026年12月11日 10時41分",
-          "remaining": 84,
+          "updated": "2026年12月11日 13時26分",
+          "remaining": 63,
           "units": [
             {
               "floor": "2",
@@ -65044,14 +65042,6 @@
               "unit": "14"
             },
             {
-              "floor": "3",
-              "unit": "16"
-            },
-            {
-              "floor": "3",
-              "unit": "17"
-            },
-            {
               "floor": "4",
               "unit": "01"
             },
@@ -65061,63 +65051,19 @@
             },
             {
               "floor": "4",
-              "unit": "03"
-            },
-            {
-              "floor": "4",
-              "unit": "08"
-            },
-            {
-              "floor": "4",
               "unit": "09"
-            },
-            {
-              "floor": "4",
-              "unit": "10"
-            },
-            {
-              "floor": "4",
-              "unit": "13"
             },
             {
               "floor": "4",
               "unit": "14"
             },
             {
-              "floor": "4",
-              "unit": "15"
-            },
-            {
-              "floor": "4",
-              "unit": "17"
-            },
-            {
-              "floor": "5",
-              "unit": "01"
-            },
-            {
               "floor": "5",
               "unit": "02"
             },
             {
               "floor": "5",
-              "unit": "03"
-            },
-            {
-              "floor": "5",
               "unit": "09"
-            },
-            {
-              "floor": "5",
-              "unit": "10"
-            },
-            {
-              "floor": "5",
-              "unit": "14"
-            },
-            {
-              "floor": "6",
-              "unit": "01"
             },
             {
               "floor": "6",
@@ -65126,10 +65072,6 @@
             {
               "floor": "6",
               "unit": "09"
-            },
-            {
-              "floor": "7",
-              "unit": "01"
             },
             {
               "floor": "7",
@@ -65141,23 +65083,11 @@
             },
             {
               "floor": "8",
-              "unit": "01"
-            },
-            {
-              "floor": "8",
               "unit": "02"
             },
             {
               "floor": "9",
-              "unit": "01"
-            },
-            {
-              "floor": "9",
               "unit": "02"
-            },
-            {
-              "floor": "10",
-              "unit": "01"
             },
             {
               "floor": "10",
@@ -65165,15 +65095,7 @@
             },
             {
               "floor": "11",
-              "unit": "01"
-            },
-            {
-              "floor": "11",
               "unit": "02"
-            },
-            {
-              "floor": "12",
-              "unit": "01"
             },
             {
               "floor": "12",
@@ -65182,10 +65104,6 @@
             {
               "floor": "12",
               "unit": "09"
-            },
-            {
-              "floor": "13",
-              "unit": "01"
             },
             {
               "floor": "13",
@@ -65300,10 +65218,6 @@
               "unit": "02"
             },
             {
-              "floor": "35",
-              "unit": "09"
-            },
-            {
               "floor": "36",
               "unit": "02"
             },
@@ -65316,13 +65230,65 @@
               "unit": "09"
             }
           ],
-          "available_count": 84,
-          "selected_count": 16,
+          "available_count": 63,
+          "selected_count": 37,
           "sold_count": 484,
           "selected_units": [
             {
+              "floor": "3",
+              "unit": "16"
+            },
+            {
+              "floor": "3",
+              "unit": "17"
+            },
+            {
+              "floor": "4",
+              "unit": "03"
+            },
+            {
+              "floor": "4",
+              "unit": "08"
+            },
+            {
+              "floor": "4",
+              "unit": "10"
+            },
+            {
+              "floor": "4",
+              "unit": "13"
+            },
+            {
+              "floor": "4",
+              "unit": "15"
+            },
+            {
+              "floor": "4",
+              "unit": "17"
+            },
+            {
+              "floor": "5",
+              "unit": "01"
+            },
+            {
+              "floor": "5",
+              "unit": "03"
+            },
+            {
+              "floor": "5",
+              "unit": "10"
+            },
+            {
+              "floor": "5",
+              "unit": "14"
+            },
+            {
               "floor": "5",
               "unit": "17"
+            },
+            {
+              "floor": "6",
+              "unit": "01"
             },
             {
               "floor": "6",
@@ -65338,6 +65304,10 @@
             },
             {
               "floor": "7",
+              "unit": "01"
+            },
+            {
+              "floor": "7",
               "unit": "10"
             },
             {
@@ -65345,8 +65315,32 @@
               "unit": "17"
             },
             {
+              "floor": "8",
+              "unit": "01"
+            },
+            {
+              "floor": "9",
+              "unit": "01"
+            },
+            {
+              "floor": "10",
+              "unit": "01"
+            },
+            {
               "floor": "10",
               "unit": "03"
+            },
+            {
+              "floor": "11",
+              "unit": "01"
+            },
+            {
+              "floor": "12",
+              "unit": "01"
+            },
+            {
+              "floor": "13",
+              "unit": "01"
             },
             {
               "floor": "14",
@@ -65379,6 +65373,10 @@
             {
               "floor": "28",
               "unit": "02"
+            },
+            {
+              "floor": "35",
+              "unit": "09"
             },
             {
               "floor": "37",
@@ -67330,8 +67328,8 @@
         },
         {
           "block": "C",
-          "updated": "2026年12月11日 10時41分",
-          "remaining": 143,
+          "updated": "2026年12月11日 13時26分",
+          "remaining": 112,
           "units": [
             {
               "floor": "2",
@@ -67439,10 +67437,6 @@
             },
             {
               "floor": "3",
-              "unit": "15"
-            },
-            {
-              "floor": "3",
               "unit": "16"
             },
             {
@@ -67451,19 +67445,7 @@
             },
             {
               "floor": "4",
-              "unit": "01"
-            },
-            {
-              "floor": "4",
               "unit": "02"
-            },
-            {
-              "floor": "4",
-              "unit": "03"
-            },
-            {
-              "floor": "4",
-              "unit": "04"
             },
             {
               "floor": "4",
@@ -67471,15 +67453,7 @@
             },
             {
               "floor": "4",
-              "unit": "08"
-            },
-            {
-              "floor": "4",
               "unit": "09"
-            },
-            {
-              "floor": "4",
-              "unit": "10"
             },
             {
               "floor": "4",
@@ -67490,104 +67464,32 @@
               "unit": "12"
             },
             {
-              "floor": "4",
-              "unit": "14"
-            },
-            {
-              "floor": "4",
-              "unit": "16"
-            },
-            {
-              "floor": "4",
-              "unit": "17"
-            },
-            {
-              "floor": "5",
-              "unit": "01"
-            },
-            {
               "floor": "5",
               "unit": "02"
-            },
-            {
-              "floor": "5",
-              "unit": "03"
-            },
-            {
-              "floor": "5",
-              "unit": "09"
             },
             {
               "floor": "5",
               "unit": "11"
             },
             {
-              "floor": "5",
-              "unit": "13"
-            },
-            {
-              "floor": "5",
-              "unit": "16"
-            },
-            {
-              "floor": "6",
-              "unit": "01"
-            },
-            {
               "floor": "6",
               "unit": "02"
-            },
-            {
-              "floor": "6",
-              "unit": "10"
             },
             {
               "floor": "6",
               "unit": "11"
             },
             {
-              "floor": "6",
-              "unit": "13"
-            },
-            {
-              "floor": "7",
-              "unit": "01"
-            },
-            {
               "floor": "7",
               "unit": "02"
             },
             {
-              "floor": "7",
-              "unit": "04"
-            },
-            {
-              "floor": "7",
-              "unit": "10"
-            },
-            {
-              "floor": "7",
-              "unit": "12"
-            },
-            {
-              "floor": "8",
-              "unit": "01"
-            },
-            {
               "floor": "8",
               "unit": "02"
-            },
-            {
-              "floor": "8",
-              "unit": "04"
             },
             {
               "floor": "8",
               "unit": "11"
-            },
-            {
-              "floor": "9",
-              "unit": "01"
             },
             {
               "floor": "9",
@@ -67596,10 +67498,6 @@
             {
               "floor": "9",
               "unit": "11"
-            },
-            {
-              "floor": "10",
-              "unit": "01"
             },
             {
               "floor": "10",
@@ -67620,10 +67518,6 @@
             {
               "floor": "11",
               "unit": "11"
-            },
-            {
-              "floor": "12",
-              "unit": "01"
             },
             {
               "floor": "12",
@@ -67672,10 +67566,6 @@
             {
               "floor": "17",
               "unit": "02"
-            },
-            {
-              "floor": "17",
-              "unit": "06"
             },
             {
               "floor": "17",
@@ -67839,10 +67729,6 @@
             },
             {
               "floor": "33",
-              "unit": "02"
-            },
-            {
-              "floor": "33",
               "unit": "06"
             },
             {
@@ -67864,10 +67750,6 @@
             {
               "floor": "35",
               "unit": "02"
-            },
-            {
-              "floor": "35",
-              "unit": "06"
             },
             {
               "floor": "35",
@@ -67883,15 +67765,7 @@
             },
             {
               "floor": "37",
-              "unit": "06"
-            },
-            {
-              "floor": "37",
               "unit": "11"
-            },
-            {
-              "floor": "38",
-              "unit": "02"
             },
             {
               "floor": "39",
@@ -67906,25 +67780,121 @@
               "unit": "11"
             }
           ],
-          "available_count": 143,
-          "selected_count": 18,
+          "available_count": 112,
+          "selected_count": 49,
           "sold_count": 479,
           "selected_units": [
             {
+              "floor": "3",
+              "unit": "15"
+            },
+            {
+              "floor": "4",
+              "unit": "01"
+            },
+            {
+              "floor": "4",
+              "unit": "03"
+            },
+            {
+              "floor": "4",
+              "unit": "04"
+            },
+            {
+              "floor": "4",
+              "unit": "08"
+            },
+            {
+              "floor": "4",
+              "unit": "10"
+            },
+            {
+              "floor": "4",
+              "unit": "14"
+            },
+            {
+              "floor": "4",
+              "unit": "16"
+            },
+            {
+              "floor": "4",
+              "unit": "17"
+            },
+            {
+              "floor": "5",
+              "unit": "01"
+            },
+            {
+              "floor": "5",
+              "unit": "03"
+            },
+            {
+              "floor": "5",
+              "unit": "09"
+            },
+            {
+              "floor": "5",
+              "unit": "13"
+            },
+            {
+              "floor": "5",
+              "unit": "16"
+            },
+            {
+              "floor": "6",
+              "unit": "01"
+            },
+            {
+              "floor": "6",
+              "unit": "10"
+            },
+            {
               "floor": "6",
               "unit": "12"
+            },
+            {
+              "floor": "6",
+              "unit": "13"
+            },
+            {
+              "floor": "7",
+              "unit": "01"
             },
             {
               "floor": "7",
               "unit": "03"
             },
             {
+              "floor": "7",
+              "unit": "04"
+            },
+            {
+              "floor": "7",
+              "unit": "10"
+            },
+            {
+              "floor": "7",
+              "unit": "12"
+            },
+            {
+              "floor": "8",
+              "unit": "01"
+            },
+            {
+              "floor": "8",
+              "unit": "04"
+            },
+            {
               "floor": "8",
               "unit": "10"
             },
             {
               "floor": "8",
               "unit": "12"
+            },
+            {
+              "floor": "9",
+              "unit": "01"
             },
             {
               "floor": "9",
@@ -67937,6 +67907,10 @@
             {
               "floor": "9",
               "unit": "12"
+            },
+            {
+              "floor": "10",
+              "unit": "01"
             },
             {
               "floor": "10",
@@ -67949,6 +67923,10 @@
             {
               "floor": "11",
               "unit": "12"
+            },
+            {
+              "floor": "12",
+              "unit": "01"
             },
             {
               "floor": "13",
@@ -67975,12 +67953,32 @@
               "unit": "12"
             },
             {
+              "floor": "17",
+              "unit": "06"
+            },
+            {
               "floor": "19",
               "unit": "12"
             },
             {
+              "floor": "33",
+              "unit": "02"
+            },
+            {
+              "floor": "35",
+              "unit": "06"
+            },
+            {
               "floor": "36",
               "unit": "06"
+            },
+            {
+              "floor": "37",
+              "unit": "06"
+            },
+            {
+              "floor": "38",
+              "unit": "02"
             }
           ],
           "sold_units": [
@@ -69908,8 +69906,8 @@
         },
         {
           "block": "D",
-          "updated": "2026年12月11日 10時41分",
-          "remaining": 217,
+          "updated": "2026年12月11日 13時26分",
+          "remaining": 209,
           "units": [
             {
               "floor": "2",
@@ -69973,10 +69971,6 @@
             },
             {
               "floor": "3",
-              "unit": "09"
-            },
-            {
-              "floor": "3",
               "unit": "10"
             },
             {
@@ -70021,10 +70015,6 @@
             },
             {
               "floor": "4",
-              "unit": "05"
-            },
-            {
-              "floor": "4",
               "unit": "11"
             },
             {
@@ -70049,14 +70039,6 @@
             },
             {
               "floor": "5",
-              "unit": "03"
-            },
-            {
-              "floor": "5",
-              "unit": "10"
-            },
-            {
-              "floor": "5",
               "unit": "11"
             },
             {
@@ -70086,10 +70068,6 @@
             {
               "floor": "6",
               "unit": "02"
-            },
-            {
-              "floor": "6",
-              "unit": "10"
             },
             {
               "floor": "6",
@@ -70154,10 +70132,6 @@
             {
               "floor": "8",
               "unit": "02"
-            },
-            {
-              "floor": "8",
-              "unit": "11"
             },
             {
               "floor": "8",
@@ -70218,10 +70192,6 @@
             {
               "floor": "10",
               "unit": "02"
-            },
-            {
-              "floor": "10",
-              "unit": "11"
             },
             {
               "floor": "10",
@@ -70486,10 +70456,6 @@
             {
               "floor": "19",
               "unit": "12"
-            },
-            {
-              "floor": "19",
-              "unit": "13"
             },
             {
               "floor": "19",
@@ -70780,17 +70746,41 @@
               "unit": "19"
             }
           ],
-          "available_count": 217,
-          "selected_count": 4,
+          "available_count": 209,
+          "selected_count": 12,
           "sold_count": 278,
           "selected_units": [
+            {
+              "floor": "3",
+              "unit": "09"
+            },
+            {
+              "floor": "4",
+              "unit": "05"
+            },
+            {
+              "floor": "5",
+              "unit": "03"
+            },
+            {
+              "floor": "5",
+              "unit": "10"
+            },
             {
               "floor": "6",
               "unit": "03"
             },
             {
+              "floor": "6",
+              "unit": "10"
+            },
+            {
               "floor": "7",
               "unit": "03"
+            },
+            {
+              "floor": "8",
+              "unit": "11"
             },
             {
               "floor": "9",
@@ -70799,6 +70789,14 @@
             {
               "floor": "10",
               "unit": "03"
+            },
+            {
+              "floor": "10",
+              "unit": "11"
+            },
+            {
+              "floor": "19",
+              "unit": "13"
             }
           ],
           "sold_units": [
