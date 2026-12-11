@@ -1,21 +1,16 @@
+
 name: Update official time display
-
-"on":
+on:
   push:
-    branches:
-      - main
-    paths:
-      - .github/workflows/update-official-times.yml
-  workflow_dispatch: {}
-
+    branches: [main]
+    paths: ['.github/workflows/update-official-times.yml']
+  workflow_dispatch:
 permissions:
   contents: write
   actions: write
-
 concurrency:
   group: hos2025-monitor
   cancel-in-progress: false
-
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -23,99 +18,77 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - name: Patch website display
-        shell: bash
+      - name: Patch website
         run: |
-          python3 - <<'PYTHON'
+          python3 - <<'PY'
           from pathlib import Path
-          import re
-          import subprocess
-          import tempfile
-
+          import re, subprocess, tempfile
           p = Path('site/index.html')
-          html = p.read_text(encoding='utf-8')
-          marker = 'HOS_DATE_COLORS_2410_FIXED'
-          if marker in html:
-              print('Already updated')
+          s = p.read_text(encoding='utf-8')
+          marker = 'HOS_TIME_DISPLAY_V2410'
+          if marker in s:
               raise SystemExit(0)
-          if not re.search(r'id=["\']officialTimes["\']', html) or not re.search(r'</body\s*>', html, re.I):
-              raise SystemExit('Unexpected HTML structure; no changes made')
-          for n in ('249', '2410'):
-              pattern = r'<!--\s*HOS_OFFICIAL_TIME_DISPLAY_' + n + r'\s*-->\s*<script\b[^>]*>.*?</script\s*>\s*(?:<!--\s*END_HOS_OFFICIAL_TIME_DISPLAY_' + n + r'\s*-->)?'
-              html = re.sub(pattern, '', html, flags=re.S|re.I)
-          script = r'''<!-- HOS_DATE_COLORS_2410_FIXED -->
-          <script>
+          if 'id="officialTimes"' not in s or '</body>' not in s or 'V2.4.8' not in s:
+              raise SystemExit('Unexpected HTML version; no changes made')
+          js = r'''
           (() => {
             const host = document.getElementById('officialTimes');
-            if (!host) return;
             const note = document.createElement('p');
             note.className = 'note muted';
-            note.textContent = 'èªåæ´æ°èªªæï¼æäº¤ç´éåé·å®ææ³ PDF ç¨ç«æª¢æ¥ï¼ä»»ä½ä¸é¡ææ°çæ¬ï¼ç³»çµ±åæéæ°è§£æåæ ¸å°ï¼æåå¾åæ­¥ç¶²ç«æ¸æï¼åæ¬å©é¤å®ä½è³æãå©ä»½æä»¶æ¥æä¸åå±¬æ­£å¸¸ææ³ï¼æ¯é æå¿ãå©é¤å®ä½åç±ååä»¥é·æ§è¡¨çºæºï¼åªææäº¤ç´éæ´æ°æå©é¤ä¼æ¸æªå¿æ¹è®ãæ¯åå±èä»¥ç¶ è²æ¨ç¤ºæ¥æè¼æ°çæä»¶ï¼ç°è²çºè¼æ©ï¼é»è²çºæ¥æä¸æï¼å©èç¸ååçºç¶ è²ãç¶ è²ä¸ä»£è¡¨å·²å³ææ ¸å¯¦å®ç¶²ææ°çæ¬ï¼æç¨å¯è½å»¶é²ã';
+            note.textContent = '自動更新說明：成交紀錄及銷售情況 PDF 獨立檢查，任何一類有新版本，均會重新解析及核對，成功後同步網站數據，包括剩餘單位資料。兩份文件日期不同屬正常情況，毋須擔心。剩餘伙數及熱力圖以銷控表為準，只有成交紀錄更新時，剩餘伙數未必改變。綠色為同一屋苑較新的文件日期，灰色為較早日期，黃色為日期不明。綠色不代表已即時核實官網最新版本。';
             host.before(note);
-            function stamp(y, mo, d, h, mi, sec, period) {
-              h = Number(h);
-              if (period) h = h % 12 + (/ä¸å|PM/i.test(period) ? 12 : 0);
-              const v = Date.UTC(+y, +mo-1, +d, h, +mi, +sec || 0);
-              const dt = new Date(v);
-              return dt.getUTCFullYear() === +y && dt.getUTCMonth() === +mo-1 && dt.getUTCDate() === +d && h < 24 && +mi < 60 ? v : NaN;
-            }
-            function times(s) {
+            function dates(s) {
               const a = [];
-              for (const m of s.matchAll(/(\d{4})[å¹´/-](\d{1,2})[æ/-](\d{1,2})æ¥?\s*(ä¸å|ä¸å|AM|PM)?\s*(\d{1,2})[:æ](\d{1,2})(?::(\d{2}))?/gi)) a.push(stamp(m[1],m[2],m[3],m[5],m[6],m[7],m[4]));
-              for (const m of s.matchAll(/(\d{1,2})\/(\d{1,2})\/(\d{4})\s*(ä¸å|ä¸å|AM|PM)?\s*(\d{1,2}):(\d{2})(?::(\d{2}))?\s*(AM|PM)?/gi)) a.push(stamp(m[3],m[2],m[1],m[5],m[6],m[7],m[4]||m[8]));
-              return a.filter(Number.isFinite);
+              function add(y,m,d,h,n,p) {
+                h = Number(h);
+                if (p) h = h % 12 + (/下午|PM/i.test(p) ? 12 : 0);
+                a.push(Date.UTC(+y,+m-1,+d,h,+n));
+              }
+              for (const x of s.matchAll(/(\d{4})[年/-](\d{1,2})[月/-](\d{1,2})日?\s*(上午|下午|AM|PM)?\s*(\d{1,2})[:時](\d{2})/gi)) add(x[1],x[2],x[3],x[5],x[6],x[4]);
+              for (const x of s.matchAll(/(\d{1,2})\/(\d{1,2})\/(\d{4})\s*(上午|下午|AM|PM)?\s*(\d{1,2}):(\d{2})(?::\d{2})?\s*(AM|PM)?/gi)) add(x[3],x[2],x[1],x[5],x[6],x[4]||x[7]);
+              return a;
             }
             function paint() {
               const groups = new Map();
               for (const el of host.querySelectorAll('div,p,span')) {
                 const s = el.textContent.trim();
-                if (el.children.length || !/^(é·å®ææ³|æäº¤ç´é)/.test(s)) continue;
-                const parent = el.closest('.official-group') || el.parentElement;
-                const a = times(s);
-                const valid = a.length && !/æªç¥|æªè½ç¢ºèª|æªæå®æ¹æ¥æ|å¾æ ¸å¯¦|æªæä¾/.test(s);
-                if (!groups.has(parent)) groups.set(parent, []);
-                groups.get(parent).push({el, sale:s.startsWith('é·å®ææ³'), t:valid ? Math.max(...a) : NaN});
+                if (el.children.length || !/^(銷售情況|成交紀錄)/.test(s)) continue;
+                const g = el.closest('.official-group') || el.parentElement;
+                const a = dates(s);
+                const t = a.length && !/未知|未能確認|待核實|未有官方日期|未提供/.test(s) ? Math.max(...a) : NaN;
+                if (!groups.has(g)) groups.set(g, []);
+                groups.get(g).push({el,t,sale:s.startsWith('銷售情況')});
               }
               for (const a of groups.values()) {
-                const compare = a.some(x=>x.sale) && a.some(x=>!x.sale) && a.every(x=>Number.isFinite(x.t));
+                const ok = a.some(x=>x.sale) && a.some(x=>!x.sale) && a.every(x=>Number.isFinite(x.t));
                 const latest = Math.max(...a.map(x=>x.t));
                 for (const x of a) {
-                  const color = !Number.isFinite(x.t) ? '#fbbf24' : !compare ? '#e2e8f0' : x.t===latest ? '#4ade80' : '#94a3b8';
-                  x.el.style.setProperty('color',color,'important');
-                  x.el.style.fontWeight = compare && x.t===latest ? '600' : '400';
+                  x.el.style.setProperty('color', !Number.isFinite(x.t) ? '#fbbf24' : !ok ? '#e2e8f0' : x.t===latest ? '#4ade80' : '#94a3b8', 'important');
                 }
               }
             }
             paint();
             new MutationObserver(paint).observe(host,{childList:true,subtree:true,characterData:true});
           })();
-          </script>
           '''
-          html, count = re.subn(r'(<(?:title|h1)\b[^>]*>[^<]*?)V2\.4\.(?:8|9|10)\b', r'\g<1>V2.4.10', html, flags=re.I)
-          if count == 0:
-              raise SystemExit('Expected V2.4.8/9/10 heading not found; no changes made')
-          html = re.sub(r'</body\s*>', lambda m: script + '\n' + m.group(0), html, count=1, flags=re.I)
           with tempfile.TemporaryDirectory() as tmp:
-              for i, js in enumerate(re.findall(r'<script\b[^>]*>(.*?)</script\s*>', html, re.S|re.I)):
-                  if not js.strip():
-                      continue
-                  f = Path(tmp) / (str(i) + '.js')
-                  f.write_text(js, encoding='utf-8')
-                  subprocess.run(['node', '--check', str(f)], check=True)
-          p.write_text(html, encoding='utf-8')
-          print('Updated display to V2.4.10; JavaScript syntax checked')
-          PYTHON
-      - name: Save website display
-        shell: bash
+              f = Path(tmp)/'patch.js'
+              f.write_text(js, encoding='utf-8')
+              subprocess.run(['node','--check',str(f)],check=True)
+          s = s.replace('V2.4.8','V2.4.10')
+          s = s.replace('</body>', '<!-- '+marker+' --><script>'+js+'</script></body>', 1)
+          p.write_text(s,encoding='utf-8')
+          PY
+      - name: Save website
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add site/index.html
           if ! git diff --cached --quiet; then
-            git commit -m 'Update official time display V2.4.10'
+            git commit -m 'Update display V2.4.10'
             git push origin main
           fi
-      - name: Trigger monitor deployment
+      - name: Deploy through daily monitor
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run daily.yml --ref main
