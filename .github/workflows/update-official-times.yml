@@ -29,48 +29,99 @@ jobs:
           import re
           p = Path('site/index.html')
           html = p.read_text(encoding='utf-8')
-          marker = 'HOS_OFFICIAL_TIME_DISPLAY_249'
+          marker = 'HOS_OFFICIAL_TIME_DISPLAY_2410'
           if marker in html:
               print('Display patch already installed.')
               raise SystemExit(0)
-          if not all(re.search(r'id\s*=\s*[\"\']' + x + r'[\"\']', html) for x in ['officialTimes', 'syncSuccess']):
+          if not all(re.search(r'id\s*=\s*["\']' + x + r'["\']', html) for x in ['officialTimes', 'syncSuccess']):
               raise SystemExit('Expected display elements not found; original retained.')
-          if not re.search(r'</body\s*>', html, re.I) or 'V2.4.8' not in html:
-              raise SystemExit('Expected V2.4.8 HTML not found; original retained.')
-          script = '''
-          <!-- HOS_OFFICIAL_TIME_DISPLAY_249 -->
+          if not re.search(r'</body\s*>', html, re.I) or not re.search(r'V2\.4\.(?:8|9)\b', html):
+              raise SystemExit('Expected V2.4.8 or V2.4.9 HTML not found; original retained.')
+          # Remove only our previous display patch, if already installed.
+          old = r'<!--\s*HOS_OFFICIAL_TIME_DISPLAY_249\s*-->\s*<script>.*?</script\s*>'
+          if 'HOS_OFFICIAL_TIME_DISPLAY_249' in html:
+              html, count = re.subn(old, '', html, flags=re.S|re.I)
+              if count != 1:
+                  raise SystemExit('Previous patch could not be identified safely; original retained.')
+          script = r'''<!-- HOS_OFFICIAL_TIME_DISPLAY_2410 -->
           <script>
           (() => {
             const host = document.getElementById('officialTimes');
             if (!host) return;
-            const css = document.createElement('style');
-            css.textContent = `
-              #officialTimes .hos-sales-time { color: #4ade80 !important; font-weight: 600; font-size: 15px; line-height: 1.6; }
-              #officialTimes .hos-tx-time { color: #94a3b8 !important; font-size: 14px; line-height: 1.6; }
-              #officialTimes .hos-time-unknown { color: #fbbf24 !important; }
+            const style = document.createElement('style');
+            style.textContent = `
+              #officialTimes .hos-date-newer {color:#4ade80!important;font-weight:600;line-height:1.65;}
+              #officialTimes .hos-date-earlier {color:#94a3b8!important;line-height:1.65;}
+              #officialTimes .hos-date-unknown {color:#fbbf24!important;line-height:1.65;}
+              #officialTimes .hos-date-known {color:#e2e8f0!important;line-height:1.65;}
+              #hos-sync-explanation {color:#cbd5e1;line-height:1.65;font-size:13px;border:1px solid #475569;border-radius:8px;padding:12px;margin:12px 0;}
+              #hos-sync-explanation p {margin:6px 0;}
             `;
-            document.head.appendChild(css);
-            const highlight = () => {
-              for (const el of host.querySelectorAll('div, p, span')) {
-                if (el.children.length) continue;
-                const t = el.textContent.trim();
-                const sales = /^é·å®ææ³/.test(t);
-                const tx = /^æäº¤ç´é/.test(t);
-                if (!sales && !tx) continue;
-                el.classList.toggle('hos-sales-time', sales);
-                el.classList.toggle('hos-tx-time', tx);
-                el.classList.toggle('hos-time-unknown', /æªè½ç¢ºèª|æªæå®æ¹æ¥æ|æªç¥|å¾æ ¸å¯¦/.test(t));
+            document.head.appendChild(style);
+            const note = document.createElement('div');
+            note.id = 'hos-sync-explanation';
+            const heading = document.createElement('strong');
+            heading.textContent = 'èªåæ´æ°èªªæ';
+            note.appendChild(heading);
+            const lines = [
+              'æäº¤ç´éåé·å®ææ³ PDF ç¨ç«æª¢æ¥ãä»»ä½ä¸é¡ææ°çæ¬ï¼ç³»çµ±åæéæ°è§£æåæ ¸å°ï¼æåå¾åæ­¥ç¶²ç«æ¸æï¼åæ¬å©é¤å®ä½è³æï¼å©é¡åç¡æ°çåä¿çç¾ææ¸æãå©ä»½æä»¶æ¥æä¸åå±¬æ­£å¸¸ææ³ï¼æ¯é æå¿ã',
+              'å©é¤å®ä½åç±ååä»¥å®æ¹é·æ§è¡¨çºæºï¼åªææäº¤ç´éæ´æ°æï¼å©é¤ä¼æ¸æªå¿æ¹è®ãæç¨åç¼å¸å¯è½å»¶é²ï¼ç¶ è²ä¸ä»£è¡¨å·²å³ææ ¸å¯¦å®ç¶²ææ°çæ¬ã',
+              'æ¥ææ¨ç¤ºï¼æ¯åå±èï¼ï¼ç¶ è²ï¼å©é¡æä»¶ä¸­è¼æ°ï¼ç°è²ï¼è¼æ©ï¼é»è²ï¼æ¥ææªè½ç¢ºèªãå©èç¸ååçºç¶ è²ï¼ç¡æ³æ¯è¼ææ¡ç¨æ®éæå­ã'
+            ];
+            for (const line of lines) {
+              const p = document.createElement('p');p.textContent = line;note.appendChild(p);
+            }
+            host.before(note);
+            function key(y,mo,d,h,m,s=0,period='') {
+              y=+y;mo=+mo;d=+d;h=+h;m=+m;s=+s;
+              if(y<2000||y>2100||mo<1||mo>12||d<1||d>31||m>59||s>59||h>23) return NaN;
+              if(period) { if(h<1||h>12)return NaN;h=h%12+(/ä¸å|PM/i.test(period)?12:0); }
+              const t=Date.UTC(y,mo-1,d,h,m,s);
+              const dt=new Date(t);
+              if(dt.getUTCFullYear()!==y||dt.getUTCMonth()!==mo-1||dt.getUTCDate()!==d)return NaN;
+              return t;
+            }
+            function dates(t) {
+              const out=[];
+              // The page already displays Hong Kong local dates; compare them in that same time basis.
+              for(const m of t.matchAll(/(\d{4})[å¹´/-](\d{1,2})[æ/-](\d{1,2})æ¥?\s*[T ]?\s*(ä¸å|ä¸å|AM|PM)?\s*(\d{1,2})[:æ](\d{1,2})(?:[:å](\d{1,2}))?/gi)) out.push(key(m[1],m[2],m[3],m[5],m[6],m[7]||0,m[4]||''));
+              for(const m of t.matchAll(/(\d{1,2})\/(\d{1,2})\/(\d{4})\s*(ä¸å|ä¸å|AM|PM)?\s*(\d{1,2}):(\d{2})(?::(\d{2}))?\s*(AM|PM)?/gi)) out.push(key(m[3],m[2],m[1],m[5],m[6],m[7]||0,m[4]||m[8]||''));
+              return out.filter(Number.isFinite);
+            }
+            const unknown = /æªè½ç¢ºèª|æªæå®æ¹æ¥æ|æªç¥|å¾æ ¸å¯¦|æªæä¾|æªè½åå¾/;
+            const classes = ['hos-date-newer','hos-date-earlier','hos-date-unknown','hos-date-known','hos-sales-time','hos-tx-time','hos-time-unknown'];
+            function highlight() {
+              const nodes=[...host.querySelectorAll('div,p,span')].filter(el=>!el.children.length&&/^(é·å®ææ³|æäº¤ç´é)/.test(el.textContent.trim()));
+              const groups = new Map();
+              for(const el of nodes){
+                const group=el.closest('.official-group')||el.parentElement;
+                if(!groups.has(group))groups.set(group,[]);
+                const t=el.textContent.trim(),ds=dates(t);
+                groups.get(group).push({el,type:t.startsWith('é·å®ææ³')?'sales':'tx',ts:ds.length?Math.max(...ds):NaN,invalid:unknown.test(t)||!ds.length});
               }
-            };
+              for(const items of groups.values()){
+                const sales=items.filter(x=>x.type==='sales'&&!x.invalid),tx=items.filter(x=>x.type==='tx'&&!x.invalid);
+                const comparable=sales.length>0&&tx.length>0&&!items.some(x=>x.invalid);
+                // A combined sales line can contain multiple blocks; compare its most recent date.
+                const newest=comparable?Math.max(...items.map(x=>x.ts)):NaN;
+                for(const x of items){
+                  x.el.classList.remove(...classes);
+                  x.el.classList.add(x.invalid?'hos-date-unknown':!comparable?'hos-date-known':x.ts===newest?'hos-date-newer':'hos-date-earlier');
+                }
+              }
+            }
             highlight();
-            new MutationObserver(highlight).observe(host, {childList:true, subtree:true, characterData:true});
+            new MutationObserver(highlight).observe(host,{childList:true,subtree:true,characterData:true});
           })();
           </script>
+          <!-- END_HOS_OFFICIAL_TIME_DISPLAY_2410 -->
           '''
           html = re.sub(r'</body\s*>', lambda m: script + '\n' + m.group(0), html, count=1, flags=re.I)
-          html = re.sub(r'(<(?:title|h1)\b[^>]*>[^<]*)V2\.4\.8', r'\g<1>V2.4.9', html, flags=re.I)
+          html, count = re.subn(r'(<(?:title|h1)\b[^>]*>[^<]*)V2\.4\.(?:8|9)\b', r'\g<1>V2.4.10', html, flags=re.I)
+          if count == 0:
+              raise SystemExit('Version heading not found; original retained.')
           p.write_text(html, encoding='utf-8')
-          print('Official dates display updated; other code retained.')
+          print('Official date colors and explanatory note updated; other code retained.')
           PY
       - name: Save display update
         run: |
@@ -78,7 +129,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add site/index.html
           if ! git diff --cached --quiet; then
-            git commit -m 'Improve official sales and transaction date display'
+            git commit -m 'Improve independent official date colors and update explanation'
             git push origin main
           fi
       - name: Trigger existing monitor and deployment
