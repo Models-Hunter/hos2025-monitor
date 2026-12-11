@@ -1,10 +1,10 @@
 「出售居者有其屋計劃單位 2025」, 最新銷售情況: 
-最後更新日期: 2026年12月10日 19時17分
+最後更新日期: 2026年12月11日 10時41分
 屋苑: 朗風苑 C座
 地址: 朗風街18號
-剩餘單位數目: 21
+剩餘單位數目: 19
 以下為申請類別的尚餘配額/可選單位數目: 
-一人申請者: 329
+一人申請者: 310
 以下為未售單位: 
 3樓單位2, 
 3樓單位3, 
@@ -23,14 +23,15 @@
 8樓單位11, 
 9樓單位11, 
 10樓單位11, 
-12樓單位11, 
 14樓單位2, 
-14樓單位11, 
 40樓單位11.
+以下為已選單位: 
+12樓單位11, 
+14樓單位11.
 以下為已售單位: 
 3樓單位1, 
-3樓單位4, 
 
+3樓單位4, 
 3樓單位5, 
 3樓單位7, 
 3樓單位8, 
@@ -64,8 +65,8 @@
 7樓單位5, 
 7樓單位7, 
 7樓單位8, 
-7樓單位10, 
 
+7樓單位10, 
 8樓單位1, 
 8樓單位2, 
 8樓單位3, 
@@ -99,8 +100,8 @@
 11樓單位3, 
 11樓單位4, 
 11樓單位5, 
-11樓單位6, 
 
+11樓單位6, 
 11樓單位8, 
 11樓單位9, 
 11樓單位10, 
@@ -134,8 +135,8 @@
 14樓單位10, 
 15樓單位2, 
 15樓單位3, 
-15樓單位4, 
 
+15樓單位4, 
 15樓單位5, 
 15樓單位6, 
 15樓單位7, 
@@ -169,8 +170,8 @@
 18樓單位2, 
 18樓單位3, 
 18樓單位5, 
-18樓單位6, 
 
+18樓單位6, 
 18樓單位7, 
 18樓單位8, 
 18樓單位9, 
@@ -204,8 +205,8 @@
 21樓單位7, 
 21樓單位8, 
 21樓單位9, 
-21樓單位10, 
 
+21樓單位10, 
 21樓單位11, 
 22樓單位1, 
 22樓單位2, 
@@ -239,8 +240,8 @@
 24樓單位11, 
 25樓單位1, 
 25樓單位3, 
-25樓單位4, 
 
+25樓單位4, 
 25樓單位6, 
 25樓單位7, 
 25樓單位8, 
@@ -274,8 +275,8 @@
 29樓單位2, 
 29樓單位6, 
 29樓單位7, 
-29樓單位8, 
 
+29樓單位8, 
 29樓單位9, 
 29樓單位10, 
 29樓單位11, 
@@ -309,8 +310,8 @@
 33樓單位10, 
 33樓單位11, 
 34樓單位1, 
-34樓單位2, 
 
+34樓單位2, 
 34樓單位7, 
 34樓單位8, 
 34樓單位9, 
@@ -344,8 +345,8 @@
 38樓單位8, 
 38樓單位9, 
 38樓單位10, 
-38樓單位11, 
 
+38樓單位11, 
 39樓單位2, 
 39樓單位6, 
 39樓單位7, 
@@ -362,12 +363,12 @@
 40樓單位10.
 
 ‘Sale of Home Ownership Scheme Flats 2025’. The latest sales status is as follows: 
-Last Modified Date: December 10, 2026 at 19:17. 
+Last Modified Date: December 11, 2026 at 10:41. 
 Court: LONG FUNG COURT BLOCK C. 
 Address: 18 Long Fung Street. 
-Number of remaining flat(s): 21. 
+Number of remaining flat(s): 19. 
 The following are Quota / flat(s) available for application categories: 
-One-person Applicants: 329. 
+One-person Applicants: 310. 
 The following flats are available: 
 Flat 2 3rd Floor, 
 Flat 3 3rd Floor, 
@@ -386,14 +387,15 @@ Flat 11 7th Floor,
 Flat 11 8th Floor, 
 Flat 11 9th Floor, 
 Flat 11 10th Floor, 
-Flat 11 12th Floor, 
 Flat 2 14th Floor, 
-Flat 11 14th Floor, 
 Flat 11 40th Floor.
+The following flats were selected: 
+Flat 11 12th Floor, 
+Flat 11 14th Floor.
 The following flats were sold: 
 Flat 1 3rd Floor, 
-Flat 4 3rd Floor, 
 
+Flat 4 3rd Floor, 
 Flat 5 3rd Floor, 
 Flat 7 3rd Floor, 
 Flat 8 3rd Floor, 
@@ -427,8 +429,8 @@ Flat 4 7th Floor,
 Flat 5 7th Floor, 
 Flat 7 7th Floor, 
 Flat 8 7th Floor, 
-Flat 10 7th Floor, 
 
+Flat 10 7th Floor, 
 Flat 1 8th Floor, 
 Flat 2 8th Floor, 
 Flat 3 8th Floor, 
@@ -462,8 +464,8 @@ Flat 2 11th Floor,
 Flat 3 11th Floor, 
 Flat 4 11th Floor, 
 Flat 5 11th Floor, 
-Flat 6 11th Floor, 
 
+Flat 6 11th Floor, 
 Flat 8 11th Floor, 
 Flat 9 11th Floor, 
 Flat 10 11th Floor, 
@@ -497,8 +499,8 @@ Flat 9 14th Floor,
 Flat 10 14th Floor, 
 Flat 2 15th Floor, 
 Flat 3 15th Floor, 
-Flat 4 15th Floor, 
 
+Flat 4 15th Floor, 
 Flat 5 15th Floor, 
 Flat 6 15th Floor, 
 Flat 7 15th Floor, 
@@ -532,8 +534,8 @@ Flat 1 18th Floor,
 Flat 2 18th Floor, 
 Flat 3 18th Floor, 
 Flat 5 18th Floor, 
-Flat 6 18th Floor, 
 
+Flat 6 18th Floor, 
 Flat 7 18th Floor, 
 Flat 8 18th Floor, 
 Flat 9 18th Floor, 
@@ -567,8 +569,8 @@ Flat 5 21st Floor,
 Flat 7 21st Floor, 
 Flat 8 21st Floor, 
 Flat 9 21st Floor, 
-Flat 10 21st Floor, 
 
+Flat 10 21st Floor, 
 Flat 11 21st Floor, 
 Flat 1 22nd Floor, 
 Flat 2 22nd Floor, 
@@ -602,8 +604,8 @@ Flat 10 24th Floor,
 Flat 11 24th Floor, 
 Flat 1 25th Floor, 
 Flat 3 25th Floor, 
-Flat 4 25th Floor, 
 
+Flat 4 25th Floor, 
 Flat 6 25th Floor, 
 Flat 7 25th Floor, 
 Flat 8 25th Floor, 
@@ -637,8 +639,8 @@ Flat 1 29th Floor,
 Flat 2 29th Floor, 
 Flat 6 29th Floor, 
 Flat 7 29th Floor, 
-Flat 8 29th Floor, 
 
+Flat 8 29th Floor, 
 Flat 9 29th Floor, 
 Flat 10 29th Floor, 
 Flat 11 29th Floor, 
@@ -672,8 +674,8 @@ Flat 8 33rd Floor,
 Flat 10 33rd Floor, 
 Flat 11 33rd Floor, 
 Flat 1 34th Floor, 
-Flat 2 34th Floor, 
 
+Flat 2 34th Floor, 
 Flat 7 34th Floor, 
 Flat 8 34th Floor, 
 Flat 9 34th Floor, 
@@ -707,8 +709,8 @@ Flat 7 38th Floor,
 Flat 8 38th Floor, 
 Flat 9 38th Floor, 
 Flat 10 38th Floor, 
-Flat 11 38th Floor, 
 
+Flat 11 38th Floor, 
 Flat 2 39th Floor, 
 Flat 6 39th Floor, 
 Flat 7 39th Floor, 
