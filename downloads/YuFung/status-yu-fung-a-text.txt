@@ -1,12 +1,13 @@
 「出售居者有其屋計劃單位 2025」, 最新銷售情況: 
-最後更新日期: 2026年12月11日 20時18分
+最後更新日期: 2026年12月14日 11時37分
 屋苑: 裕豐苑 A座
 地址: 匯東街12號
-剩餘單位數目: 3
+剩餘單位數目: 1
 以下為申請類別的尚餘配額/可選單位數目: 
-一人申請者: 359
+一人申請者: 307
 以下為未售單位: 
-2樓單位1, 
+2樓單位1.
+以下為已選單位: 
 2樓單位2, 
 2樓單位10.
 以下為已售單位: 
@@ -29,8 +30,8 @@
 3樓單位8, 
 3樓單位9, 
 3樓單位10, 
-3樓單位12, 
 
+3樓單位12, 
 4樓單位1, 
 4樓單位2, 
 4樓單位3, 
@@ -64,8 +65,8 @@
 6樓單位10, 
 6樓單位11, 
 6樓單位12, 
-7樓單位1, 
 
+7樓單位1, 
 7樓單位2, 
 7樓單位3, 
 7樓單位4, 
@@ -99,8 +100,8 @@
 9樓單位11, 
 9樓單位12, 
 10樓單位1, 
-10樓單位2, 
 
+10樓單位2, 
 10樓單位3, 
 10樓單位4, 
 10樓單位5, 
@@ -134,8 +135,8 @@
 12樓單位12, 
 13樓單位1, 
 13樓單位2, 
-13樓單位3, 
 
+13樓單位3, 
 13樓單位4, 
 13樓單位5, 
 13樓單位6, 
@@ -168,14 +169,15 @@
 15樓單位12.
 
 ‘Sale of Home Ownership Scheme Flats 2025’. The latest sales status is as follows: 
-Last Modified Date: December 11, 2026 at 20:18. 
+Last Modified Date: December 14, 2026 at 11:37. 
 Court: YU FUNG COURT BLOCK A. 
 Address: 12 WUI TUNG STREET. 
-Number of remaining flat(s): 3. 
+Number of remaining flat(s): 1. 
 The following are Quota / flat(s) available for application categories: 
-One-person Applicants: 359. 
+One-person Applicants: 307. 
 The following flats are available: 
-Flat 1 2nd Floor, 
+Flat 1 2nd Floor.
+The following flats were selected: 
 Flat 2 2nd Floor, 
 Flat 10 2nd Floor.
 The following flats were sold: 
@@ -198,8 +200,8 @@ Flat 7 3rd Floor,
 Flat 8 3rd Floor, 
 Flat 9 3rd Floor, 
 Flat 10 3rd Floor, 
-Flat 12 3rd Floor, 
 
+Flat 12 3rd Floor, 
 Flat 1 4th Floor, 
 Flat 2 4th Floor, 
 Flat 3 4th Floor, 
@@ -233,8 +235,8 @@ Flat 8 6th Floor,
 Flat 10 6th Floor, 
 Flat 11 6th Floor, 
 Flat 12 6th Floor, 
-Flat 1 7th Floor, 
 
+Flat 1 7th Floor, 
 Flat 2 7th Floor, 
 Flat 3 7th Floor, 
 Flat 4 7th Floor, 
@@ -268,8 +270,8 @@ Flat 10 9th Floor,
 Flat 11 9th Floor, 
 Flat 12 9th Floor, 
 Flat 1 10th Floor, 
-Flat 2 10th Floor, 
 
+Flat 2 10th Floor, 
 Flat 3 10th Floor, 
 Flat 4 10th Floor, 
 Flat 5 10th Floor, 
@@ -303,8 +305,8 @@ Flat 11 12th Floor,
 Flat 12 12th Floor, 
 Flat 1 13th Floor, 
 Flat 2 13th Floor, 
-Flat 3 13th Floor, 
 
+Flat 3 13th Floor, 
 Flat 4 13th Floor, 
 Flat 5 13th Floor, 
 Flat 6 13th Floor, 
