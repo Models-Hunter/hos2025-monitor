@@ -1,10 +1,10 @@
 「出售居者有其屋計劃單位 2025」, 最新銷售情況: 
-最後更新日期: 2026年12月14日 11時37分
+最後更新日期: 2026年12月14日 13時57分
 屋苑: 裕豐苑 B座
 地址: 匯東街12號
-剩餘單位數目: 41
+剩餘單位數目: 37
 以下為申請類別的尚餘配額/可選單位數目: 
-一人申請者: 307
+一人申請者: 275
 以下為未售單位: 
 2樓單位2, 
 2樓單位9, 
@@ -17,26 +17,22 @@
 6樓單位9, 
 7樓單位2, 
 7樓單位9, 
-8樓單位2, 
 10樓單位9, 
 11樓單位2, 
 12樓單位2, 
 13樓單位2, 
-13樓單位9, 
 14樓單位2, 
-14樓單位9, 
 15樓單位2, 
-15樓單位9, 
 16樓單位2, 
 17樓單位2, 
 18樓單位2, 
 20樓單位2, 
 21樓單位2, 
-
 22樓單位2, 
 23樓單位2, 
 24樓單位2, 
 25樓單位2, 
+
 26樓單位2, 
 27樓單位2, 
 29樓單位2, 
@@ -58,6 +54,10 @@
 3樓單位1, 
 3樓單位13, 
 3樓單位14, 
+8樓單位2, 
+13樓單位9, 
+14樓單位9, 
+15樓單位9, 
 24樓單位9, 
 38樓單位9.
 以下為已售單位: 
@@ -611,12 +611,12 @@
 38樓單位17.
 
 ‘Sale of Home Ownership Scheme Flats 2025’. The latest sales status is as follows: 
-Last Modified Date: December 14, 2026 at 11:37. 
+Last Modified Date: December 14, 2026 at 13:57. 
 Court: YU FUNG COURT BLOCK B. 
 Address: 12 WUI TUNG STREET. 
-Number of remaining flat(s): 41. 
+Number of remaining flat(s): 37. 
 The following are Quota / flat(s) available for application categories: 
-One-person Applicants: 307. 
+One-person Applicants: 275. 
 The following flats are available: 
 Flat 2 2nd Floor, 
 Flat 9 2nd Floor, 
@@ -629,26 +629,22 @@ Flat 2 6th Floor,
 Flat 9 6th Floor, 
 Flat 2 7th Floor, 
 Flat 9 7th Floor, 
-Flat 2 8th Floor, 
 Flat 9 10th Floor, 
 Flat 2 11th Floor, 
 Flat 2 12th Floor, 
 Flat 2 13th Floor, 
-Flat 9 13th Floor, 
 Flat 2 14th Floor, 
-Flat 9 14th Floor, 
 Flat 2 15th Floor, 
-Flat 9 15th Floor, 
 Flat 2 16th Floor, 
 Flat 2 17th Floor, 
 Flat 2 18th Floor, 
 Flat 2 20th Floor, 
 Flat 2 21st Floor, 
-
 Flat 2 22nd Floor, 
 Flat 2 23rd Floor, 
 Flat 2 24th Floor, 
 Flat 2 25th Floor, 
+
 Flat 2 26th Floor, 
 Flat 2 27th Floor, 
 Flat 2 29th Floor, 
@@ -670,6 +666,10 @@ Flat 16 2nd Floor,
 Flat 1 3rd Floor, 
 Flat 13 3rd Floor, 
 Flat 14 3rd Floor, 
+Flat 2 8th Floor, 
+Flat 9 13th Floor, 
+Flat 9 14th Floor, 
+Flat 9 15th Floor, 
 Flat 9 24th Floor, 
 Flat 9 38th Floor.
 The following flats were sold: 

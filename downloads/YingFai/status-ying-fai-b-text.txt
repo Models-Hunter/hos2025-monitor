@@ -1,10 +1,10 @@
 「出售居者有其屋計劃單位 2025」, 最新銷售情況: 
-最後更新日期: 2026年12月14日 11時37分
+最後更新日期: 2026年12月14日 13時57分
 屋苑: 影輝苑 B座
 地址: 影業路16號
-剩餘單位數目: 99
+剩餘單位數目: 80
 以下為申請類別的尚餘配額/可選單位數目: 
-一人申請者: 205
+一人申請者: 176
 以下為未售單位: 
 3樓單位2, 
 3樓單位5, 
@@ -17,12 +17,10 @@
 4樓單位2, 
 4樓單位5, 
 4樓單位8, 
-4樓單位12, 
 4樓單位17, 
 4樓單位20, 
 5樓單位2, 
 5樓單位7, 
-5樓單位8, 
 5樓單位19, 
 6樓單位7, 
 6樓單位19, 
@@ -31,14 +29,11 @@
 7樓單位19, 
 7樓單位20, 
 8樓單位2, 
-8樓單位7, 
-
 8樓單位17, 
 8樓單位19, 
 8樓單位20, 
+
 9樓單位2, 
-9樓單位7, 
-9樓單位8, 
 9樓單位17, 
 9樓單位19, 
 9樓單位20, 
@@ -47,7 +42,6 @@
 10樓單位19, 
 10樓單位20, 
 11樓單位2, 
-11樓單位7, 
 11樓單位17, 
 11樓單位19, 
 11樓單位20, 
@@ -67,16 +61,14 @@
 17樓單位2, 
 17樓單位17, 
 17樓單位20, 
-
 18樓單位2, 
 18樓單位17, 
 18樓單位20, 
 19樓單位2, 
 19樓單位17, 
-19樓單位20, 
 20樓單位2, 
+
 20樓單位17, 
-20樓單位20, 
 21樓單位2, 
 21樓單位17, 
 22樓單位2, 
@@ -88,33 +80,28 @@
 24樓單位20, 
 25樓單位2, 
 25樓單位20, 
-26樓單位17, 
 26樓單位20, 
 27樓單位2, 
 27樓單位17, 
-27樓單位20, 
 28樓單位2, 
-28樓單位17, 
 29樓單位2, 
-29樓單位17, 
-30樓單位2, 
 31樓單位2, 
-31樓單位17, 
-31樓單位20, 
-33樓單位20, 
-
 34樓單位2, 
-34樓單位20, 
-38樓單位2, 
-38樓單位17, 
-38樓單位20.
+38樓單位2.
 以下為已選單位: 
+4樓單位12, 
+5樓單位8, 
 6樓單位5, 
 6樓單位8, 
 7樓單位7, 
 7樓單位17, 
+8樓單位7, 
+9樓單位7, 
+9樓單位8, 
+11樓單位7, 
 11樓單位8, 
 12樓單位7, 
+
 13樓單位7, 
 13樓單位8, 
 14樓單位8, 
@@ -126,23 +113,36 @@
 18樓單位19, 
 19樓單位7, 
 19樓單位19, 
+19樓單位20, 
 20樓單位7, 
+20樓單位20, 
 21樓單位7, 
 21樓單位19, 
 22樓單位7, 
 23樓單位7, 
 23樓單位19, 
+26樓單位17, 
+27樓單位20, 
+28樓單位17, 
+29樓單位17, 
+30樓單位2, 
 30樓單位20, 
+31樓單位17, 
+31樓單位20, 
 32樓單位2, 
 32樓單位17, 
 32樓單位20, 
-
 33樓單位2, 
 33樓單位17, 
+33樓單位20, 
+34樓單位20, 
+
 35樓單位2, 
 36樓單位7, 
 36樓單位20, 
-37樓單位2.
+37樓單位2, 
+38樓單位17, 
+38樓單位20.
 以下為已售單位: 
 3樓單位1, 
 3樓單位3, 
@@ -717,12 +717,12 @@
 38樓單位22.
 
 ‘Sale of Home Ownership Scheme Flats 2025’. The latest sales status is as follows: 
-Last Modified Date: December 14, 2026 at 11:37. 
+Last Modified Date: December 14, 2026 at 13:57. 
 Court: YING FAI COURT BLOCK B. 
 Address: 16 Ying Yip Road. 
-Number of remaining flat(s): 99. 
+Number of remaining flat(s): 80. 
 The following are Quota / flat(s) available for application categories: 
-One-person Applicants: 205. 
+One-person Applicants: 176. 
 The following flats are available: 
 Flat 2 3rd Floor, 
 Flat 5 3rd Floor, 
@@ -735,12 +735,10 @@ Flat 20 3rd Floor,
 Flat 2 4th Floor, 
 Flat 5 4th Floor, 
 Flat 8 4th Floor, 
-Flat 12 4th Floor, 
 Flat 17 4th Floor, 
 Flat 20 4th Floor, 
 Flat 2 5th Floor, 
 Flat 7 5th Floor, 
-Flat 8 5th Floor, 
 Flat 19 5th Floor, 
 Flat 7 6th Floor, 
 Flat 19 6th Floor, 
@@ -749,14 +747,11 @@ Flat 2 7th Floor,
 Flat 19 7th Floor, 
 Flat 20 7th Floor, 
 Flat 2 8th Floor, 
-Flat 7 8th Floor, 
-
 Flat 17 8th Floor, 
 Flat 19 8th Floor, 
 Flat 20 8th Floor, 
+
 Flat 2 9th Floor, 
-Flat 7 9th Floor, 
-Flat 8 9th Floor, 
 Flat 17 9th Floor, 
 Flat 19 9th Floor, 
 Flat 20 9th Floor, 
@@ -765,7 +760,6 @@ Flat 17 10th Floor,
 Flat 19 10th Floor, 
 Flat 20 10th Floor, 
 Flat 2 11th Floor, 
-Flat 7 11th Floor, 
 Flat 17 11th Floor, 
 Flat 19 11th Floor, 
 Flat 20 11th Floor, 
@@ -785,16 +779,14 @@ Flat 17 16th Floor,
 Flat 2 17th Floor, 
 Flat 17 17th Floor, 
 Flat 20 17th Floor, 
-
 Flat 2 18th Floor, 
 Flat 17 18th Floor, 
 Flat 20 18th Floor, 
 Flat 2 19th Floor, 
 Flat 17 19th Floor, 
-Flat 20 19th Floor, 
 Flat 2 20th Floor, 
+
 Flat 17 20th Floor, 
-Flat 20 20th Floor, 
 Flat 2 21st Floor, 
 Flat 17 21st Floor, 
 Flat 2 22nd Floor, 
@@ -806,33 +798,28 @@ Flat 17 24th Floor,
 Flat 20 24th Floor, 
 Flat 2 25th Floor, 
 Flat 20 25th Floor, 
-Flat 17 26th Floor, 
 Flat 20 26th Floor, 
 Flat 2 27th Floor, 
 Flat 17 27th Floor, 
-Flat 20 27th Floor, 
 Flat 2 28th Floor, 
-Flat 17 28th Floor, 
 Flat 2 29th Floor, 
-Flat 17 29th Floor, 
-Flat 2 30th Floor, 
 Flat 2 31st Floor, 
-Flat 17 31st Floor, 
-Flat 20 31st Floor, 
-Flat 20 33rd Floor, 
-
 Flat 2 34th Floor, 
-Flat 20 34th Floor, 
-Flat 2 38th Floor, 
-Flat 17 38th Floor, 
-Flat 20 38th Floor.
+Flat 2 38th Floor.
 The following flats were selected: 
+Flat 12 4th Floor, 
+Flat 8 5th Floor, 
 Flat 5 6th Floor, 
 Flat 8 6th Floor, 
 Flat 7 7th Floor, 
 Flat 17 7th Floor, 
+Flat 7 8th Floor, 
+Flat 7 9th Floor, 
+Flat 8 9th Floor, 
+Flat 7 11th Floor, 
 Flat 8 11th Floor, 
 Flat 7 12th Floor, 
+
 Flat 7 13th Floor, 
 Flat 8 13th Floor, 
 Flat 8 14th Floor, 
@@ -844,23 +831,36 @@ Flat 7 18th Floor,
 Flat 19 18th Floor, 
 Flat 7 19th Floor, 
 Flat 19 19th Floor, 
+Flat 20 19th Floor, 
 Flat 7 20th Floor, 
+Flat 20 20th Floor, 
 Flat 7 21st Floor, 
 Flat 19 21st Floor, 
 Flat 7 22nd Floor, 
 Flat 7 23rd Floor, 
 Flat 19 23rd Floor, 
+Flat 17 26th Floor, 
+Flat 20 27th Floor, 
+Flat 17 28th Floor, 
+Flat 17 29th Floor, 
+Flat 2 30th Floor, 
 Flat 20 30th Floor, 
+Flat 17 31st Floor, 
+Flat 20 31st Floor, 
 Flat 2 32nd Floor, 
 Flat 17 32nd Floor, 
 Flat 20 32nd Floor, 
-
 Flat 2 33rd Floor, 
 Flat 17 33rd Floor, 
+Flat 20 33rd Floor, 
+Flat 20 34th Floor, 
+
 Flat 2 35th Floor, 
 Flat 7 36th Floor, 
 Flat 20 36th Floor, 
-Flat 2 37th Floor.
+Flat 2 37th Floor, 
+Flat 17 38th Floor, 
+Flat 20 38th Floor.
 The following flats were sold: 
 Flat 1 3rd Floor, 
 Flat 3 3rd Floor, 
