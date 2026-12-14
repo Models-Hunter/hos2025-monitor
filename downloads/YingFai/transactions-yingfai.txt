@@ -7966,6 +7966,264 @@ BLOCK B
 1184 11-12-2026 B座
 BLOCK B
 9 5 1,923,200.00 - -
+1185 14-12-2026 A座
+BLOCK A
+16 15 1,928,100.00 - -
+1186 14-12-2026 A座
+BLOCK A
+27 12 2,047,500.00 - -
+1187 14-12-2026 A座
+BLOCK A
+27 15 1,989,500.00 - -
+1188 14-12-2026 A座
+BLOCK A
+31 12 2,065,800.00 - -
+1189 14-12-2026 A座
+BLOCK A
+32 12 2,069,100.00 - -
+1190 14-12-2026 A座
+BLOCK A
+35 18 2,017,800.00 - -
+1191 14-12-2026 A座
+BLOCK A
+37 17 2,041,400.00 - -
+1192 14-12-2026 B座
+BLOCK B
+12 7 1,932,500.00 - -
+1193 14-12-2026 B座
+BLOCK B
+13 7 1,939,200.00 - -
+1194 14-12-2026 B座
+BLOCK B
+13 8 1,942,500.00 - -
+(A)
+編號
+Serial
+No.
+(B)
+買賣協議的日期
+(日-月-年)
+Date of
+Agreement for
+Sale and Purchase
+(ASP)
+(DD-MM-YYYY)
+(C)
+撤銷買賣協議的日期
+(如適用)
+(日-月-年)
+Date of cancellation of
+ASP (if applicable)
+(DD-MM-YYYY)
+(D)
+住宅物業的描述
+Description of
+Residential Property
+座
+Block
+樓層
+Floor
+單位
+Unit
+(E)
+成交金額
+Transaction
+Price
+($)
+(F)
+售價修改的
+細節及日期
+(日-月-年)
+Details and date
+(DD-MM-YYYY) of
+any revision of price
+(G)
+支付條款
+Terms of Payment
+1195 14-12-2026 B座
+BLOCK B
+14 8 1,949,200.00 - -
+1196 14-12-2026 B座
+BLOCK B
+15 19 1,976,200.00 - -
+1197 14-12-2026 B座
+BLOCK B
+15 7 1,952,600.00 - -
+1198 14-12-2026 B座
+BLOCK B
+16 7 1,959,300.00 - -
+1199 14-12-2026 B座
+BLOCK B
+17 19 1,989,600.00 - -
+1200 14-12-2026 B座
+BLOCK B
+18 19 1,996,300.00 - -
+1201 14-12-2026 B座
+BLOCK B
+18 7 1,972,700.00 - -
+1202 14-12-2026 B座
+BLOCK B
+19 19 2,003,000.00 - -
+1203 14-12-2026 B座
+BLOCK B
+19 7 1,979,400.00 - -
+1204 14-12-2026 B座
+BLOCK B
+20 7 1,986,100.00 - -
+1205 14-12-2026 B座
+BLOCK B
+21 19 2,014,700.00 - -
+1206 14-12-2026 B座
+BLOCK B
+21 7 1,991,100.00 - -
+(A)
+編號
+Serial
+No.
+(B)
+買賣協議的日期
+(日-月-年)
+Date of
+Agreement for
+Sale and Purchase
+(ASP)
+(DD-MM-YYYY)
+(C)
+撤銷買賣協議的日期
+(如適用)
+(日-月-年)
+Date of cancellation of
+ASP (if applicable)
+(DD-MM-YYYY)
+(D)
+住宅物業的描述
+Description of
+Residential Property
+座
+Block
+樓層
+Floor
+單位
+Unit
+(E)
+成交金額
+Transaction
+Price
+($)
+(F)
+售價修改的
+細節及日期
+(日-月-年)
+Details and date
+(DD-MM-YYYY) of
+any revision of price
+(G)
+支付條款
+Terms of Payment
+1207 14-12-2026 B座
+BLOCK B
+22 7 1,996,100.00 - -
+1208 14-12-2026 B座
+BLOCK B
+23 19 2,024,700.00 - -
+1209 14-12-2026 B座
+BLOCK B
+23 7 2,002,800.00 - -
+1210 14-12-2026 B座
+BLOCK B
+30 2 1,992,900.00 - -
+1211 14-12-2026 B座
+BLOCK B
+30 20 2,046,200.00 - -
+1212 14-12-2026 B座
+BLOCK B
+32 17 2,011,300.00 - -
+1213 14-12-2026 B座
+BLOCK B
+32 2 1,999,500.00 - -
+1214 14-12-2026 B座
+BLOCK B
+32 20 2,053,000.00 - -
+1215 14-12-2026 B座
+BLOCK B
+33 17 2,014,600.00 - -
+1216 14-12-2026 B座
+BLOCK B
+33 2 2,002,800.00 - -
+1217 14-12-2026 B座
+BLOCK B
+34 20 2,059,800.00 - -
+1218 14-12-2026 B座
+BLOCK B
+35 2 2,009,400.00 - -
+(A)
+編號
+Serial
+No.
+(B)
+買賣協議的日期
+(日-月-年)
+Date of
+Agreement for
+Sale and Purchase
+(ASP)
+(DD-MM-YYYY)
+(C)
+撤銷買賣協議的日期
+(如適用)
+(日-月-年)
+Date of cancellation of
+ASP (if applicable)
+(DD-MM-YYYY)
+(D)
+住宅物業的描述
+Description of
+Residential Property
+座
+Block
+樓層
+Floor
+單位
+Unit
+(E)
+成交金額
+Transaction
+Price
+($)
+(F)
+售價修改的
+細節及日期
+(日-月-年)
+Details and date
+(DD-MM-YYYY) of
+any revision of price
+(G)
+支付條款
+Terms of Payment
+1219 14-12-2026 B座
+BLOCK B
+36 20 2,066,600.00 - -
+1220 14-12-2026 B座
+BLOCK B
+36 7 2,066,700.00 - -
+1221 14-12-2026 B座
+BLOCK B
+37 2 2,016,000.00 - -
+1222 14-12-2026 B座
+BLOCK B
+5 8 1,878,700.00 - -
+1223 14-12-2026 B座
+BLOCK B
+6 5 1,898,300.00 - -
+1224 14-12-2026 B座
+BLOCK B
+6 8 1,887,100.00 - -
+1225 14-12-2026 B座
+BLOCK B
+7 17 1,864,100.00 - -
+1226 14-12-2026 B座
+BLOCK B
+7 7 1,892,200.00 - -
 第三部份 : 備註
 Part 3 : Remarks
 1. 在擁有人訂立買賣協議之後的1個工作日之內，賣方須在此記錄冊內記入該協議的日期。
@@ -7981,7 +8239,7 @@ The vendor should maintain this register until the first day on which the first 
 registered in the Land Registry.
 5. 下述互聯網可連結到此發展項目的價單: www.housingauthority.gov.hk/hos/2025/YingFai
 The price list of the development can be found in the following website: www.housingauthority.gov.hk/hos/2025/YingFai.
-更新日期及時間: 7PM, 11-12-2026
+更新日期及時間: 3PM, 14-12-2026
 (日-月-年)
-Date & Time of Update: 7PM, 11-12-2026
+Date & Time of Update: 3PM, 14-12-2026
 (DD-MM-YYYY)
