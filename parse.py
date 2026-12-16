@@ -224,7 +224,65 @@ REVIEWED_WUIHEI_REMOVAL = {
 }
 
 
+# Explicit, source-reviewed correction in Yu Fung Court's official
+# register dated 2026-12-16 15:00 HKT. The previous 14 Dec register
+# listed D/2/03 at HK$2,082,400 with agreement date 14 Dec (serial 1585).
+# The 16 Dec register lists the same flat and price with date 15 Dec
+# (serial 1649), no cancellation date; previous agreement row is absent.
+# No reason is stated. This is not proof of cancellation or a second sale.
+# Only this exact old/new business identity is eligible, after the reviewed
+# source date, with a unique row for this flat in both snapshots.
+# Future serial renumbering is harmless; all other changes still fail closed.
+REVIEWED_YUFUNG_DATE_OLD = {
+    'serial': 1585, 'date': '14-12-2026', 'cancelled': None,
+    'block': 'D', 'floor': '2', 'unit': '03', 'price': 2082400.0
+}
+REVIEWED_YUFUNG_DATE_NEW = {
+    'serial': 1649, 'date': '15-12-2026', 'cancelled': None,
+    'block': 'D', 'floor': '2', 'unit': '03', 'price': 2082400.0
+}
+REVIEWED_YUFUNG_DATE_MIN = '2026-12-16T15:00+08:00'
+REVIEWED_YUFUNG_DATE_WARNING = (
+    '官方成交冊修訂：裕豐苑 D座2樓03室（港幣2,082,400元）'
+    '原買賣協議日期2026-12-14，2026-12-16 15:00版改列為2026-12-15；'
+    '原因未載明，非已證實撤銷或額外新增另一宗成交。'
+)
+
+
+def apply_reviewed_yufung_date_correction(old_rows, new_rows, updated):
+    try:
+        reviewed_or_later = (datetime.fromisoformat(updated)
+                             >= datetime.fromisoformat(REVIEWED_YUFUNG_DATE_MIN))
+    except (TypeError, ValueError):
+        reviewed_or_later = False
+    if not reviewed_or_later:
+        return old_rows, None
+
+    def target_flat(row):
+        return (row['block'], str(row['floor']),
+                str(row['unit']).zfill(2)) == ('D', '2', '03')
+
+    old_flat = [r for r in old_rows if target_flat(r)]
+    new_flat = [r for r in new_rows if target_flat(r)]
+    if len(old_flat) != 1 or len(new_flat) != 1:
+        return old_rows, None
+    old, new = old_flat[0], new_flat[0]
+    if (old != REVIEWED_YUFUNG_DATE_OLD
+            or business_identity(new) != business_identity(REVIEWED_YUFUNG_DATE_NEW)
+            or cancellation(new) is not None):
+        return old_rows, None
+    emit_row('REVIEWED OFFICIAL REGISTER DATE CHANGE - OLD', old)
+    emit_row('REVIEWED OFFICIAL REGISTER DATE CHANGE - NEW', new)
+    print('Reviewed register timestamp:', updated, flush=True)
+    # Remove only the exact reviewed former row from the continuity baseline.
+    # The new official row remains in the published data and independent audit.
+    return ([r for r in old_rows if r is not old],
+            REVIEWED_YUFUNG_DATE_WARNING)
+
+
 def apply_reviewed_correction(project, old_rows, new_rows, updated):
+    if project == 'YuFung':
+        return apply_reviewed_yufung_date_correction(old_rows, new_rows, updated)
     if project != 'WuiHei' or updated != '2026-12-11T19:00+08:00':
         return old_rows, None
     old_match = [r for r in old_rows if business_identity(r) == business_identity(REVIEWED_WUIHEI_REMOVAL)]
