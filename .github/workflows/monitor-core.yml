@@ -116,7 +116,7 @@ jobs:
 
       - name: Report failure
         if: failure()
-        run: echo 'åæ­¥å¤±æï¼è«æª¢æ¥å·è¡ç´éåæå¾æåç¼å¸çæ¬ã' >> "$GITHUB_STEP_SUMMARY"
+        run: echo 'Sync failed. Check the failed step and the last successful deployment.' >> "$GITHUB_STEP_SUMMARY"
 
   deploy:
     needs: fetch
