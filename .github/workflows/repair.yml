@@ -24,9 +24,26 @@ jobs:
         run: |
           set -euo pipefail
           api="repos/$GITHUB_REPOSITORY/actions/workflows/daily.yml"
-          gh api --method PUT "$api/disable"
-          [[ "$(gh api "$api" --jq .state)" == disabled_manually ]]
-          echo '手動修復期間，自動更新保持停用。' >> "$GITHUB_STEP_SUMMARY"
+          state="$(gh api "$api" --jq .state)"
+          echo "Daily Monitor state: $state"
+          case "$state" in
+            disabled_manually)
+              echo "No change needed."
+              ;;
+            active)
+              gh api --method PUT "$api/disable"
+              for wait_seconds in 0 1 2 4 8; do
+                sleep "$wait_seconds"
+                state="$(gh api "$api" --jq .state)"
+                if [[ "$state" == disabled_manually ]]; then break; fi
+              done
+              ;;
+          esac
+          if [[ "$state" != disabled_manually ]]; then
+            echo "::error::Expected daily.yml to be disabled_manually, got $state."
+            exit 1
+          fi
+          echo 'Schedule confirmed paused. Starting verified repair.' >> "$GITHUB_STEP_SUMMARY"
 
   monitor:
     needs: prepare
@@ -40,7 +57,7 @@ jobs:
 
   resume:
     needs: [prepare, monitor]
-    if: ${{ always() && github.ref == 'refs/heads/main' && needs.prepare.result == 'success' && needs.monitor.result == 'success' }}
+    if: ${{ !cancelled() && github.ref == 'refs/heads/main' && needs.prepare.result == 'success' && needs.monitor.result == 'success' }}
     runs-on: ubuntu-latest
     timeout-minutes: 3
     permissions:
@@ -53,9 +70,26 @@ jobs:
         run: |
           set -euo pipefail
           api="repos/$GITHUB_REPOSITORY/actions/workflows/daily.yml"
-          gh api --method PUT "$api/enable"
-          [[ "$(gh api "$api" --jq .state)" == active ]]
-          echo '全部核對及網站部署成功，已重新啟用每五分鐘排程。' >> "$GITHUB_STEP_SUMMARY"
+          state="$(gh api "$api" --jq .state)"
+          echo "Daily Monitor state: $state"
+          case "$state" in
+            active)
+              echo "No change needed."
+              ;;
+            disabled_manually)
+              gh api --method PUT "$api/enable"
+              for wait_seconds in 0 1 2 4 8; do
+                sleep "$wait_seconds"
+                state="$(gh api "$api" --jq .state)"
+                if [[ "$state" == active ]]; then break; fi
+              done
+              ;;
+          esac
+          if [[ "$state" != active ]]; then
+            echo "::error::Expected daily.yml to be active, got $state."
+            exit 1
+          fi
+          echo 'Verified deployment succeeded. Schedule confirmed active.' >> "$GITHUB_STEP_SUMMARY"
 
   remain_paused:
     needs: [prepare, monitor, resume]
@@ -72,6 +106,23 @@ jobs:
         run: |
           set -euo pipefail
           api="repos/$GITHUB_REPOSITORY/actions/workflows/daily.yml"
-          gh api --method PUT "$api/disable"
-          [[ "$(gh api "$api" --jq .state)" == disabled_manually ]]
-          echo '手動修復尚未成功，排程繼續停用。請檢查失敗步驟。' >> "$GITHUB_STEP_SUMMARY"
+          state="$(gh api "$api" --jq .state)"
+          echo "Daily Monitor state: $state"
+          case "$state" in
+            disabled_manually)
+              echo "No change needed."
+              ;;
+            active)
+              gh api --method PUT "$api/disable"
+              for wait_seconds in 0 1 2 4 8; do
+                sleep "$wait_seconds"
+                state="$(gh api "$api" --jq .state)"
+                if [[ "$state" == disabled_manually ]]; then break; fi
+              done
+              ;;
+          esac
+          if [[ "$state" != disabled_manually ]]; then
+            echo "::error::Expected daily.yml to be disabled_manually, got $state."
+            exit 1
+          fi
+          echo 'Repair did not complete. Schedule confirmed paused.' >> "$GITHUB_STEP_SUMMARY"
