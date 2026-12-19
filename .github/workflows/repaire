@@ -1,0 +1,77 @@
+name: HOS2025 Repair and Resume
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: hos2025-monitor
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      actions: write
+    steps:
+      - name: Keep auto-update disabled during repair
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          api="repos/$GITHUB_REPOSITORY/actions/workflows/daily.yml"
+          gh api --method PUT "$api/disable"
+          [[ "$(gh api "$api" --jq .state)" == disabled_manually ]]
+          echo '手動修復期間，自動更新保持停用。' >> "$GITHUB_STEP_SUMMARY"
+
+  monitor:
+    needs: prepare
+    uses: ./.github/workflows/monitor-core.yml
+    with:
+      force_parse: true
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+
+  resume:
+    needs: [prepare, monitor]
+    if: ${{ always() && github.ref == 'refs/heads/main' && needs.prepare.result == 'success' && needs.monitor.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      actions: write
+    steps:
+      - name: Enable schedule only after verified deployment
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          api="repos/$GITHUB_REPOSITORY/actions/workflows/daily.yml"
+          gh api --method PUT "$api/enable"
+          [[ "$(gh api "$api" --jq .state)" == active ]]
+          echo '全部核對及網站部署成功，已重新啟用每五分鐘排程。' >> "$GITHUB_STEP_SUMMARY"
+
+  remain_paused:
+    needs: [prepare, monitor, resume]
+    if: ${{ always() && github.ref == 'refs/heads/main' && needs.resume.result != 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      actions: write
+    steps:
+      - name: Keep schedule disabled after failed repair
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          api="repos/$GITHUB_REPOSITORY/actions/workflows/daily.yml"
+          gh api --method PUT "$api/disable"
+          [[ "$(gh api "$api" --jq .state)" == disabled_manually ]]
+          echo '手動修復尚未成功，排程繼續停用。請檢查失敗步驟。' >> "$GITHUB_STEP_SUMMARY"
