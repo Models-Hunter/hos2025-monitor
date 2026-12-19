@@ -1,0 +1,131 @@
+name: HOS2025 Verified Monitor Core
+
+on:
+  workflow_call:
+    inputs:
+      force_parse:
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt pdfplumber==0.11.9
+
+      - name: Download official PDFs
+        id: download
+        env:
+          FORCE_PARSE: ${{ inputs.force_parse }}
+        run: python monitor.py
+
+      - name: Parse sales data
+        if: steps.download.outputs.needs_parse == 'true'
+        run: python parse.py
+
+      - name: Audit transactions, sales status and prices
+        run: python verify.py
+
+      - name: Require all independent audits to match before publishing
+        run: |
+          python - <<'PYCODE'
+          import hashlib
+          import json
+          from pathlib import Path
+          data = Path('data')
+          audit = json.loads((data/'transaction_audit.json').read_text(encoding='utf-8'))
+          dashboard = json.loads((data/'dashboard.json').read_text(encoding='utf-8'))
+          manifest = json.loads((data/'index.json').read_text(encoding='utf-8'))
+          signature = sorted((p['key'], f['url'], f['kind'], f['sha256'], f.get('text_sha256'))
+                             for p in manifest['projects'] for f in p['pdfs'])
+          source_hash = hashlib.sha256(json.dumps(signature, ensure_ascii=False).encode('utf-8')).hexdigest()
+          if not (manifest.get('success') is True and
+                  source_hash == audit.get('source_manifest_sha256') == dashboard.get('source_manifest_sha256')):
+              raise SystemExit('Independent audit source signature mismatch')
+          if audit.get('dashboard_sha256') != hashlib.sha256((data/'dashboard.json').read_bytes()).hexdigest():
+              raise SystemExit('Independent audit dashboard SHA mismatch')
+          if any(audit.get(field) != hashlib.sha256((data/filename).read_bytes()).hexdigest()
+                 for field,filename in [('price_master_sha256','price_master.json'),
+                                        ('unit_master_sha256','unit_master_v2.json')]):
+              raise SystemExit('Audit master-data SHA mismatch')
+          expected = {'KaiYeung','WuiHei','YingFai','LongFung','YuFung'}
+          projects = audit.get('projects', [])
+          if len(projects) != 5 or {p.get('id') for p in projects} != expected:
+              raise SystemExit('Missing independent audit projects')
+          failed = []
+          for p in projects:
+              status = p.get('sales_status_audit', {})
+              checks = [p.get('status'), status.get('status'), status.get('master_crosscheck_status'),
+                        p.get('price_pdf_audit', {}).get('status')]
+              print(p['id'], 'transaction/status/master/price:', *checks)
+              if any(x != 'matched' for x in checks):
+                  failed.append(p['id'])
+          if failed:
+              raise SystemExit('Independent audit failed: '+', '.join(failed))
+          PYCODE
+
+      - name: Save results
+        if: success()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/ downloads/
+          if git diff --cached --quiet; then
+            echo 'No file changes; no commit.' | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            git commit -m 'Update verified HOS2025 data'
+            git push
+          fi
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Prepare website
+        run: |
+          mkdir -p _pages
+          cp -a site _pages/
+          cp -a data _pages/
+          cp -a downloads _pages/
+          if [ -f index.html ]; then
+            cp index.html _pages/
+          fi
+          if [ -f .nojekyll ]; then
+            cp .nojekyll _pages/
+          fi
+
+      - name: Upload website
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _pages
+
+      - name: Report failure
+        if: failure()
+        run: echo 'åæ­¥å¤±æï¼è«æª¢æ¥å·è¡ç´éåæå¾æåç¼å¸çæ¬ã' >> "$GITHUB_STEP_SUMMARY"
+
+  deploy:
+    needs: fetch
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploy GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
