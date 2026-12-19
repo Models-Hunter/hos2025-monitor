@@ -4,95 +4,82 @@ on:
   workflow_dispatch:
     inputs:
       force_parse:
-        description: 'Force re-parse (仍須通過完整性核對)'
+        description: 'Force re-parse (仍須通過完整性核對；暫停時請用 Repair and Resume)'
         type: boolean
         default: false
   schedule:
     - cron: '*/5 * * * *'
 
-permissions:
-  contents: write
-  pages: write
-  id-token: write
+permissions: {}
 
 concurrency:
   group: hos2025-monitor
   cancel-in-progress: false
 
 jobs:
-  fetch:
+  guard:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
-
+    timeout-minutes: 3
+    permissions:
+      actions: write
+    outputs:
+      proceed: ${{ steps.guard.outputs.proceed }}
     steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-
-      - name: Install dependencies
-        run: pip install -r requirements.txt pdfplumber==0.11.9
-
-      - name: Download official PDFs
-        id: download
+      - name: Check pause state and prior failures
+        id: guard
         env:
-          FORCE_PARSE: ${{ inputs.force_parse || false }}
-        run: python monitor.py
-
-      - name: Parse sales data
-        if: steps.download.outputs.needs_parse == 'true'
-        run: python parse.py
-
-      - name: Audit transactions, sales status and prices
-        run: python verify.py
-
-      - name: Save results
-        if: success()
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
         run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/ downloads/
-          if git diff --cached --quiet; then
-            echo 'No file changes; no commit.' | tee -a "$GITHUB_STEP_SUMMARY"
-          else
-            git commit -m 'Update verified HOS2025 data'
-            git push
+          set -euo pipefail
+          api="repos/$GITHUB_REPOSITORY/actions/workflows"
+          state="$(gh api "$api/daily.yml" --jq .state)"
+          if [[ "$state" != active ]]; then
+            echo 'proceed=false' >> "$GITHUB_OUTPUT"
+            echo '自動更新已暫停；請手動執行 HOS2025 Repair and Resume。' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
           fi
 
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
-
-      - name: Prepare website
-        run: |
-          mkdir -p _pages
-          cp -a site _pages/
-          cp -a data _pages/
-          cp -a downloads _pages/
-          if [ -f index.html ]; then
-            cp index.html _pages/
+          # Fallback: even if the previous failure's pause job could not run
+          # (e.g. runner/API outage), do not start downloading again.
+          last_failure="$(gh api --method GET "$api/daily.yml/runs" -f status=failure -f per_page=1 --jq '.workflow_runs[0].updated_at // ""')"
+          last_repair="$(gh api --method GET "$api/repair.yml/runs" -f status=success -f per_page=1 --jq '.workflow_runs[0].updated_at // ""')"
+          if [[ -n "$last_failure" && ( -z "$last_repair" || "$last_failure" > "$last_repair" ) ]]; then
+            gh api --method PUT "$api/daily.yml/disable"
+            [[ "$(gh api "$api/daily.yml" --jq .state)" == disabled_manually ]]
+            echo 'proceed=false' >> "$GITHUB_OUTPUT"
+            echo '發現未經手動修復的失敗；已停用排程，沒有下載或發布。' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
           fi
-          if [ -f .nojekyll ]; then
-            cp .nojekyll _pages/
-          fi
+          echo 'proceed=true' >> "$GITHUB_OUTPUT"
 
-      - name: Upload website
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: _pages
+  monitor:
+    needs: guard
+    if: needs.guard.outputs.proceed == 'true'
+    uses: ./.github/workflows/monitor-core.yml
+    with:
+      force_parse: ${{ inputs.force_parse || false }}
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
 
-      - name: Report failure
-        if: failure()
-        run: echo '同步失敗：請檢查執行紀錄及最後成功發布版本。' >> "$GITHUB_STEP_SUMMARY"
-
-  deploy:
-    needs: fetch
+  pause:
+    needs: [guard, monitor]
+    if: ${{ always() && github.ref == 'refs/heads/main' && (needs.guard.result == 'failure' || needs.monitor.result == 'failure' || needs.guard.result == 'cancelled' || needs.monitor.result == 'cancelled') }}
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-
+    timeout-minutes: 3
+    permissions:
+      actions: write
     steps:
-      - name: Deploy GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Disable scheduled workflow
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          api="repos/$GITHUB_REPOSITORY/actions/workflows/daily.yml"
+          gh api --method PUT "$api/disable"
+          [[ "$(gh api "$api" --jq .state)" == disabled_manually ]]
+          echo '已停用自動更新。修正後，請在 main 手動執行 HOS2025 Repair and Resume；成功部署才恢復排程。' >> "$GITHUB_STEP_SUMMARY"
