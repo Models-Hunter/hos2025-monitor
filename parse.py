@@ -249,35 +249,66 @@ REVIEWED_YUFUNG_DATE_WARNING = (
 )
 
 
+# Second review, 2026-12-19: exact D/5/13 change in the official register
+# printed 2026-12-18 17:00 HKT, PDF SHA256:
+# 07606ee6689bbcafe39c7146529e412a5d539fffff2a7290f482a0e8b04a1446
+# Retain strict history continuity for every other row.
+REVIEWED_YUFUNG_D513_OLD = {
+    'serial': 1714, 'date': '16-12-2026', 'cancelled': None,
+    'block': 'D', 'floor': '5', 'unit': '13', 'price': 1796100.0
+}
+REVIEWED_YUFUNG_D513_NEW = {
+    'serial': 1854, 'date': '17-12-2026', 'cancelled': None,
+    'block': 'D', 'floor': '5', 'unit': '13', 'price': 1796100.0
+}
+REVIEWED_YUFUNG_D513_MIN = '2026-12-18T17:00+08:00'
+REVIEWED_YUFUNG_D513_WARNING = (
+    '官方成交冊修訂：裕豐苑 D座5樓13室（港幣1,796,100元）'
+    '原買賣協議日期2026-12-16，2026-12-18 17:00版改列為2026-12-17；'
+    '原因未載明，非已證實撤銷或額外新增另一宗成交。'
+)
+
+
 def apply_reviewed_yufung_date_correction(old_rows, new_rows, updated):
     try:
-        reviewed_or_later = (datetime.fromisoformat(updated)
-                             >= datetime.fromisoformat(REVIEWED_YUFUNG_DATE_MIN))
+        current = datetime.fromisoformat(updated)
+        if current.tzinfo is None:
+            return old_rows, None
     except (TypeError, ValueError):
-        reviewed_or_later = False
-    if not reviewed_or_later:
         return old_rows, None
 
-    def target_flat(row):
-        return (row['block'], str(row['floor']),
-                str(row['unit']).zfill(2)) == ('D', '2', '03')
+    # Each exception must be manually reviewed against the original PDF.
+    # Serial renumbering in a later register is harmless; the old row is exact.
+    reviewed = (
+        (REVIEWED_YUFUNG_DATE_OLD, REVIEWED_YUFUNG_DATE_NEW,
+         REVIEWED_YUFUNG_DATE_MIN, REVIEWED_YUFUNG_DATE_WARNING),
+        (REVIEWED_YUFUNG_D513_OLD, REVIEWED_YUFUNG_D513_NEW,
+         REVIEWED_YUFUNG_D513_MIN, REVIEWED_YUFUNG_D513_WARNING),
+    )
+    kept = list(old_rows)
+    warnings = []
+    def flat(row):
+        return (row['block'], str(row['floor']), str(row['unit']).zfill(2))
 
-    old_flat = [r for r in old_rows if target_flat(r)]
-    new_flat = [r for r in new_rows if target_flat(r)]
-    if len(old_flat) != 1 or len(new_flat) != 1:
-        return old_rows, None
-    old, new = old_flat[0], new_flat[0]
-    if (old != REVIEWED_YUFUNG_DATE_OLD
-            or business_identity(new) != business_identity(REVIEWED_YUFUNG_DATE_NEW)
-            or cancellation(new) is not None):
-        return old_rows, None
-    emit_row('REVIEWED OFFICIAL REGISTER DATE CHANGE - OLD', old)
-    emit_row('REVIEWED OFFICIAL REGISTER DATE CHANGE - NEW', new)
-    print('Reviewed register timestamp:', updated, flush=True)
-    # Remove only the exact reviewed former row from the continuity baseline.
-    # The new official row remains in the published data and independent audit.
-    return ([r for r in old_rows if r is not old],
-            REVIEWED_YUFUNG_DATE_WARNING)
+    for old_expected, new_expected, minimum, warning in reviewed:
+        if current < datetime.fromisoformat(minimum):
+            continue
+        target_flat = flat(old_expected)
+        old_flat = [r for r in kept if flat(r) == target_flat]
+        new_flat = [r for r in new_rows if flat(r) == target_flat]
+        if len(old_flat) != 1 or len(new_flat) != 1:
+            continue
+        old, new = old_flat[0], new_flat[0]
+        if (old != old_expected
+                or business_identity(new) != business_identity(new_expected)
+                or cancellation(new) is not None):
+            continue
+        emit_row('REVIEWED OFFICIAL REGISTER DATE CHANGE - OLD', old)
+        emit_row('REVIEWED OFFICIAL REGISTER DATE CHANGE - NEW', new)
+        print('Reviewed register timestamp:', updated, flush=True)
+        kept = [r for r in kept if r is not old]
+        warnings.append(warning)
+    return kept, '；'.join(warnings) if warnings else None
 
 
 def apply_reviewed_correction(project, old_rows, new_rows, updated):
