@@ -8783,19 +8783,19 @@ BLOCK A
 10 12 1,944,800.00 - -
 1310 16-12-2026 A座
 BLOCK A
-10 18 1,882,100.00 - -
+10 15 1,886,800.00 - -
 1311 16-12-2026 A座
 BLOCK A
-11 12 1,953,100.00 - -
+10 18 1,882,100.00 - -
 1312 16-12-2026 A座
 BLOCK A
-11 15 1,895,100.00 - -
+11 12 1,953,100.00 - -
 1313 16-12-2026 A座
 BLOCK A
-11 18 1,890,500.00 - -
+11 15 1,895,100.00 - -
 1314 16-12-2026 A座
 BLOCK A
-13 15 1,908,300.00 - -
+11 17 1,907,300.00 - -
 (A)
 編號
 Serial
@@ -8842,40 +8842,40 @@ any revision of price
 Terms of Payment
 1315 16-12-2026 A座
 BLOCK A
-14 17 1,927,400.00 - -
+11 18 1,890,500.00 - -
 1316 16-12-2026 A座
 BLOCK A
-15 18 1,917,300.00 - -
+12 17 1,914,000.00 - -
 1317 16-12-2026 A座
 BLOCK A
-16 17 1,940,800.00 - -
+13 15 1,908,300.00 - -
 1318 16-12-2026 A座
 BLOCK A
-16 18 1,924,000.00 - -
+13 18 1,903,900.00 - -
 1319 16-12-2026 A座
 BLOCK A
-17 17 1,947,500.00 - -
+14 17 1,927,400.00 - -
 1320 16-12-2026 A座
 BLOCK A
-19 15 1,947,900.00 - -
+15 17 1,934,100.00 - -
 1321 16-12-2026 A座
 BLOCK A
-19 18 1,944,100.00 - -
+15 18 1,917,300.00 - -
 1322 16-12-2026 A座
 BLOCK A
-20 17 1,967,600.00 - -
+16 17 1,940,800.00 - -
 1323 16-12-2026 A座
 BLOCK A
-21 18 1,955,800.00 - -
+16 18 1,924,000.00 - -
 1324 16-12-2026 A座
 BLOCK A
-22 17 1,977,600.00 - -
+17 17 1,947,500.00 - -
 1325 16-12-2026 A座
 BLOCK A
-25 17 1,992,600.00 - -
+17 18 1,930,700.00 - -
 1326 16-12-2026 A座
 BLOCK A
-26 18 1,980,800.00 - -
+18 18 1,937,400.00 - -
 (A)
 編號
 Serial
@@ -8922,40 +8922,40 @@ any revision of price
 Terms of Payment
 1327 16-12-2026 A座
 BLOCK A
-30 18 2,000,800.00 - -
+19 15 1,947,900.00 - -
 1328 16-12-2026 A座
 BLOCK A
-33 17 2,027,800.00 - -
+19 17 1,960,900.00 - -
 1329 16-12-2026 A座
 BLOCK A
-33 18 2,011,000.00 - -
+19 18 1,944,100.00 - -
 1330 16-12-2026 A座
 BLOCK A
-36 17 2,038,000.00 - -
+2 5 1,845,200.00 - -
 1331 16-12-2026 A座
 BLOCK A
-39 15 2,014,300.00 - -
+20 17 1,967,600.00 - -
 1332 16-12-2026 A座
 BLOCK A
-39 17 1,994,300.00 - -
+20 18 1,950,800.00 - -
 1333 16-12-2026 A座
 BLOCK A
-39 18 1,977,500.00 - -
+21 17 1,972,600.00 - -
 1334 16-12-2026 A座
 BLOCK A
-4 5 1,941,100.00 - -
+21 18 1,955,800.00 - -
 1335 16-12-2026 A座
 BLOCK A
-8 15 1,870,200.00 - -
-1336 16-12-2026 B座
-BLOCK B
-11 2 1,883,500.00 - -
-1337 16-12-2026 B座
-BLOCK B
-12 19 1,956,100.00 - -
-1338 16-12-2026 B座
-BLOCK B
-12 2 1,890,100.00 - -
+22 17 1,977,600.00 - -
+1336 16-12-2026 A座
+BLOCK A
+23 17 1,982,600.00 - -
+1337 16-12-2026 A座
+BLOCK A
+24 17 1,987,600.00 - -
+1338 16-12-2026 A座
+BLOCK A
+25 17 1,992,600.00 - -
 (A)
 編號
 Serial
@@ -9000,42 +9000,587 @@ any revision of price
 (G)
 支付條款
 Terms of Payment
-1339 16-12-2026 B座
+1339 16-12-2026 A座
+BLOCK A
+26 18 1,980,800.00 - -
+1340 16-12-2026 A座
+BLOCK A
+3 5 1,912,500.00 - -
+1341 16-12-2026 A座
+BLOCK A
+30 18 2,000,800.00 - -
+1342 16-12-2026 A座
+BLOCK A
+33 17 2,027,800.00 - -
+1343 16-12-2026 A座
+BLOCK A
+33 18 2,011,000.00 - -
+1344 16-12-2026 A座
+BLOCK A
+36 17 2,038,000.00 - -
+1345 16-12-2026 A座
+BLOCK A
+39 15 2,014,300.00 - -
+1346 16-12-2026 A座
+BLOCK A
+39 17 1,994,300.00 - -
+1347 16-12-2026 A座
+BLOCK A
+39 18 1,977,500.00 - -
+1348 16-12-2026 A座
+BLOCK A
+4 5 1,941,100.00 - -
+1349 16-12-2026 A座
+BLOCK A
+7 15 1,861,900.00 - -
+1350 16-12-2026 A座
+BLOCK A
+8 15 1,870,200.00 - -
+(A)
+編號
+Serial
+No.
+(B)
+買賣協議的日期
+(日-月-年)
+Date of
+Agreement for
+Sale and Purchase
+(ASP)
+(DD-MM-YYYY)
+(C)
+撤銷買賣協議的日期
+(如適用)
+(日-月-年)
+Date of cancellation of
+ASP (if applicable)
+(DD-MM-YYYY)
+(D)
+住宅物業的描述
+Description of
+Residential Property
+座
+Block
+樓層
+Floor
+單位
+Unit
+(E)
+成交金額
+Transaction
+Price
+($)
+(F)
+售價修改的
+細節及日期
+(日-月-年)
+Details and date
+(DD-MM-YYYY) of
+any revision of price
+(G)
+支付條款
+Terms of Payment
+1351 16-12-2026 A座
+BLOCK A
+9 15 1,878,500.00 - -
+1352 16-12-2026 B座
+BLOCK B
+10 17 1,889,300.00 - -
+1353 16-12-2026 B座
+BLOCK B
+10 2 1,875,200.00 - -
+1354 16-12-2026 B座
+BLOCK B
+11 2 1,883,500.00 - -
+1355 16-12-2026 B座
+BLOCK B
+11 20 1,932,500.00 - -
+1356 16-12-2026 B座
+BLOCK B
+12 17 1,904,400.00 - -
+1357 16-12-2026 B座
+BLOCK B
+12 19 1,956,100.00 - -
+1358 16-12-2026 B座
+BLOCK B
+12 2 1,890,100.00 - -
+1359 16-12-2026 B座
+BLOCK B
+12 20 1,939,200.00 - -
+1360 16-12-2026 B座
+BLOCK B
+13 17 1,911,100.00 - -
+1361 16-12-2026 B座
+BLOCK B
+13 2 1,896,700.00 - -
+1362 16-12-2026 B座
 BLOCK B
 14 20 1,952,600.00 - -
-1340 16-12-2026 B座
+(A)
+編號
+Serial
+No.
+(B)
+買賣協議的日期
+(日-月-年)
+Date of
+Agreement for
+Sale and Purchase
+(ASP)
+(DD-MM-YYYY)
+(C)
+撤銷買賣協議的日期
+(如適用)
+(日-月-年)
+Date of cancellation of
+ASP (if applicable)
+(DD-MM-YYYY)
+(D)
+住宅物業的描述
+Description of
+Residential Property
+座
+Block
+樓層
+Floor
+單位
+Unit
+(E)
+成交金額
+Transaction
+Price
+($)
+(F)
+售價修改的
+細節及日期
+(日-月-年)
+Details and date
+(DD-MM-YYYY) of
+any revision of price
+(G)
+支付條款
+Terms of Payment
+1363 16-12-2026 B座
+BLOCK B
+15 2 1,909,900.00 - -
+1364 16-12-2026 B座
 BLOCK B
 17 17 1,937,900.00 - -
-1341 16-12-2026 B座
+1365 16-12-2026 B座
+BLOCK B
+17 2 1,923,100.00 - -
+1366 16-12-2026 B座
+BLOCK B
+18 2 1,929,700.00 - -
+1367 16-12-2026 B座
+BLOCK B
+19 2 1,936,300.00 - -
+1368 16-12-2026 B座
+BLOCK B
+20 2 1,942,900.00 - -
+1369 16-12-2026 B座
 BLOCK B
 21 2 1,947,900.00 - -
-1342 16-12-2026 B座
+1370 16-12-2026 B座
 BLOCK B
 25 2 1,967,900.00 - -
-1343 16-12-2026 B座
+1371 16-12-2026 B座
 BLOCK B
 26 20 2,026,200.00 - -
-1344 16-12-2026 B座
+1372 16-12-2026 B座
 BLOCK B
 31 2 1,996,200.00 - -
-1345 16-12-2026 B座
+1373 16-12-2026 B座
 BLOCK B
 4 5 1,881,700.00 - -
-1346 16-12-2026 B座
+1374 16-12-2026 B座
+BLOCK B
+6 20 1,890,500.00 - -
+(A)
+編號
+Serial
+No.
+(B)
+買賣協議的日期
+(日-月-年)
+Date of
+Agreement for
+Sale and Purchase
+(ASP)
+(DD-MM-YYYY)
+(C)
+撤銷買賣協議的日期
+(如適用)
+(日-月-年)
+Date of cancellation of
+ASP (if applicable)
+(DD-MM-YYYY)
+(D)
+住宅物業的描述
+Description of
+Residential Property
+座
+Block
+樓層
+Floor
+單位
+Unit
+(E)
+成交金額
+Transaction
+Price
+($)
+(F)
+售價修改的
+細節及日期
+(日-月-年)
+Details and date
+(DD-MM-YYYY) of
+any revision of price
+(G)
+支付條款
+Terms of Payment
+1375 16-12-2026 B座
 BLOCK B
 7 20 1,898,900.00 - -
-1347 16-12-2026 B座
+1376 16-12-2026 B座
+BLOCK B
+8 17 1,872,500.00 - -
+1377 16-12-2026 B座
 BLOCK B
 8 2 1,858,600.00 - -
-1348 16-12-2026 B座
+1378 16-12-2026 B座
 BLOCK B
 8 20 1,907,300.00 - -
-1349 16-12-2026 B座
+1379 16-12-2026 B座
 BLOCK B
 9 19 1,932,600.00 - -
-1350 16-12-2026 B座
+1380 16-12-2026 B座
 BLOCK B
 9 20 1,915,700.00 - -
+1381 17-12-2026 A座
+BLOCK A
+13 17 1,920,700.00 - -
+1382 17-12-2026 A座
+BLOCK A
+2 12 1,765,700.00 - -
+1383 17-12-2026 A座
+BLOCK A
+2 15 1,732,500.00 - -
+1384 17-12-2026 A座
+BLOCK A
+2 18 1,683,600.00 - -
+1385 17-12-2026 A座
+BLOCK A
+2 6 1,838,400.00 - -
+1386 17-12-2026 A座
+BLOCK A
+23 18 1,965,800.00 - -
+(A)
+編號
+Serial
+No.
+(B)
+買賣協議的日期
+(日-月-年)
+Date of
+Agreement for
+Sale and Purchase
+(ASP)
+(DD-MM-YYYY)
+(C)
+撤銷買賣協議的日期
+(如適用)
+(日-月-年)
+Date of cancellation of
+ASP (if applicable)
+(DD-MM-YYYY)
+(D)
+住宅物業的描述
+Description of
+Residential Property
+座
+Block
+樓層
+Floor
+單位
+Unit
+(E)
+成交金額
+Transaction
+Price
+($)
+(F)
+售價修改的
+細節及日期
+(日-月-年)
+Details and date
+(DD-MM-YYYY) of
+any revision of price
+(G)
+支付條款
+Terms of Payment
+1387 17-12-2026 A座
+BLOCK A
+3 15 1,815,400.00 - -
+1388 17-12-2026 A座
+BLOCK A
+3 17 1,801,400.00 - -
+1389 17-12-2026 A座
+BLOCK A
+31 18 2,004,200.00 - -
+1390 17-12-2026 A座
+BLOCK A
+4 12 1,895,000.00 - -
+1391 17-12-2026 A座
+BLOCK A
+4 17 1,848,500.00 - -
+1392 17-12-2026 A座
+BLOCK A
+5 18 1,840,100.00 - -
+1393 17-12-2026 A座
+BLOCK A
+6 15 1,853,600.00 - -
+1394 17-12-2026 A座
+BLOCK A
+6 17 1,865,300.00 - -
+1395 17-12-2026 A座
+BLOCK A
+6 18 1,848,500.00 - -
+1396 17-12-2026 A座
+BLOCK A
+7 17 1,873,700.00 - -
+1397 17-12-2026 A座
+BLOCK A
+7 18 1,856,900.00 - -
+1398 17-12-2026 A座
+BLOCK A
+8 17 1,882,100.00 - -
+(A)
+編號
+Serial
+No.
+(B)
+買賣協議的日期
+(日-月-年)
+Date of
+Agreement for
+Sale and Purchase
+(ASP)
+(DD-MM-YYYY)
+(C)
+撤銷買賣協議的日期
+(如適用)
+(日-月-年)
+Date of cancellation of
+ASP (if applicable)
+(DD-MM-YYYY)
+(D)
+住宅物業的描述
+Description of
+Residential Property
+座
+Block
+樓層
+Floor
+單位
+Unit
+(E)
+成交金額
+Transaction
+Price
+($)
+(F)
+售價修改的
+細節及日期
+(日-月-年)
+Details and date
+(DD-MM-YYYY) of
+any revision of price
+(G)
+支付條款
+Terms of Payment
+1399 17-12-2026 A座
+BLOCK A
+8 18 1,865,300.00 - -
+1400 17-12-2026 A座
+BLOCK A
+9 17 1,890,500.00 - -
+1401 17-12-2026 B座
+BLOCK B
+10 19 1,941,000.00 - -
+1402 17-12-2026 B座
+BLOCK B
+14 2 1,903,300.00 - -
+1403 17-12-2026 B座
+BLOCK B
+3 17 1,800,500.00 - -
+1404 17-12-2026 B座
+BLOCK B
+3 19 1,851,900.00 - -
+1405 17-12-2026 B座
+BLOCK B
+3 2 1,787,300.00 - -
+1406 17-12-2026 B座
+BLOCK B
+3 20 1,835,000.00 - -
+1407 17-12-2026 B座
+BLOCK B
+3 5 1,845,200.00 - -
+1408 17-12-2026 B座
+BLOCK B
+3 8 1,833,300.00 - -
+1409 17-12-2026 B座
+BLOCK B
+4 17 1,838,900.00 - -
+1410 17-12-2026 B座
+BLOCK B
+4 2 1,825,400.00 - -
+(A)
+編號
+Serial
+No.
+(B)
+買賣協議的日期
+(日-月-年)
+Date of
+Agreement for
+Sale and Purchase
+(ASP)
+(DD-MM-YYYY)
+(C)
+撤銷買賣協議的日期
+(如適用)
+(日-月-年)
+Date of cancellation of
+ASP (if applicable)
+(DD-MM-YYYY)
+(D)
+住宅物業的描述
+Description of
+Residential Property
+座
+Block
+樓層
+Floor
+單位
+Unit
+(E)
+成交金額
+Transaction
+Price
+($)
+(F)
+售價修改的
+細節及日期
+(日-月-年)
+Details and date
+(DD-MM-YYYY) of
+any revision of price
+(G)
+支付條款
+Terms of Payment
+1411 17-12-2026 B座
+BLOCK B
+4 20 1,873,700.00 - -
+1412 17-12-2026 B座
+BLOCK B
+5 2 1,833,700.00 - -
+1413 17-12-2026 B座
+BLOCK B
+6 19 1,907,400.00 - -
+1414 17-12-2026 B座
+BLOCK B
+7 19 1,915,800.00 - -
+1415 17-12-2026 B座
+BLOCK B
+8 19 1,924,200.00 - -
+1416 17-12-2026 B座
+BLOCK B
+9 17 1,880,900.00 - -
+1417 18-12-2026 A座
+BLOCK A
+25 18 1,975,800.00 - -
+1418 18-12-2026 A座
+BLOCK A
+3 18 1,784,600.00 - -
+1419 18-12-2026 A座
+BLOCK A
+4 15 1,837,000.00 - -
+1420 18-12-2026 A座
+BLOCK A
+5 17 1,856,900.00 - -
+1421 18-12-2026 A座
+BLOCK A
+9 18 1,873,700.00 - -
+1422 18-12-2026 B座
+BLOCK B
+11 17 1,897,700.00 - -
+(A)
+編號
+Serial
+No.
+(B)
+買賣協議的日期
+(日-月-年)
+Date of
+Agreement for
+Sale and Purchase
+(ASP)
+(DD-MM-YYYY)
+(C)
+撤銷買賣協議的日期
+(如適用)
+(日-月-年)
+Date of cancellation of
+ASP (if applicable)
+(DD-MM-YYYY)
+(D)
+住宅物業的描述
+Description of
+Residential Property
+座
+Block
+樓層
+Floor
+單位
+Unit
+(E)
+成交金額
+Transaction
+Price
+($)
+(F)
+售價修改的
+細節及日期
+(日-月-年)
+Details and date
+(DD-MM-YYYY) of
+any revision of price
+(G)
+支付條款
+Terms of Payment
+1423 18-12-2026 B座
+BLOCK B
+3 7 1,830,000.00 - -
+1424 18-12-2026 B座
+BLOCK B
+30 9 4,102,100.00 - -
+1425 18-12-2026 B座
+BLOCK B
+4 8 1,870,300.00 - -
+1426 18-12-2026 B座
+BLOCK B
+5 19 1,899,000.00 - -
+1427 18-12-2026 B座
+BLOCK B
+5 7 1,875,400.00 - -
+1428 18-12-2026 B座
+BLOCK B
+7 2 1,850,300.00 - -
+1429 18-12-2026 B座
+BLOCK B
+9 2 1,866,900.00 - -
 第三部份 : 備註
 Part 3 : Remarks
 1. 在擁有人訂立買賣協議之後的1個工作日之內，賣方須在此記錄冊內記入該協議的日期。
@@ -9051,7 +9596,7 @@ The vendor should maintain this register until the first day on which the first 
 registered in the Land Registry.
 5. 下述互聯網可連結到此發展項目的價單: www.housingauthority.gov.hk/hos/2025/YingFai
 The price list of the development can be found in the following website: www.housingauthority.gov.hk/hos/2025/YingFai.
-更新日期及時間: 3PM, 16-12-2026
+更新日期及時間: 5PM, 18-12-2026
 (日-月-年)
-Date & Time of Update: 3PM, 16-12-2026
+Date & Time of Update: 5PM, 18-12-2026
 (DD-MM-YYYY)

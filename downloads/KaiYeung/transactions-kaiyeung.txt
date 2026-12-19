@@ -10203,6 +10203,30 @@ Terms of Payment
 1519 16-12-2026 B座
 BLOCK B
 23 9 3,693,500.00 - -
+1520 17-12-2026 B座
+BLOCK B
+10 7 2,743,100.00 - -
+1521 17-12-2026 B座
+BLOCK B
+12 26 2,753,800.00 - -
+1522 17-12-2026 B座
+BLOCK B
+25 1 3,692,000.00 - -
+1523 17-12-2026 B座
+BLOCK B
+32 14 2,953,300.00 - -
+1524 18-12-2026 A座
+BLOCK A
+11 11 4,490,900.00 - -
+1525 18-12-2026 A座
+BLOCK A
+11 2 4,220,300.00 - -
+1526 18-12-2026 B座
+BLOCK B
+40 23 4,394,500.00 - -
+1527 18-12-2026 B座
+BLOCK B
+7 1 3,487,900.00 - -
 第三部份 : 備註
 Part 3 : Remarks
 1. 在擁有人訂立買賣協議之後的1個工作日之內，賣方須在此記錄冊內記入該協議的日期。
@@ -10218,7 +10242,7 @@ The vendor should maintain this register until the first day on which the first 
 registered in the Land Registry.
 5. 下述互聯網可連結到此發展項目的價單: www.housingauthority.gov.hk/hos/2025/KaiYeung
 The price list of the development can be found in the following website: www.housingauthority.gov.hk/hos/2025/KaiYeung.
-更新日期及時間: 3PM, 16-12-2026
+更新日期及時間: 5PM, 18-12-2026
 (日-月-年)
-Date & Time of Update: 3PM, 16-12-2026
+Date & Time of Update: 5PM, 18-12-2026
 (DD-MM-YYYY)

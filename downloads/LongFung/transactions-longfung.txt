@@ -11577,25 +11577,25 @@ BLOCK A
 14 9 1,838,400.00 - -
 1728 16-12-2026 A 座
 BLOCK A
-2 7 2,234,100.00 - -
+17 2 2,383,700.00 - -
 1729 16-12-2026 A 座
 BLOCK A
-2 9 1,686,600.00 - -
+2 7 2,234,100.00 - -
 1730 16-12-2026 A 座
 BLOCK A
-3 7 2,304,800.00 - -
+2 9 1,686,600.00 - -
 1731 16-12-2026 A 座
 BLOCK A
-36 9 1,939,600.00 - -
+3 7 2,304,800.00 - -
 1732 16-12-2026 A 座
 BLOCK A
-6 8 2,365,400.00 - -
+36 9 1,939,600.00 - -
 1733 16-12-2026 A 座
 BLOCK A
+6 8 2,365,400.00 - -
+1734 16-12-2026 A 座
+BLOCK A
 9 7 2,389,600.00 - -
-1734 16-12-2026 B 座
-BLOCK B
-19 1 2,509,100.00 - -
 (A)
 編號
 Serial
@@ -11642,13 +11642,28 @@ any revision of price
 Terms of Payment
 1735 16-12-2026 B 座
 BLOCK B
+19 1 2,509,100.00 - -
+1736 16-12-2026 B 座
+BLOCK B
 4 11 2,298,600.00 - -
-1736 16-12-2026 D 座
-BLOCK D
-4 14 2,308,700.00 - -
 1737 16-12-2026 D 座
 BLOCK D
+31 1 2,494,700.00 - -
+1738 16-12-2026 D 座
+BLOCK D
+4 14 2,308,700.00 - -
+1739 16-12-2026 D 座
+BLOCK D
 4 8 2,269,400.00 - -
+1740 17-12-2026 B 座
+BLOCK B
+20 1 2,517,400.00 - -
+1741 17-12-2026 B 座
+BLOCK B
+5 16 2,324,400.00 - -
+1742 17-12-2026 D 座
+BLOCK D
+21 1 2,434,800.00 - -
 第三部份 : 備註
 Part 3 : Remarks
 1. 在擁有人訂立買賣協議之後的1個工作日之內，賣方須在此記錄冊內記入該協議的日期。
@@ -11664,7 +11679,7 @@ The vendor should maintain this register until the first day on which the first 
 registered in the Land Registry.
 5. 下述互聯網可連結到此發展項目的價單: www.housingauthority.gov.hk/hos/2025/LongFung
 The price list of the development can be found in the following website: www.housingauthority.gov.hk/hos/2025/LongFung.
-更新日期及時間: 3PM, 16-12-2026
+更新日期及時間: 5PM, 18-12-2026
 (日-月-年)
-Date & Time of Update: 3PM, 16-12-2026
+Date & Time of Update: 5PM, 18-12-2026
 (DD-MM-YYYY)
